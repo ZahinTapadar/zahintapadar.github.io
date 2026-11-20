@@ -37,6 +37,68 @@ const DemoEmbed: React.FC<{ post: Post }> = ({ post }) => {
     );
 };
 
+// A long-form interactive write-up shown inline as the post body (`::writeup`).
+// It is a same-origin static page, so the frame is sized to its content and scrolls
+// with the post; `?embed=1` tells the page to drop its own title block.
+// Its ## and ### headings are mirrored as invisible anchors at the same heights in this
+// page, so the side nav can list, link and track them like Markdown headings.
+type WriteupHeading = { id: string; text: string; level: number; top: number };
+const WriteupEmbed: React.FC<{ post: Post; onHeadings: (h: WriteupHeading[]) => void }> = ({ post, onHeadings }) => {
+    const ref = useRef<HTMLIFrameElement>(null);
+    const [h, setH] = useState(900);
+    const [heads, setHeads] = useState<WriteupHeading[]>([]);
+    useEffect(() => {
+        const f = ref.current;
+        if (!f) return;
+        let ro: ResizeObserver | undefined;
+        const measure = (doc: Document) => {
+            setH(doc.documentElement.scrollHeight);
+            const list = [...doc.querySelectorAll<HTMLElement>('h2[id], h3[id], h2:not([id]), h3:not([id])')]
+                .filter((el) => el.offsetParent && el.textContent?.trim() && !el.closest('ol.refs'))
+                .map((el, i) => {
+                    if (!el.id) el.id = `w${i}`;
+                    return { id: `writeup-${el.id}`, text: el.textContent!.trim(), level: el.tagName === 'H2' ? 2 : 3, top: el.getBoundingClientRect().top + doc.documentElement.scrollTop };
+                })
+                .filter((x) => !/^sources for this section$/i.test(x.text));
+            setHeads(list);
+            onHeadings(list);
+        };
+        const fit = () => {
+            const doc = f.contentDocument;
+            if (!doc?.body) return;
+            measure(doc);
+            ro?.disconnect();
+            ro = new ResizeObserver(() => measure(doc));
+            ro.observe(doc.body);
+        };
+        // Scenes add their controls as they start, so the page grows during a long smooth
+        // scroll to a section; once the scroll settles, snap to the anchor's final position.
+        let pending = false;
+        const onHash = () => { pending = location.hash.startsWith('#writeup-'); };
+        const onEnd = () => {
+            if (!pending) return;
+            pending = false;
+            document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' as ScrollBehavior });
+        };
+        f.addEventListener('load', fit);
+        window.addEventListener('hashchange', onHash);
+        window.addEventListener('scrollend', onEnd);
+        fit();
+        return () => {
+            f.removeEventListener('load', fit); ro?.disconnect();
+            window.removeEventListener('hashchange', onHash); window.removeEventListener('scrollend', onEnd);
+        };
+    }, [onHeadings]);
+    if (!post.project) return null;
+    const src = post.project + (post.project.includes('?') ? '&' : '?') + 'embed=1';
+    return (
+        <div className="post-writeup-wrap">
+            {heads.map((x) => <span key={x.id} id={x.id} className="post-writeup-anchor" style={{ top: x.top }} />)}
+            <iframe ref={ref} className="post-writeup" src={src} title={post.title} scrolling="no" style={{ height: h }} />
+        </div>
+    );
+};
+
 // MathJax 3 (TeX in, SVG out), fetched only for posts that contain math.
 // It typesets just the post body, so code blocks and the rest of the page are
 // never scanned; until it finishes the TeX stays hidden (see Blog.css).
@@ -106,10 +168,12 @@ const PostIndex: React.FC = () => (
 );
 
 const PostView: React.FC<{ post: Post }> = ({ post }) => {
-    const { nodes, headings } = useMemo(
-        () => renderMarkdown(post.body, { demo: () => <DemoEmbed post={post} />, simulator: () => <DemoEmbed post={post} /> }),
+    const [writeupHeads, setWriteupHeads] = useState<WriteupHeading[]>([]);
+    const { nodes, headings: mdHeadings } = useMemo(
+        () => renderMarkdown(post.body, { demo: () => <DemoEmbed post={post} />, simulator: () => <DemoEmbed post={post} />, writeup: () => <WriteupEmbed post={post} onHeadings={setWriteupHeads} /> }),
         [post],
     );
+    const headings = useMemo(() => [...mdHeadings, ...writeupHeads], [mdHeadings, writeupHeads]);
     const i = posts.indexOf(post);
     const newer = posts[i - 1], older = posts[i + 1];
     const stats = usePostStats(post.slug);
@@ -146,7 +210,7 @@ const PostView: React.FC<{ post: Post }> = ({ post }) => {
                 </div>
                 <div className="post-meta">
                     <span className="term-meta">{formatDate(post.date)}</span>
-                    <span>{readingTime(post.body)} min read</span>
+                    <span>{post.meta.minutes ?? readingTime(post.body)} min read</span>
                     <StatsMeta stats={stats} />
                     {post.tags.map((t) => <span key={t} className="post-tag">#{t}</span>)}
                 </div>
