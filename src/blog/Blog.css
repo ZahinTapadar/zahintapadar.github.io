@@ -661,3 +661,12 @@
     mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.7) 45%, transparent 100%);
   }
 }
+
+/* an interactive write-up shown as the post body (::writeup) */
+.post-writeup {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: #000;
+  margin: 0 0 2rem;
+}

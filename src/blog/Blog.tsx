@@ -37,6 +37,33 @@ const DemoEmbed: React.FC<{ post: Post }> = ({ post }) => {
     );
 };
 
+// A long-form interactive write-up shown inline as the post body (`::writeup`).
+// It is a same-origin static page, so the frame is sized to its content and scrolls
+// with the post; `?embed=1` tells the page to drop its own title block.
+const WriteupEmbed: React.FC<{ post: Post }> = ({ post }) => {
+    const ref = useRef<HTMLIFrameElement>(null);
+    const [h, setH] = useState(900);
+    useEffect(() => {
+        const f = ref.current;
+        if (!f) return;
+        let ro: ResizeObserver | undefined;
+        const fit = () => {
+            const doc = f.contentDocument;
+            if (!doc?.body) return;
+            setH(doc.documentElement.scrollHeight);
+            ro?.disconnect();
+            ro = new ResizeObserver(() => setH(doc.documentElement.scrollHeight));
+            ro.observe(doc.body);
+        };
+        f.addEventListener('load', fit);
+        fit();
+        return () => { f.removeEventListener('load', fit); ro?.disconnect(); };
+    }, []);
+    if (!post.project) return null;
+    const src = post.project + (post.project.includes('?') ? '&' : '?') + 'embed=1';
+    return <iframe ref={ref} className="post-writeup" src={src} title={post.title} scrolling="no" style={{ height: h }} />;
+};
+
 // MathJax 3 (TeX in, SVG out), fetched only for posts that contain math.
 // It typesets just the post body, so code blocks and the rest of the page are
 // never scanned; until it finishes the TeX stays hidden (see Blog.css).
@@ -107,7 +134,7 @@ const PostIndex: React.FC = () => (
 
 const PostView: React.FC<{ post: Post }> = ({ post }) => {
     const { nodes, headings } = useMemo(
-        () => renderMarkdown(post.body, { demo: () => <DemoEmbed post={post} />, simulator: () => <DemoEmbed post={post} /> }),
+        () => renderMarkdown(post.body, { demo: () => <DemoEmbed post={post} />, simulator: () => <DemoEmbed post={post} />, writeup: () => <WriteupEmbed post={post} /> }),
         [post],
     );
     const i = posts.indexOf(post);
@@ -146,7 +173,7 @@ const PostView: React.FC<{ post: Post }> = ({ post }) => {
                 </div>
                 <div className="post-meta">
                     <span className="term-meta">{formatDate(post.date)}</span>
-                    <span>{readingTime(post.body)} min read</span>
+                    <span>{post.meta.minutes ?? readingTime(post.body)} min read</span>
                     <StatsMeta stats={stats} />
                     {post.tags.map((t) => <span key={t} className="post-tag">#{t}</span>)}
                 </div>
