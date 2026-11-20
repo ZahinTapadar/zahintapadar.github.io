@@ -670,3 +670,16 @@
   background: #000;
   margin: 0 0 2rem;
 }
+
+.post-writeup-wrap {
+  position: relative;
+}
+
+.post-writeup-anchor {
+  position: absolute;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  scroll-margin-top: 1.5rem;
+  pointer-events: none;
+}
