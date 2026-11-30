@@ -1,17 +1,16 @@
 import { useTheme, type ThemeId } from './theme';
 
-import evAvatar from '../assets/pfp-cyberpunk.png';
-import evProjects from '../assets/project.jpg';
-import evWriting from '../assets/blog.png';
-import evExperience from '../assets/exp.jpg';
-import evStack from '../assets/techstack.jpeg';
-import evName from '../assets/icon_star.jpg';
-import evDivider from '../assets/endline.png';
-import evPlay from '../assets/play.png';
-import evFirst from '../assets/first.jpg';
-import evAside from '../assets/bgblr2.jpg';
-import evLast from '../assets/last.jpg';
-import evEof from '../assets/edge.jpeg';
+import ehAvatar from '../assets/themes/event-horizon/avatar.webp';
+import ehProjects from '../assets/themes/event-horizon/projects.webp';
+import ehWriting from '../assets/themes/event-horizon/writing.webp';
+import ehExperience from '../assets/themes/event-horizon/experience.webp';
+import ehStack from '../assets/themes/event-horizon/stack.webp';
+import ehName from '../assets/themes/event-horizon/ring.svg';
+import ehDivider from '../assets/themes/event-horizon/divider.svg';
+import ehFirst from '../assets/themes/event-horizon/first.webp';
+import ehAside from '../assets/themes/event-horizon/aside.webp';
+import ehLast from '../assets/themes/event-horizon/last.webp';
+import ehEof from '../assets/themes/event-horizon/eof.webp';
 
 import lbAvatar from '../assets/themes/lovebites/avatar.webp';
 import lbProjects from '../assets/themes/lovebites/projects.webp';
@@ -47,15 +46,15 @@ export interface ThemeArt {
 
 export const ART: Record<ThemeId, ThemeArt> = {
     'event-horizon': {
-        avatar: evAvatar,
-        name: evName,
-        icons: { projects: evProjects, writing: evWriting, experience: evExperience, stack: evStack },
-        divider: evDivider,
-        first: evFirst,
-        aside: evAside,
-        last: evLast,
-        eof: evEof,
-        play: evPlay,
+        avatar: ehAvatar,
+        name: ehName,
+        icons: { projects: ehProjects, writing: ehWriting, experience: ehExperience, stack: ehStack },
+        divider: ehDivider,
+        first: ehFirst,
+        aside: ehAside,
+        last: ehLast,
+        eof: ehEof,
+        play: null,
     },
     lovebites: {
         avatar: lbAvatar,
