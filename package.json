@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
+    "games": "node scripts/build-games.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
