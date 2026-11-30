@@ -14,8 +14,8 @@
   "planned": null,
   "excerpt": null,
   "cover": "/books/covers/1984.webp",
-  "color": "#43363a",
-  "ink": "#f3eee4"
+  "color": "#ebecea",
+  "ink": "#1a1612"
  },
  {
   "slug": "crime-and-punishment",
@@ -32,7 +32,7 @@
   "planned": null,
   "excerpt": null,
   "cover": "/books/covers/crime-and-punishment.webp",
-  "color": "#82232e",
+  "color": "#62302e",
   "ink": "#f3eee4"
  },
  {
@@ -50,8 +50,8 @@
   "planned": null,
   "excerpt": null,
   "cover": "/books/covers/les-miserables.webp",
-  "color": "#f2eae5",
-  "ink": "#1a1612"
+  "color": "#242424",
+  "ink": "#f3eee4"
  },
  {
   "slug": "lycoris-recoil-ordinary-days",
@@ -86,8 +86,8 @@
   "planned": null,
   "excerpt": null,
   "cover": "/books/covers/the-book-of-knowledge.webp",
-  "color": "#f5e5e8",
-  "ink": "#1a1612"
+  "color": "#0a76ab",
+  "ink": "#f3eee4"
  },
  {
   "slug": "the-brothers-karamazov",
@@ -104,7 +104,7 @@
   "planned": null,
   "excerpt": null,
   "cover": "/books/covers/the-brothers-karamazov.webp",
-  "color": "#312a2d",
+  "color": "#960703",
   "ink": "#f3eee4"
  },
  {
@@ -122,7 +122,7 @@
   "planned": null,
   "excerpt": null,
   "cover": "/books/covers/the-handmaid-s-tale.webp",
-  "color": "#ca1734",
+  "color": "#9e2012",
   "ink": "#f3eee4"
  },
  {
@@ -140,8 +140,8 @@
   "planned": null,
   "excerpt": "A mask worn long enough stops being a mask and becomes the only face anyone can find.",
   "cover": "/books/covers/no-longer-human.webp",
-  "color": "#272224",
-  "ink": "#f3eee4"
+  "color": "#fffff7",
+  "ink": "#1a1612"
  },
  {
   "slug": "the-final-empire",
