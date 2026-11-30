@@ -208,6 +208,10 @@
   object-fit: cover;
   object-position: var(--art-pos, center);
   border-radius: var(--radius-img);
+  -webkit-mask-image: var(--art-mask);
+  mask-image: var(--art-mask);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
 }
 
 .minimal-artwork.is-wide img {
@@ -505,7 +509,7 @@
 .minimal-contrib-cell.level-1 { background: rgba(var(--accent-rgb), 0.3); }
 .minimal-contrib-cell.level-2 { background: rgba(var(--accent-rgb), 0.55); }
 .minimal-contrib-cell.level-3 { background: rgba(var(--accent-rgb), 0.8); }
-.minimal-contrib-cell.level-4 { background: var(--accent-fill); }
+.minimal-contrib-cell.level-4 { background: var(--cell-4); }
 
 @keyframes contrib-pop {
   to {
