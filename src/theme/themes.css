@@ -1,8 +1,6 @@
 /* Themes. One token block per theme on <html data-theme="...">; components only
    ever read the tokens (never a hex), so adding a theme means adding a block here
-   and an entry in art.ts. Switching is in theme.ts / ThemeToggle.tsx.
-
-   Rich mode keeps its own --color-* variables and ignores all of this. */
+   and an entry in art.ts. Switching is in theme.ts / ThemeToggle.tsx. */
 
 /* ── event horizon: the dark twin (palette: event-horizon-macos nvim colorscheme + Obsidian theme) ──
    Ink-black sky, ice-white light, a cool blue accent; ember (the disk's rim) only where a
@@ -203,21 +201,17 @@ html[data-theme='lovebites'] {
   --g-scrim: rgba(253, 242, 244, 0.82);
 }
 
-html[data-mode='rich'] {
-  color-scheme: light;
-}
-
 /* the normal-mode page owns the whole canvas, including overscroll */
-html:not([data-mode='rich']) body {
+body {
   background-color: var(--bg);
 }
 
 /* the sky sits on the page element too, which paints over the body */
-html:not([data-mode='rich']) .minimal-portfolio {
+.minimal-portfolio {
   background-image: var(--sky);
 }
 
-html:not([data-mode='rich']) body::after {
+body::after {
   opacity: var(--grain);
 }
 

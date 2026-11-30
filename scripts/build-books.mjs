@@ -107,7 +107,7 @@ const books = notes(reading).map((file) => {
 const when = (b) => b.finished ?? b.started ?? ''
 const fin = books.filter((b) => b.status === 'finished').sort((a, b) => when(a).localeCompare(when(b)) || a.title.localeCompare(b.title))
 const todo = books.filter((b) => b.status !== 'finished').sort((a, b) => a.planIdx - b.planIdx || (a.readOrder ?? 1e9) - (b.readOrder ?? 1e9) || a.title.localeCompare(b.title))
-const sorted = [...fin, ...todo].map(({ planIdx, ...b }) => b) // eslint-disable-line no-unused-vars
+const sorted = [...fin, ...todo].map(({ planIdx, ...b }) => b)
 mkdirSync(join(root, 'src/books'), { recursive: true })
 writeFileSync(join(root, 'src/books/books.json'), JSON.stringify(sorted, null, 1) + '\n')
 const done = books.filter((b) => b.status === 'finished').length

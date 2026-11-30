@@ -10,10 +10,6 @@ import { posts } from '../blog/posts';
 import { useArt, type ThemeArt } from '../theme/art';
 import ThemeToggle from '../theme/ThemeToggle';
 
-interface MinimalPortfolioProps {
-    onToggleMode: () => void;
-}
-
 interface Work { id: number; slug?: string; title: string; year: string; detail?: string; link: string; post?: string }
 
 // The three current builds lead; everything older sits in a dimmed archive
@@ -248,7 +244,7 @@ const Contact: React.FC = () => (
     </section>
 );
 
-const MinimalPortfolio: React.FC<MinimalPortfolioProps> = ({ onToggleMode }) => {
+const MinimalPortfolio: React.FC = () => {
     const art = useArt();
     const [time, setTime] = useState(new Date().toLocaleTimeString());
     const [isPlayModalOpen, setIsPlayModalOpen] = useState(false);
@@ -302,7 +298,6 @@ const MinimalPortfolio: React.FC<MinimalPortfolioProps> = ({ onToggleMode }) => 
                         <a href="/blog/">[blog]</a>
                         <a href="/books/">[books]</a>
                         <a href="/games/">[games]</a>
-                        <button onClick={onToggleMode} title="switch to the full visual portfolio">[rich_mode]</button>
                     </nav>
                 </div>
 
