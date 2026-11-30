@@ -1,4 +1,4 @@
-import { defineConfig, type Plugin } from 'vite'
+import { createServer, defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import { readFileSync, readdirSync, mkdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -60,9 +60,37 @@ function blogPages(): Plugin {
   }
 }
 
+// Pre-renders the React pages listed in src/prerender.tsx into the built HTML, so the first paint
+// does not wait for JavaScript; the page's main.tsx then hydrates the markup instead of replacing it.
+function prerender(): Plugin {
+  let outDir = ''
+  return {
+    name: 'prerender',
+    apply: 'build',
+    configResolved(config) {
+      outDir = resolve(config.root, config.build.outDir)
+    },
+    async closeBundle() {
+      // a bare dev server just to load the TSX/CSS/JSON graph in Node; configFile: false keeps it from re-running these plugins
+      const server = await createServer({ configFile: false, plugins: [react()], appType: 'custom', server: { middlewareMode: true }, logLevel: 'silent' })
+      try {
+        const { pages } = await server.ssrLoadModule('/src/prerender.tsx')
+        for (const [file, render] of Object.entries(pages as Record<string, () => string>)) {
+          const path = resolve(outDir, file)
+          const html = readFileSync(path, 'utf8')
+          if (!html.includes('<div id="root"></div>')) throw new Error(`prerender: no empty #root in ${file}`)
+          writeFileSync(path, html.replace('<div id="root"></div>', () => `<div id="root">${render()}</div>`))
+        }
+      } finally {
+        await server.close()
+      }
+    },
+  }
+}
+
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), blogPages()],
+  plugins: [react(), blogPages(), prerender()],
   build: {
     rollupOptions: {
       input: {

@@ -226,6 +226,16 @@ body::after {
   white-space: nowrap;
 }
 
+.theme-toggle [data-theme-label] {
+  display: none;
+}
+
+html:not([data-theme]) .theme-toggle [data-theme-label='event-horizon'],
+html[data-theme='event-horizon'] .theme-toggle [data-theme-label='event-horizon'],
+html[data-theme='lovebites'] .theme-toggle [data-theme-label='lovebites'] {
+  display: inline;
+}
+
 .theme-toggle:hover {
   color: var(--accent);
   text-decoration: underline;
