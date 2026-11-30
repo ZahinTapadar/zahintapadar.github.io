@@ -48,6 +48,14 @@ const inkFor = (color: string, veil = 0, bg = '#000') => {
     return lum(a.map((v, i) => v * (1 - veil) + b[i] * veil)) > 0.179 ? '#000' : '#fff';
 };
 
+// Fetch a cover ahead of the click that opens it, once per book
+const warmed = new Set<string>();
+const warm = (src: string | null) => {
+    if (!src || warmed.has(src)) return;
+    warmed.add(src);
+    new Image().src = src;
+};
+
 // A stable pseudo-random 0..1 per book, so spines differ in size but never reshuffle
 const rand = (s: string, salt: number) => {
     let h = 2166136261 ^ salt;
@@ -332,7 +340,8 @@ const Shelf: React.FC<ShelfProps> = ({ items, name, initial, open, setOpen, dim 
                                     aria-label={label(b, i)}
                                     aria-expanded="false"
                                     tabIndex={i === active ? 0 : -1}
-                                    onFocus={() => setActive(i)}
+                                    onFocus={() => { setActive(i); warm(b.cover); }}
+                                    onPointerEnter={() => warm(b.cover)}
                                     onClick={() => toggle(b.slug)}
                                 >
                                     <span className="spine-title">{b.title}</span>
