@@ -1,0 +1,247 @@
+/* /books/: a bookcase. Every colour is a custom property so a theme can restyle it.
+   Base tokens (from .minimal-portfolio): --bg --fg --fg-2 --dim --line --accent --accent-rgb.
+   Optional extras a theme may set, with the defaults below derived from the base tokens:
+     --case-top --case-bot   back panel of the shelf, top to bottom
+     --shelf --shelf-edge    the board, and its lit front edge
+     --spine-hi --spine-lo   cylinder shading across a spine (left highlight, right shadow)
+     --next-veil             how far the roadmap shelf fades into --bg (0..1)
+   Spine colours come from the data (each cover's dominant colour), not from the theme. */
+.books {
+  --b-case-top: var(--case-top, color-mix(in srgb, var(--fg) 4%, var(--bg)));
+  --b-case-bot: var(--case-bot, color-mix(in srgb, var(--fg) 11%, var(--bg)));
+  --b-board: var(--shelf, color-mix(in srgb, var(--fg) 24%, var(--bg)));
+  --b-board-edge: var(--shelf-edge, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+  --b-hi: var(--spine-hi, rgba(255, 255, 255, 0.18));
+  --b-lo: var(--spine-lo, rgba(0, 0, 0, 0.4));
+  --b-veil: var(--next-veil, 0.42);
+  --k: 1; /* spine scale */
+}
+
+.books .minimal-container { max-width: 980px; }
+
+.books a.books-home { color: var(--fg); }
+
+.books h1.books-title {
+  font-size: 2em;
+  line-height: 1.25;
+  margin: 0.5rem 0 0.5rem;
+  color: var(--fg);
+}
+
+.books-lede { color: var(--fg-2); margin-bottom: 2.5rem; }
+
+.books h2.shelf-title {
+  font-size: 1em;
+  margin: 2.5rem 0 1.1rem;
+  color: var(--fg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.9rem;
+}
+.shelf-title span { color: var(--dim); font-size: 0.87em; }
+
+.books-note { color: var(--dim); font-size: 0.87em; margin: 0; }
+
+.books-eof {
+  margin: 3rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--line);
+  color: var(--dim);
+  font-size: 0.87em;
+}
+
+/* the case */
+.case {
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, var(--b-case-top), var(--b-case-bot));
+}
+
+.case-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+.case-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  min-width: 100%;
+}
+
+.spines {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  padding: 46px 22px 0; /* headroom: a pulled-out spine rises 14px, the year labels sit above */
+}
+
+.board {
+  position: relative;
+  height: 16px;
+  background: linear-gradient(180deg, var(--b-board-edge) 0 2px, var(--b-board) 2px);
+}
+/* the dark where spines meet the board */
+.board::before {
+  content: '';
+  position: absolute;
+  inset: auto 0 100% 0;
+  height: 14px;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.3), transparent);
+  pointer-events: none;
+}
+
+/* a spine */
+.spine {
+  position: relative;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: calc(var(--w) * var(--k) * 1px);
+  height: calc(var(--h) * var(--k) * 1px);
+  padding: 14px 0 10px;
+  border: 0;
+  border-radius: 2px 2px 0 0;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  background-color: var(--c);
+  background-image:
+    linear-gradient(180deg,
+      transparent 0 8px,
+      color-mix(in srgb, var(--ink) 42%, transparent) 8px 10px,
+      transparent 10px calc(100% - 10px),
+      color-mix(in srgb, var(--ink) 42%, transparent) calc(100% - 10px) calc(100% - 8px),
+      transparent calc(100% - 8px)),
+    linear-gradient(90deg, var(--b-hi), transparent 24%, transparent 68%, var(--b-lo));
+  box-shadow: inset 1px 0 0 rgba(255, 255, 255, 0.1), inset -1px 0 0 rgba(0, 0, 0, 0.35);
+}
+
+.is-dim .spine {
+  background-color: color-mix(in srgb, var(--c) calc((1 - var(--b-veil)) * 100%), var(--bg));
+}
+
+.spine-title {
+  writing-mode: vertical-rl;
+  max-height: calc(100% - 26px);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 6px;
+}
+
+.spine-n { font-size: 0.65rem; opacity: 0.85; font-variant-numeric: tabular-nums; }
+
+.spine:hover,
+.spine.is-active { transform: translateY(-14px); }
+
+.spine.is-apart { margin-left: 12px; }
+
+/* the last book on the lit shelf leans on the row */
+.spine.is-lean {
+  margin-left: calc(var(--h) * 0.14px * var(--k));
+  transform-origin: 100% 100%;
+  transform: rotate(-8deg);
+}
+.spine.is-lean:hover,
+.spine.is-lean.is-active { transform: rotate(-8deg) translateY(-10px); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .spine { transition: transform 0.18s ease-out; }
+}
+
+/* holds the lit shelf's last book */
+.bookend {
+  flex: none;
+  align-self: flex-end;
+  width: 8px;
+  height: 120px;
+  margin-left: 4px;
+  background: linear-gradient(90deg, var(--b-board-edge), var(--b-board));
+}
+
+/* roadmap year markers */
+.year {
+  position: relative;
+  flex: none;
+  align-self: stretch;
+  width: 0;
+  margin: 0 10px 0 8px;
+  border-left: 1px dashed var(--line);
+}
+.year b {
+  position: absolute;
+  top: -26px;
+  left: 6px;
+  font-weight: normal;
+  font-size: 0.75rem;
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+/* the open book */
+.inspector { margin: 1.25rem 0 0; min-height: 15.5rem; }
+.inspector .term-prompt { margin-bottom: 1rem; }
+
+.inspector-body {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.inspector-cover {
+  width: 128px;
+  aspect-ratio: 2 / 3;
+  border: 1px solid var(--line);
+  background: var(--c);
+}
+.inspector-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.inspector-when { margin: 0; color: var(--dim); font-size: 0.87em; }
+
+.books h3.inspector-title {
+  margin: 0.2rem 0 0.1rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5em;
+  line-height: 1.2;
+  color: var(--fg);
+}
+
+.inspector-by { margin: 0 0 0.75rem; color: var(--fg-2); font-size: 0.93em; }
+
+.inspector-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 0.75rem;
+  color: var(--fg-2);
+  font-size: 0.87em;
+}
+.pips { display: inline-flex; gap: 3px; }
+.pips i { width: 8px; height: 8px; background: var(--line); }
+.pips i.on { background: var(--accent); }
+
+.inspector-excerpt {
+  margin: 0;
+  padding-left: 0.9rem;
+  border-left: 1px solid var(--line);
+  color: var(--fg-2);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .books { --k: 0.8; }
+  .spines { padding-inline: 14px; }
+  .inspector-body { grid-template-columns: 96px minmax(0, 1fr); gap: 1rem; }
+  .inspector-cover { width: 96px; }
+  .books h3.inspector-title { font-size: 1.25em; }
+}
