@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Theme before first paint (mirrors src/theme/theme.ts): saved choice, else the system's light/dark -->
+    <script>
+      (function () {
+        var d = document.documentElement, t;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'lovebites' && t !== 'event-horizon') t = matchMedia('(prefers-color-scheme: light)').matches ? 'lovebites' : 'event-horizon';
+        d.dataset.theme = t;
+      })();
+    </script>
+    <title>books — zahin</title>
+    <meta name="description" content="Books Zahin Tapadar has read, and the reading plan up to 2031, on a shelf." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="books — zahin" />
+    <meta property="og:description" content="Books Zahin Tapadar has read, and the reading plan up to 2031, on a shelf." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/books/main.tsx"></script>
+  </body>
+</html>

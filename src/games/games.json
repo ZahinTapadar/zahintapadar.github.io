@@ -1,0 +1,4060 @@
+[
+ {
+  "id": 107410,
+  "name": "Arma 3",
+  "minutes": 49885,
+  "last": "2026-08-30",
+  "genres": [
+   "Action",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Bohemia Interactive",
+  "desc": "Experience true combat gameplay in a massive military sandbox. Deploy with a wide variety of single- and multiplayer content, a massive arsenal of modern weapons and vehicles, and limitless opportunities for content…",
+  "poster": true
+ },
+ {
+  "id": 1938090,
+  "name": "Call of Duty",
+  "minutes": 19179,
+  "last": "2025-05-01",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Treyarch",
+  "desc": "The Call of Duty® experience supports Modern Warfare® 4, Black Ops 7 and Call of Duty®: Warzone™.",
+  "poster": true
+ },
+ {
+  "id": 1091500,
+  "name": "Cyberpunk 2077",
+  "minutes": 12533,
+  "last": "2026-11-11",
+  "genres": [
+   "RPG"
+  ],
+  "dev": "CD PROJEKT RED",
+  "desc": "Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
+  "poster": true
+ },
+ {
+  "id": 505460,
+  "name": "Foxhole",
+  "minutes": 12031,
+  "last": "2026-03-13",
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer"
+  ],
+  "dev": "Siege Camp",
+  "desc": "Foxhole is a massively multiplayer game where thousands of players shape the outcome of a persistent online war. Every individual soldier is a player that contributes to the war effort through logistics, base building,…",
+  "poster": true
+ },
+ {
+  "id": 394360,
+  "name": "Hearts of Iron IV",
+  "minutes": 11603,
+  "last": "2026-09-11",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Paradox Development Studio",
+  "desc": "Victory is at your fingertips! Your ability to lead your nation is your supreme weapon, the strategy game Hearts of Iron IV lets you take command of any nation in World War II; the most engaging conflict in world…",
+  "poster": true
+ },
+ {
+  "id": 1811260,
+  "name": "EA SPORTS FIFA 23",
+  "minutes": 8426,
+  "last": "2023-12-23",
+  "genres": [
+   "Simulation",
+   "Sports"
+  ],
+  "dev": "EA Canada",
+  "desc": "FIFA 23 brings The World’s Game to the pitch, with HyperMotion2 Technology, men’s and women’s FIFA World Cup™, women’s club teams, cross-play features**, and more.",
+  "poster": true
+ },
+ {
+  "id": 393380,
+  "name": "Squad",
+  "minutes": 7618,
+  "last": "2026-05-01",
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer"
+  ],
+  "dev": "Offworld",
+  "desc": "Squad is a tactical FPS that provides authentic combat experiences through teamwork, communication, and realistic combat. It bridges the gap between arcade shooter and military realism with 100-player battles,…",
+  "poster": true
+ },
+ {
+  "id": 236850,
+  "name": "Europa Universalis IV",
+  "minutes": 7101,
+  "last": "2025-11-22",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Paradox Development Studio",
+  "desc": "Rule your land and dominate the world with unparalleled freedom, depth and historical accuracy. Write a new history of the world and build an empire for the ages.",
+  "poster": true
+ },
+ {
+  "id": 1086940,
+  "name": "Baldur's Gate 3",
+  "minutes": 4920,
+  "last": "2025-11-01",
+  "genres": [
+   "Adventure",
+   "RPG",
+   "Strategy"
+  ],
+  "dev": "Larian Studios",
+  "desc": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
+  "poster": true
+ },
+ {
+  "id": 553850,
+  "name": "HELLDIVERS 2",
+  "minutes": 4001,
+  "last": "2026-11-17",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Arrowhead Game Studios",
+  "desc": "The Galaxy’s Last Line of Offence. Enlist in the Helldivers and join the fight for freedom across a hostile galaxy in a fast, frantic, and ferocious third-person shooter.",
+  "poster": true
+ },
+ {
+  "id": 1245620,
+  "name": "ELDEN RING",
+  "minutes": 3622,
+  "last": "2024-11-24",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "dev": "FromSoftware, Inc.",
+  "desc": "THE CRITICALLY ACCLAIMED FANTASY ACTION RPG. Rise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands Between.",
+  "poster": true
+ },
+ {
+  "id": 281990,
+  "name": "Stellaris",
+  "minutes": 3511,
+  "last": "2025-09-28",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Paradox Development Studio",
+  "desc": "Explore a galaxy full of wonders in this sci-fi grand strategy game from Paradox Development Studios. Interact with diverse alien races, discover strange new worlds with unexpected events and expand the reach of your…",
+  "poster": true
+ },
+ {
+  "id": 1158310,
+  "name": "Crusader Kings III",
+  "minutes": 2802,
+  "last": "2026-09-02",
+  "genres": [
+   "RPG",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Paradox Development Studio",
+  "desc": "Love, fight, scheme, and claim greatness. Determine your noble house’s legacy in the sprawling grand strategy of Crusader Kings III. Death is only the beginning as you guide your dynasty’s bloodline in the rich and…",
+  "poster": true
+ },
+ {
+  "id": 3527290,
+  "name": "PEAK",
+  "minutes": 2787,
+  "last": "2025-11-09",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Team PEAK",
+  "desc": "PEAK is a co-op climbing game where the slightest mistake can spell your doom. Either solo or as a group of lost nature scouts, your only hope of rescue from a mysterious island is to scale the mountain at its center.…",
+  "poster": false
+ },
+ {
+  "id": 1142710,
+  "name": "Total War: WARHAMMER III",
+  "minutes": 2511,
+  "last": "2026-08-30",
+  "genres": [
+   "Action",
+   "Strategy"
+  ],
+  "dev": "CREATIVE ASSEMBLY",
+  "desc": "The cataclysmic conclusion to the Total War: WARHAMMER trilogy is here. Rally your forces and step into the Realm of Chaos, a dimension of mind-bending horror where the very fate of the world will be decided. Will you…",
+  "poster": true
+ },
+ {
+  "id": 400750,
+  "name": "Call to Arms - Gates of Hell: Ostfront",
+  "minutes": 2111,
+  "last": "2026-11-29",
+  "genres": [
+   "Action",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Barbedwire Studios",
+  "desc": "Call to Arms - Gates of Hell is a realistic RTS/ RTT game that offers endless replay value. Command all types of troops in historical singleplayer, dynamic campaign, PvP and PvE battles. Are you ready for some serious…",
+  "poster": true
+ },
+ {
+  "id": 1449690,
+  "name": "The Walking Dead: The Telltale Definitive Series",
+  "minutes": 1823,
+  "last": "2023-09-05",
+  "genres": [
+   "Adventure"
+  ],
+  "dev": "Skybound Games",
+  "desc": "The Walking Dead: The Telltale Definitive Series contains all 4 Seasons, 400 Days, and The Walking Dead: Michonne, which includes over 50 hours of gameplay across 23 unique episodes.",
+  "poster": true
+ },
+ {
+  "id": 534380,
+  "name": "Dying Light 2 Stay Human: Reloaded Edition",
+  "minutes": 1784,
+  "last": "2025-09-22",
+  "genres": [
+   "Action",
+   "Adventure",
+   "RPG"
+  ],
+  "dev": "Techland",
+  "desc": "Humanity is fighting a losing battle against the virus. Experience a post-apocalyptic open world overrun by hordes of zombies, where your parkour and combat skills are key to survival. Traverse the City freely during…",
+  "poster": true
+ },
+ {
+  "id": 1144200,
+  "name": "Ready or Not",
+  "minutes": 1778,
+  "last": "2025-12-19",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "VOID Interactive",
+  "desc": "Ready or Not is an intense, tactical, first-person shooter that depicts a modern-day world in which SWAT police units are called to defuse hostile and confronting situations.",
+  "poster": true
+ },
+ {
+  "id": 236390,
+  "name": "War Thunder",
+  "minutes": 1762,
+  "last": "2025-12-22",
+  "genres": [
+   "Action",
+   "Massively Multiplayer",
+   "Simulation"
+  ],
+  "dev": "Gaijin Entertainment",
+  "desc": "War Thunder is the most comprehensive free-to-play, cross-platform, MMO military game dedicated to aviation, armoured vehicles, and naval craft, from the early 20th century to the most advanced modern combat units. Join…",
+  "poster": true
+ },
+ {
+  "id": 636480,
+  "name": "Ravenfield",
+  "minutes": 1658,
+  "last": "2026-11-28",
+  "genres": [
+   "Action",
+   "Indie",
+   "Early Access"
+  ],
+  "dev": "SteelRaven7",
+  "desc": "Fight upon the Ravenfield together with your Eagle allies! Take down those pesky Ravens using helicopters, tanks, guns, and active ragdoll physics!",
+  "poster": true
+ },
+ {
+  "id": 275850,
+  "name": "No Man's Sky",
+  "minutes": 1618,
+  "last": "2026-09-22",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Hello Games",
+  "desc": "No Man's Sky is a game about exploration and survival in an infinite procedurally generated universe.",
+  "poster": true
+ },
+ {
+  "id": 739630,
+  "name": "Phasmophobia",
+  "minutes": 1566,
+  "last": "2026-03-13",
+  "genres": [
+   "Action",
+   "Indie",
+   "Early Access"
+  ],
+  "dev": "Kinetic Games",
+  "desc": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much…",
+  "poster": true
+ },
+ {
+  "id": 225540,
+  "name": "Just Cause 3",
+  "minutes": 1495,
+  "last": "2023-10-25",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Avalanche Studios",
+  "desc": "With over 1000 km² of complete freedom from sky to seabed, Rico Rodriguez returns to unleash chaos in the most creative and explosive ways imaginable.",
+  "poster": false
+ },
+ {
+  "id": 268500,
+  "name": "XCOM 2",
+  "minutes": 1430,
+  "last": "2024-11-24",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "Firaxis Games",
+  "desc": "XCOM 2 is the sequel to XCOM: Enemy Unknown, the 2012 award-winning strategy game of the year. Earth has changed and is now under alien rule. Facing impossible odds you must rebuild XCOM, and ignite a global resistance…",
+  "poster": false
+ },
+ {
+  "id": 1145360,
+  "name": "Hades",
+  "minutes": 1349,
+  "last": "2024-07-06",
+  "genres": [
+   "Action",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Supergiant Games",
+  "desc": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre.",
+  "poster": false
+ },
+ {
+  "id": 498240,
+  "name": "Batman - The Telltale Series",
+  "minutes": 1274,
+  "last": "2023-09-09",
+  "genres": [
+   "Adventure"
+  ],
+  "dev": "Telltale",
+  "desc": "Enter the fractured psyche of Bruce Wayne and discover the powerful and far-reaching consequences of your choices as the Dark Knight.",
+  "poster": false
+ },
+ {
+  "id": 1118200,
+  "name": "People Playground",
+  "minutes": 1217,
+  "last": "2026-11-09",
+  "genres": [
+   "Action",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "mestiez",
+  "desc": "Shoot, stab, burn, poison, tear, vaporise, or crush ragdolls in a large open space.",
+  "poster": false
+ },
+ {
+  "id": 460930,
+  "name": "Tom Clancy's Ghost Recon Wildlands",
+  "minutes": 1209,
+  "last": "2023-05-12",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Ubisoft Paris",
+  "desc": "Lead your elite team of Ghosts in this tactical third-person shooter. Explore a massive open world, infiltrate and destroy the deadly Santa Blanca cartel, and save Bolivia and its people.",
+  "poster": false
+ },
+ {
+  "id": 1222140,
+  "name": "Detroit: Become Human",
+  "minutes": 1162,
+  "last": "2024-03-28",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Quantic Dream",
+  "desc": "Detroit: Become Human puts the destiny of both mankind and androids in your hands, taking you to a near future where machines have become more intelligent than humans. Every choice you make affects the outcome of the…",
+  "poster": false
+ },
+ {
+  "id": 1272160,
+  "name": "The Life and Suffering of Sir Brante",
+  "minutes": 1110,
+  "last": "2025-12-07",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Sever",
+  "desc": "A narrative-driven hardcore RPG set in a gritty world ruled by real but unrelenting gods. Set out on a challenging lifetime journey, where every choice has a price and entails consequences. Will you become an…",
+  "poster": false
+ },
+ {
+  "id": 2630,
+  "name": "Call of Duty 2",
+  "minutes": 1108,
+  "last": "2026-11-09",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Infinity Ward",
+  "desc": "Call of Duty® 2 redefines the cinematic intensity and chaos of battle as seen through the eyes of ordinary soldiers fighting together in epic WWII conflicts. The sequel to 2003's Call of Duty, winner of over 80 Game of…",
+  "poster": false
+ },
+ {
+  "id": 319630,
+  "name": "Life is Strange - Episode 1",
+  "minutes": 1097,
+  "last": "2024-06-15",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "DONTNOD Entertainment",
+  "desc": "Episode 1 now FREE! Life is Strange is an award-winning and critically acclaimed episodic adventure game that allows the player to rewind time and affect the past, present and future.",
+  "poster": false
+ },
+ {
+  "id": 1359090,
+  "name": "Zero Hour",
+  "minutes": 1059,
+  "last": "2022-08-17",
+  "genres": [
+   "Action",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "AttritoM7 Productions",
+  "desc": "Zero Hour is a tactical FPS with online team-based game play that takes place in a variety of fictional locations interpreted in Bangladesh with Real-life scale &amp; resource management. It brings a grounded, close…",
+  "poster": false
+ },
+ {
+  "id": 502500,
+  "name": "ACE COMBAT 7: SKIES UNKNOWN",
+  "minutes": 1036,
+  "last": "2025-02-26",
+  "genres": [
+   "Action",
+   "Simulation"
+  ],
+  "dev": "Bandai Namco Studios Inc.",
+  "desc": "Become an ace pilot and soar through photorealistic skies with full 360 degree movement; down enemy aircraft and experience the thrill of engaging in realistic sorties! Aerial combat has never looked or felt better!",
+  "poster": false
+ },
+ {
+  "id": 495420,
+  "name": "State of Decay 2: Juggernaut Edition",
+  "minutes": 985,
+  "last": "2023-10-27",
+  "genres": [
+   "Action",
+   "RPG",
+   "Simulation"
+  ],
+  "dev": "Undead Labs",
+  "desc": "The dead have risen and civilization has fallen. Now it's up to you to gather survivors, scavenge for resources and build a community in a post-apocalyptic world – a world where you define what it means to survive in…",
+  "poster": false
+ },
+ {
+  "id": 292030,
+  "name": "The Witcher 3: Wild Hunt — Remastered",
+  "minutes": 940,
+  "last": "2026-11-29",
+  "genres": [
+   "RPG"
+  ],
+  "dev": "CD PROJEKT RED",
+  "desc": "The Witcher 3: Wild Hunt — Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in…",
+  "poster": false
+ },
+ {
+  "id": 1174180,
+  "name": "Red Dead Redemption 2",
+  "minutes": 922,
+  "last": "2023-12-24",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Rockstar Games",
+  "desc": "Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to…",
+  "poster": false
+ },
+ {
+  "id": 304390,
+  "name": "FOR HONOR",
+  "minutes": 907,
+  "last": "2023-05-15",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Ubisoft Montreal",
+  "desc": "For Honor is a groundbreaking team-based PvP melee fighting game where Knights, Samurai, Vikings, Wu Lin, and more clash in endless battles. Pick unique heroes and master intense 4v4, 2v2, or 1v1 battles.",
+  "poster": false
+ },
+ {
+  "id": 1611740,
+  "name": "BattleBit Remastered Playtest",
+  "minutes": 891,
+  "last": "2023-06-10",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 2531310,
+  "name": "The Last of Us Part II Remastered",
+  "minutes": 887,
+  "last": "2025-09-07",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Naughty Dog LLC",
+  "desc": "Experience the winner of over 300 Game of the Year awards, now on PC. Discover Ellie and Abby’s story with graphical enhancements, gameplay modes like the roguelike survival experience No Return, and more.",
+  "poster": false
+ },
+ {
+  "id": 647960,
+  "name": "Rusted Warfare - RTS",
+  "minutes": 851,
+  "last": "2026-10-20",
+  "genres": [
+   "Indie",
+   "Strategy"
+  ],
+  "dev": "Corroding Games",
+  "desc": "{{An RTS inspired by the classics of the past!}} Making up for it's subpar retro graphics with fun gameplay and modern multi-threaded tech enabling huge battles to run smooth... Featuring singleplayer challenges,…",
+  "poster": false
+ },
+ {
+  "id": 4000,
+  "name": "Garry's Mod",
+  "minutes": 821,
+  "last": "2025-09-01",
+  "genres": [
+   "Casual",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Facepunch Studios",
+  "desc": "Garry's Mod is a physics sandbox. There aren't any predefined aims or goals. We give you the tools and leave you to play.",
+  "poster": false
+ },
+ {
+  "id": 1659040,
+  "name": "HITMAN World of Assassination",
+  "minutes": 820,
+  "last": "2026-11-29",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "IO Interactive A/S",
+  "desc": "Enter the world of the ultimate assassin. HITMAN World of Assassination delivers the definitive stealth action experience, putting you in the shoes of Agent 47, a master assassin. Explore immersive locations, uncover…",
+  "poster": false
+ },
+ {
+  "id": 1172380,
+  "name": "STAR WARS Jedi: Fallen Order",
+  "minutes": 784,
+  "last": "2024-11-24",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Respawn Entertainment",
+  "desc": "A galaxy-spanning adventure awaits in Star Wars Jedi: Fallen Order, a 3rd person action-adventure title from Respawn. An abandoned Padawan must complete his training, develop new powerful Force abilities, and master the…",
+  "poster": false
+ },
+ {
+  "id": 960990,
+  "name": "Beyond: Two Souls",
+  "minutes": 760,
+  "last": "2023-10-12",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Quantic Dream",
+  "desc": "A unique psychological action thriller delivered by A-list Hollywood performances by Elliot Page and Willem Dafoe, Beyond: Two Souls takes you on a thrilling journey across the globe as you play out the remarkable life…",
+  "poster": false
+ },
+ {
+  "id": 214950,
+  "name": "Total War: ROME II - Emperor Edition",
+  "minutes": 749,
+  "last": "2025-12-21",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "CREATIVE ASSEMBLY",
+  "desc": "Emperor Edition is the definitive edition of ROME II, featuring an improved politics system, overhauled building chains, rebalanced battles and improved visuals in both campaign and battleEmperor Edition contains all…",
+  "poster": false
+ },
+ {
+  "id": 282070,
+  "name": "This War of Mine",
+  "minutes": 749,
+  "last": "2024-08-19",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "11 bit studios",
+  "desc": "In This War Of Mine you do not play as an elite soldier, rather a group of civilians trying to survive in a besieged city; struggling with lack of food, medicine and constant danger from snipers and hostile scavengers.…",
+  "poster": false
+ },
+ {
+  "id": 736590,
+  "name": "Operation: Harsh Doorstop",
+  "minutes": 732,
+  "last": "2023-02-16",
+  "genres": [
+   "Action",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Drakeling Labs",
+  "desc": "Operation: Harsh Doorstop is the ultimate, free to play, tactical shooter sandbox. Play singleplayer, multiplayer, or co-op modes and explore thousands of community-created maps, weapons, and vehicles via the Steam…",
+  "poster": false
+ },
+ {
+  "id": 394510,
+  "name": "HELLDIVERS Dive Harder Edition",
+  "minutes": 705,
+  "last": "2026-05-12",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Arrowhead Game Studios",
+  "desc": "HELLDIVERS™ is a hardcore, cooperative, twin stick shooter. As part of the elite unit called the HELLDIVERS, players must work together to protect SUPER EARTH and defeat the enemies of mankind in an intense…",
+  "poster": false
+ },
+ {
+  "id": 1857090,
+  "name": "Norland",
+  "minutes": 680,
+  "last": "2025-09-12",
+  "genres": [
+   "RPG",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Long Jaunt",
+  "desc": "Lead your noble family in this medieval colony sim, facing off against class conflict, religious struggle, and political treachery. Tend to your people’s needs, uncover the lost knowledge of a fallen empire, and engage…",
+  "poster": false
+ },
+ {
+  "id": 250320,
+  "name": "The Wolf Among Us",
+  "minutes": 667,
+  "last": "2023-08-30",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "Telltale",
+  "desc": "From the makers of the 2012 Game of the Year: The Walking Dead, comes a thriller based on the award-winning Fables comic books. As Bigby Wolf you will discover that a brutal, bloody murder is just a taste of things to…",
+  "poster": false
+ },
+ {
+  "id": 244450,
+  "name": "Men of War: Assault Squad 2",
+  "minutes": 664,
+  "last": "2024-08-12",
+  "genres": [
+   "Action",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Digitalmindsoft",
+  "desc": "Men of War: Assault Squad 2 expands the real-time tactics series with new skirmish missions, massive multiplayer battles, enhanced visuals, improved AI, and full Direct Control. Command five factions across 65 maps, 250…",
+  "poster": false
+ },
+ {
+  "id": 412020,
+  "name": "Metro Exodus",
+  "minutes": 610,
+  "last": "2024-09-07",
+  "genres": [
+   "Action"
+  ],
+  "dev": "4A Games",
+  "desc": "Flee the shattered ruins of the Moscow Metro and embark on an epic, continent-spanning journey across the post-apocalyptic Russian wilderness. Explore vast, non-linear levels, lose yourself in an immersive, sandbox…",
+  "poster": false
+ },
+ {
+  "id": 1388880,
+  "name": "Doki Doki Literature Club Plus!",
+  "minutes": 590,
+  "last": "2025-02-07",
+  "genres": [
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Team Salvato",
+  "desc": "Welcome to the club! Write poems for your crush and experience the terror of school romance in this critically-acclaimed psychological horror story.",
+  "poster": false
+ },
+ {
+  "id": 1237970,
+  "name": "Titanfall 2",
+  "minutes": 577,
+  "last": "2022-12-12",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Respawn Entertainment",
+  "desc": "Respawn Entertainment gives you the most advanced titan technology in its new, single player campaign &amp; multiplayer experience. Combine &amp; conquer with new titans &amp; pilots, deadlier weapons, &amp;…",
+  "poster": false
+ },
+ {
+  "id": 383870,
+  "name": "Firewatch",
+  "minutes": 565,
+  "last": "2024-01-11",
+  "genres": [
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Campo Santo",
+  "desc": "Firewatch is a single-player first-person mystery set in the Wyoming wilderness, where your only emotional lifeline is the person on the other end of a handheld radio.",
+  "poster": false
+ },
+ {
+  "id": 2592160,
+  "name": "Dispatch",
+  "minutes": 544,
+  "last": "2025-11-12",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "AdHoc Studio",
+  "desc": "Dispatch is a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal…",
+  "poster": false
+ },
+ {
+  "id": 1281590,
+  "name": "The Dark Pictures Anthology: House of Ashes",
+  "minutes": 532,
+  "last": "2025-08-20",
+  "genres": [
+   "Adventure"
+  ],
+  "dev": "Supermassive Games",
+  "desc": "At the close of the Iraq War, Special Forces hunting for weapons of mass destruction unearth something far deadlier – a buried Sumerian temple containing a nest of unearthly creatures. To survive the night below, they…",
+  "poster": false
+ },
+ {
+  "id": 1030300,
+  "name": "Hollow Knight: Silksong",
+  "minutes": 515,
+  "last": "2025-11-28",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Team Cherry",
+  "desc": "Discover a vast, haunted kingdom in Hollow Knight: Silksong! Explore, fight and survive as you ascend to the peak of a land ruled by silk and song.",
+  "poster": false
+ },
+ {
+  "id": 1206560,
+  "name": "WorldBox - God Simulator",
+  "minutes": 502,
+  "last": "2026-11-07",
+  "genres": [
+   "Indie",
+   "Simulation",
+   "Early Access"
+  ],
+  "dev": "Maxim Karpenko",
+  "desc": "WorldBox is the ULTIMATE god simulator and sandbox game. A petri dish for your fantasy civilizations. Create your own world or destroy it using many powers. Watch civilizations grow, form kingdoms, colonize new lands,…",
+  "poster": false
+ },
+ {
+  "id": 1097840,
+  "name": "Gears 5",
+  "minutes": 493,
+  "last": "2023-12-03",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "The Coalition",
+  "desc": "From one of gaming’s most acclaimed sagas, Gears is bigger than ever. With all-out war descending, Kait Diaz breaks away to uncover her connection to the enemy and discovers the true danger to Sera – herself.",
+  "poster": false
+ },
+ {
+  "id": 529340,
+  "name": "Victoria 3",
+  "minutes": 482,
+  "last": "2025-12-26",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Paradox Development Studio",
+  "desc": "Paradox Development Studio invites you to build your ideal society in the tumult of the exciting and transformative 19th century. Balance the competing interests in your society and earn your place in the sun in…",
+  "poster": false
+ },
+ {
+  "id": 585420,
+  "name": "Trailmakers",
+  "minutes": 473,
+  "last": "2025-08-28",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Flashbulb",
+  "desc": "Build the ultimate vehicle and explore a vast open world filled with challenges and adventure. Play solo or team up with friends in multiplayer to conquer the toughest obstacles. With a thrilling campaign mode and…",
+  "poster": false
+ },
+ {
+  "id": 2281730,
+  "name": "Combat Master: Season 5",
+  "minutes": 470,
+  "last": "2026-05-04",
+  "genres": [
+   "Action",
+   "Free To Play"
+  ],
+  "dev": "Alfa Bravo Inc",
+  "desc": "Join fast-paced action-packed combat. Play Combat Master -- AAA experience on any hardware. Best-in-class multiplayer gunfight. Next-level extreme performance. Lightning-speed loading time and a whole lot more.",
+  "poster": false
+ },
+ {
+  "id": 700330,
+  "name": "SCP: Secret Laboratory",
+  "minutes": 467,
+  "last": "2025-09-01",
+  "genres": [
+   "Action",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Northwood Studios",
+  "desc": "Deep within a secure underground facility, a sudden containment breach allows many of the secured anomalies to escape from their chambers. Assist the Foundation in re-securing the facility, help the Insurgency in their…",
+  "poster": false
+ },
+ {
+  "id": 105600,
+  "name": "Terraria",
+  "minutes": 455,
+  "last": "2026-08-28",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Re-Logic",
+  "desc": "Dig, fight, explore, build! Nothing is impossible in this action-packed adventure game. Four Pack also available!",
+  "poster": false
+ },
+ {
+  "id": 302670,
+  "name": "Call to Arms",
+  "minutes": 452,
+  "last": "2025-11-14",
+  "genres": [
+   "Action",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Digitalmindsoft",
+  "desc": "Call to Arms offers an innovative mix of real-time strategy and 3rd, as well as 1st person controls. Set in the time of modern warfare, the game offers realistically modeled vehicles and heavy weaponry. Command your…",
+  "poster": false
+ },
+ {
+  "id": 581320,
+  "name": "Insurgency: Sandstorm",
+  "minutes": 452,
+  "last": "2022-08-19",
+  "genres": [
+   "Action"
+  ],
+  "dev": "New World Interactive",
+  "desc": "Insurgency: Sandstorm is a hardcore tactical FPS built on lethal close-quarters combat and ruthless intensity. Every bullet count, every step matters, and teamwork is your only path to survival in the brutality of…",
+  "poster": false
+ },
+ {
+  "id": 677620,
+  "name": "Splitgate",
+  "minutes": 441,
+  "last": "2023-11-21",
+  "genres": [
+   "Action",
+   "Free To Play",
+   "Indie"
+  ],
+  "dev": "1047 Games",
+  "desc": "Splitgate is a free-to-play, fast-paced multiplayer shooter that features player-controlled portals. This sci-fi shooter takes the FPS genre to a new dimension with its portal mechanics, delivering high-flying,…",
+  "poster": false
+ },
+ {
+  "id": 1012880,
+  "name": "60 Seconds! Reatomized",
+  "minutes": 441,
+  "last": "2024-07-28",
+  "genres": [
+   "Adventure",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Robot Gentleman",
+  "desc": "The post-apocalyptic dark comedy is back - remastered and even more radioactive than before! Scavenge supplies, rescue your family, and stay alive in your fallout shelter. Make difficult decisions, hunt mutant…",
+  "poster": false
+ },
+ {
+  "id": 346010,
+  "name": "Besiege",
+  "minutes": 433,
+  "last": "2026-09-14",
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Spiderling Studios",
+  "desc": "Besiege is a physics building game about constructing medieval machines to annihilate armies, obliterate castles and overcome challenging obstacles. Conquer the campaign or skirmish with friends in Multiplayer!",
+  "poster": false
+ },
+ {
+  "id": 337000,
+  "name": "Deus Ex: Mankind Divided",
+  "minutes": 424,
+  "last": "2025-07-03",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "dev": "Eidos Montreal",
+  "desc": "You play as Adam Jensen, an experienced covert operative operating in a world that despises his kind: augmented humans. Choose from an arsenal of state-of-the-art weapons and augmentations to build your playstyle, and…",
+  "poster": false
+ },
+ {
+  "id": 291550,
+  "name": "Brawlhalla",
+  "minutes": 411,
+  "last": "2025-05-07",
+  "genres": [
+   "Action",
+   "Indie",
+   "Free To Play"
+  ],
+  "dev": "Blue Mammoth Games",
+  "desc": "An epic platform fighter for up to 8 players online or local. Try casual free-for-alls, ranked matches, or invite friends to a private room. And it's free! Play cross-platform with millions of players on PlayStation,…",
+  "poster": false
+ },
+ {
+  "id": 312660,
+  "name": "Sniper Elite 4",
+  "minutes": 410,
+  "last": "2023-10-01",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Rebellion",
+  "desc": "Discover unrivalled sniping freedom in the largest and most advanced World War 2 shooter ever built. Experience tactical third-person combat, gameplay choice and epic longshots across gigantic levels as you liberate…",
+  "poster": false
+ },
+ {
+  "id": 269950,
+  "name": "X-Plane 11",
+  "minutes": 407,
+  "last": "2026-09-18",
+  "genres": [
+   "Simulation"
+  ],
+  "dev": "Laminar Research",
+  "desc": "The future of flight simulation is now! X-Plane 11 is the detailed, realistic, and modern simulator you’ve been waiting for. Intuitive user interface, 3-D cockpits, new effects, 3-D sound, living airports and world-wide…",
+  "poster": false
+ },
+ {
+  "id": 307960,
+  "name": "IL-2 Sturmovik: Battle of Stalingrad",
+  "minutes": 402,
+  "last": "2026-09-04",
+  "genres": [
+   "Action",
+   "Simulation"
+  ],
+  "dev": "FOR-GAMES CR LTD",
+  "desc": "IL-2 Sturmovik: Battle of Stalingrad is the continuation of the legendary IL-2 Sturmovik series that has set the standard for PC combat flight games for more than ten years. This new entry into the series will offer…",
+  "poster": false
+ },
+ {
+  "id": 674940,
+  "name": "Stick Fight: The Game",
+  "minutes": 398,
+  "last": "2026-11-07",
+  "genres": [
+   "Action",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Landfall West",
+  "desc": "Stick Fight is a physics-based couch/online fighting game where you battle it out as the iconic stick figures from the golden age of the internet.",
+  "poster": false
+ },
+ {
+  "id": 7520,
+  "name": "Two Worlds II HD",
+  "minutes": 396,
+  "last": "2023-07-07",
+  "genres": [
+   "RPG"
+  ],
+  "dev": "Reality Pump Studios",
+  "desc": "Check out the new Velvet Edition bundle including both Two Worlds II and Pirates of the Flying Fortress DLC.",
+  "poster": false
+ },
+ {
+  "id": 244210,
+  "name": "Assetto Corsa",
+  "minutes": 393,
+  "last": "2025-09-29",
+  "genres": [
+   "Indie",
+   "Racing",
+   "Simulation"
+  ],
+  "dev": "Kunos Simulazioni",
+  "desc": "Assetto Corsa v1.16 introduces the new &quot;Laguna Seca&quot; laser-scanned track, 7 new cars among which the eagerly awaited Alfa Romeo Giulia Quadrifoglio! Check the changelog for further info!",
+  "poster": false
+ },
+ {
+  "id": 1611600,
+  "name": "WARNO",
+  "minutes": 392,
+  "last": "2026-09-21",
+  "genres": [
+   "Action",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Eugen Systems",
+  "desc": "Realistic, immersive, breathtaking. WARNO is the ultimate World War III battle simulator from the masters of strategy, Eugen Systems. A Cold War turns decisively hot as you command hundreds of units on a beautiful and…",
+  "poster": false
+ },
+ {
+  "id": 960910,
+  "name": "Heavy Rain",
+  "minutes": 379,
+  "last": "2023-12-03",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Quantic Dream",
+  "desc": "Experience a gripping psychological thriller filled with innumerable twists and turns. The hunt is on for a murderer known only as the Origami Killer. Four characters, each following their own leads, must take part in a…",
+  "poster": false
+ },
+ {
+  "id": 1184160,
+  "name": "RUSSIAPHOBIA",
+  "minutes": 373,
+  "last": "2023-12-03",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "European Flameworms",
+  "desc": "Immerse yourself in the Russian Realities as Foreign Agents and help the Presidents Make Russia Great Again! Cooperative Multiplayer, World Government, Evil Russians and more! Russia is Waiting for You!",
+  "poster": false
+ },
+ {
+  "id": 34330,
+  "name": "Total War: SHOGUN 2",
+  "minutes": 367,
+  "last": "2025-12-11",
+  "genres": [],
+  "dev": "The Creative Assembly",
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 602960,
+  "name": "Barotrauma",
+  "minutes": 357,
+  "last": "2025-11-05",
+  "genres": [
+   "Action",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "FakeFish",
+  "desc": "Barotrauma is a 2D co-op submarine simulator – in space, with survival horror and RPG elements. Steer your submarine, complete missions, fight monsters, fix leaks, operate machinery, man the guns and craft items, and…",
+  "poster": false
+ },
+ {
+  "id": 753640,
+  "name": "Outer Wilds",
+  "minutes": 352,
+  "last": "2024-03-31",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Mobius Digital",
+  "desc": "Named Game of the Year 2019 by Giant Bomb, Polygon, Eurogamer, and The Guardian, Outer Wilds is a critically-acclaimed and award-winning open world mystery about a solar system trapped in an endless time loop.",
+  "poster": false
+ },
+ {
+  "id": 632470,
+  "name": "Disco Elysium - The Final Cut",
+  "minutes": 350,
+  "last": "2025-12-26",
+  "genres": [
+   "RPG"
+  ],
+  "dev": "ZA/UM",
+  "desc": "Disco Elysium - The Final Cut is a groundbreaking role playing game. You’re a detective with a unique skill system at your disposal and a whole city to carve your path across. Interrogate unforgettable characters, crack…",
+  "poster": false
+ },
+ {
+  "id": 435150,
+  "name": "Divinity: Original Sin 2 - Definitive Edition",
+  "minutes": 347,
+  "last": "2026-11-07",
+  "genres": [
+   "Adventure",
+   "RPG",
+   "Strategy"
+  ],
+  "dev": "Larian Studios",
+  "desc": "The critically acclaimed RPG that raised the bar, from the creators of Baldur's Gate 3. Gather your party. Master deep, tactical combat. Venture as a party of up to four - but know that only one of you will have the…",
+  "poster": false
+ },
+ {
+  "id": 359550,
+  "name": "Tom Clancy's Rainbow Six Siege",
+  "minutes": 345,
+  "last": "2023-10-13",
+  "genres": [
+   "Action",
+   "Free To Play"
+  ],
+  "dev": "Ubisoft Montreal",
+  "desc": "Tom Clancy's Rainbow Six Siege is an elite, tactical team-based shooter where superior planning and execution triumph.",
+  "poster": false
+ },
+ {
+  "id": 674020,
+  "name": "World War 3",
+  "minutes": 336,
+  "last": "2022-05-16",
+  "genres": [
+   "Action",
+   "Free To Play"
+  ],
+  "dev": "New Generation Games",
+  "desc": "World War 3 is a free-to-play tactical online multiplayer FPS where the world is your battleground. Outgun the enemy in thrilling, team-based skirmishes with a huge arsenal of weapons, vehicles, gadgets, and drones at…",
+  "poster": false
+ },
+ {
+  "id": 32440,
+  "name": "LEGO Star Wars - The Complete Saga",
+  "minutes": 299,
+  "last": "2024-01-08",
+  "genres": [
+   "Adventure"
+  ],
+  "dev": "Traveller's Tales",
+  "desc": "Kick Some Brick in I through VI! Play through all six Star Wars movies in one videogame! Adding new characters, new levels, new features and for the first time ever, the chance to build and battle your way through a fun…",
+  "poster": false
+ },
+ {
+  "id": 284160,
+  "name": "BeamNG.drive",
+  "minutes": 293,
+  "last": "2026-11-26",
+  "genres": [
+   "Racing",
+   "Simulation",
+   "Early Access"
+  ],
+  "dev": "BeamNG",
+  "desc": "A dynamic soft-body physics vehicle simulator capable of doing just about anything.",
+  "poster": false
+ },
+ {
+  "id": 705210,
+  "name": "Cube Racer",
+  "minutes": 293,
+  "last": "2022-05-14",
+  "genres": [
+   "Action",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Simon Blasen",
+  "desc": "Cube Racer is a round based multiplayer racing game with cubes. Every round, all players race against each other to the finish line. Before every round, the players get to build one or more obstacles on the map. In the…",
+  "poster": false
+ },
+ {
+  "id": 554310,
+  "name": "Rage Wars",
+  "minutes": 290,
+  "last": "2023-07-08",
+  "genres": [
+   "Violent",
+   "Gore",
+   "Adventure"
+  ],
+  "dev": "Lemondo Games",
+  "desc": "Get prepared for the FIRST EVER shooter game based on Rage Comics ! Rage Wars is a well-made action game with a variety of weapons, worlds and enemies to challenge with.",
+  "poster": false
+ },
+ {
+  "id": 508440,
+  "name": "Totally Accurate Battle Simulator",
+  "minutes": 287,
+  "last": "2026-06-14",
+  "genres": [
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Landfall",
+  "desc": "Be the leader of wobblers from ancient lands, spooky places, and fantasy worlds. Watch them fight in simulations made with the wobbliest physics system ever created, make your own wobblers in the unit creator and send…",
+  "poster": false
+ },
+ {
+  "id": 46500,
+  "name": "Syberia",
+  "minutes": 283,
+  "last": "2022-07-25",
+  "genres": [
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "Microids",
+  "desc": "Join Kate Walker as she travels to remote locations and time periods in this timeless voyage to discover her true destiny.",
+  "poster": false
+ },
+ {
+  "id": 203290,
+  "name": "America's Army: Proving Grounds",
+  "minutes": 282,
+  "last": "2021-11-07",
+  "genres": [
+   "Action",
+   "Free To Play"
+  ],
+  "dev": "U.S. Army",
+  "desc": "America’s Army: Proving Grounds is the official game of the U.S. Army and part of the highly acclaimed America’s Army game series. This free military game focuses on small unit tactical maneuvers and puts you to the…",
+  "poster": false
+ },
+ {
+  "id": 286690,
+  "name": "METRO 2033 Redux",
+  "minutes": 268,
+  "last": "2025-12-29",
+  "genres": [
+   "Action"
+  ],
+  "dev": "4A Games",
+  "desc": "In 2013 the world was devastated by an apocalyptic event, annihilating almost all mankind and turning the Earth's surface into a poisonous wasteland. A handful of survivors took refuge in the depths of the Moscow…",
+  "poster": false
+ },
+ {
+  "id": 1812820,
+  "name": "Bitburner",
+  "minutes": 268,
+  "last": "2022-03-10",
+  "genres": [
+   "Free To Play"
+  ],
+  "dev": "Fulcrum Games",
+  "desc": "Bitburner is a programming-based incremental game. Write scripts in JavaScript to automate gameplay, learn skills, play minigames, solve puzzles, and more in this cyberpunk text-based incremental RPG.",
+  "poster": false
+ },
+ {
+  "id": 2273430,
+  "name": "BlazBlue Entropy Effect",
+  "minutes": 267,
+  "last": "2025-05-11",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "91Act",
+  "desc": "Enjoy action-packed flashy combat with incredibly satisfying combos and responsive controls! Numerous characters, each with completely unique playstyles and loads of unlockable moves &amp; upgrades! This action…",
+  "poster": false
+ },
+ {
+  "id": 730,
+  "name": "Counter-Strike 2",
+  "minutes": 266,
+  "last": "2026-11-08",
+  "genres": [
+   "Action",
+   "Free To Play"
+  ],
+  "dev": "Valve",
+  "desc": "For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is…",
+  "poster": false
+ },
+ {
+  "id": 489830,
+  "name": "The Elder Scrolls V: Skyrim Special Edition",
+  "minutes": 264,
+  "last": "2025-10-14",
+  "genres": [
+   "RPG"
+  ],
+  "dev": "Bethesda Game Studios",
+  "desc": "Winner of more than 200 Game of the Year Awards, The Elder Scrolls V: Skyrim Special Edition brings the epic fantasy to life in stunning detail. The Special Edition includes the critically acclaimed game and add-ons…",
+  "poster": false
+ },
+ {
+  "id": 294100,
+  "name": "RimWorld",
+  "minutes": 262,
+  "last": "2026-11-08",
+  "genres": [
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Ludeon Studios",
+  "desc": "A sci-fi colony sim driven by an intelligent AI storyteller. Generates stories by simulating psychology, ecology, gunplay, melee combat, climate, biomes, diplomacy, interpersonal relationships, art, medicine, trade, and…",
+  "poster": false
+ },
+ {
+  "id": 533300,
+  "name": "Zup!",
+  "minutes": 261,
+  "last": "2025-10-05",
+  "genres": [
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Quiet River",
+  "desc": "Minimal physical puzzle with explosions",
+  "poster": false
+ },
+ {
+  "id": 1124300,
+  "name": "HUMANKIND",
+  "minutes": 248,
+  "last": "2026-09-01",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "AMPLITUDE Studios",
+  "desc": "Rewrite history by shaping a civilization as unique as you are. Combine 60 cultures from the Ancient Era to the Modern Age to lead your empire to victory. Build thriving cities, outsmart rivals in epic battles, spread…",
+  "poster": false
+ },
+ {
+  "id": 1184370,
+  "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+  "minutes": 235,
+  "last": "2024-11-25",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Owlcat Games",
+  "desc": "Embark on a journey to a realm overrun by demons in a new epic RPG from the creators of the critically acclaimed Pathfinder: Kingmaker. Explore the nature of good and evil, learn the true cost of power, and rise as a…",
+  "poster": false
+ },
+ {
+  "id": 1782210,
+  "name": "Crab Game",
+  "minutes": 228,
+  "last": "2024-08-13",
+  "genres": [
+   "Action",
+   "Casual",
+   "Free To Play"
+  ],
+  "dev": "Dani",
+  "desc": "Crab Game is a First-Person Multiplayer game where you play through several different minigames based on children's games, until only one player stands victorious.",
+  "poster": false
+ },
+ {
+  "id": 703080,
+  "name": "Planet Zoo",
+  "minutes": 227,
+  "last": "2025-10-03",
+  "genres": [
+   "Casual",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Frontier Developments",
+  "desc": "Build a world for wildlife in Planet Zoo. From the developers of Planet Coaster and Zoo Tycoon comes the ultimate zoo sim. Construct detailed habitats, manage your zoo, and meet authentic living animals who think, feel…",
+  "poster": false
+ },
+ {
+  "id": 1307180,
+  "name": "Operation: Harsh Doorstop \"Closed Beta\"",
+  "minutes": 227,
+  "last": "2021-12-09",
+  "genres": [
+   "Action",
+   "Early Access"
+  ],
+  "dev": "Drakeling Labs",
+  "desc": "This version of Operation: Harsh Doorstop is updated nightly with all &quot;work-in-progress&quot; features that are currently being developed for the game. Our development team uses this to organize exclusive playtests…",
+  "poster": false
+ },
+ {
+  "id": 1109680,
+  "name": "Regiments",
+  "minutes": 222,
+  "last": "2025-11-14",
+  "genres": [
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Bird's Eye Games",
+  "desc": "Regiments is a Real-Time Tactics game set in Germany 1989. The Cold War has gone hot, and the inferno is raging. Lead your Regiment through the fires of conflict and the fog of war. Break through the lines, call in…",
+  "poster": false
+ },
+ {
+  "id": 289070,
+  "name": "Sid Meier’s Civilization VI",
+  "minutes": 213,
+  "last": "2026-09-14",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "Firaxis Games",
+  "desc": "Expand your empire, advance your culture and go head-to-head against history’s greatest leaders. Will your civilization stand the test of time?",
+  "poster": false
+ },
+ {
+  "id": 1145350,
+  "name": "Hades II",
+  "minutes": 200,
+  "last": "2025-09-20",
+  "genres": [
+   "Action",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Supergiant Games",
+  "desc": "Battle beyond the Underworld using dark sorcery to take on the Titan of Time in this bewitching sequel to the award-winning rogue-like dungeon crawler.",
+  "poster": false
+ },
+ {
+  "id": 870200,
+  "name": "Juno: New Origins",
+  "minutes": 199,
+  "last": "2025-07-22",
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Jundroo, LLC",
+  "desc": "Bring to life anything you can imagine from rockets and airplanes to cars and more. Automate them with a visual programming language. Explore 3D planets and make your own. Share your creations online. Complete…",
+  "poster": false
+ },
+ {
+  "id": 1167630,
+  "name": "Teardown",
+  "minutes": 199,
+  "last": "2025-09-10",
+  "genres": [
+   "Action",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Tuxedo Labs",
+  "desc": "Prepare the perfect heist in a fully destructible, simulated voxel world. Tear down walls with vehicles or use explosives to create your own shortcuts. Shape the environment to your advantage in the most creative ways…",
+  "poster": false
+ },
+ {
+  "id": 893520,
+  "name": "Creative Destruction",
+  "minutes": 196,
+  "last": "2021-12-08",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "NetEase Games",
+  "desc": "Welcome to the world of Creative Destruction where everything is fully destructible! Creative Destruction is a new FPS/TPS sandbox survival game that features the utmost fun of building and firing.",
+  "poster": false
+ },
+ {
+  "id": 2873080,
+  "name": "The NOexistenceN of you AND me",
+  "minutes": 194,
+  "last": "2026-11-26",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "0x0Real Studio",
+  "desc": "Use &quot;game&quot; as a medium to showcase the world of &quot;you/girl&quot;. Explore the truth of &quot;you/girl/world&quot; through the form of a &quot;visual novel&quot;.",
+  "poster": false
+ },
+ {
+  "id": 291480,
+  "name": "Warface: Clutch",
+  "minutes": 192,
+  "last": "2020-04-05",
+  "genres": [
+   "Action",
+   "Massively Multiplayer",
+   "Free To Play"
+  ],
+  "dev": "MY.GAMES",
+  "desc": "𝗪𝗮𝗿𝗳𝗮𝗰𝗲: 𝗖𝗹𝘂𝘁𝗰𝗵 𝗶𝘀 𝗮 𝗰𝗼𝗻𝘁𝗲𝗺𝗽𝗼𝗿𝗮𝗿𝘆 𝗠𝗠𝗢 𝗳𝗶𝗿𝘀𝘁 𝗽𝗲𝗿𝘀𝗼𝗻 𝘀𝗵𝗼𝗼𝘁𝗲𝗿 𝘄𝗶𝘁𝗵 𝗺𝗶𝗹𝗹𝗶𝗼𝗻𝘀 𝗼𝗳 𝗳𝗮𝗻𝘀 𝗮𝗿𝗼𝘂𝗻𝗱 𝘁𝗵𝗲 𝘄𝗼𝗿𝗹𝗱. 𝗜𝘁 𝗼𝗳𝗳𝗲𝗿𝘀 𝗶𝗻𝘁𝗲𝗻𝘀𝗲 𝗣𝘃𝗣…",
+  "poster": false
+ },
+ {
+  "id": 214490,
+  "name": "Alien: Isolation",
+  "minutes": 185,
+  "last": "2026-05-12",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Creative Assembly",
+  "desc": "Discover the true meaning of fear in Alien: Isolation, a survival horror set in an atmosphere of constant dread and mortal danger.",
+  "poster": false
+ },
+ {
+  "id": 1937780,
+  "name": "Total War: PHARAOH",
+  "minutes": 177,
+  "last": "2025-10-12",
+  "genres": [
+   "Action",
+   "Strategy"
+  ],
+  "dev": "CREATIVE ASSEMBLY",
+  "desc": "In Total War: PHARAOH, the newest entry in the award-winning grand strategy series, immerse yourself in ancient Egypt at the zenith of its power and experience the dramatic events that threaten its destruction.",
+  "poster": false
+ },
+ {
+  "id": 2527500,
+  "name": "MiSide",
+  "minutes": 176,
+  "last": "2025-05-30",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "AIHASTO",
+  "desc": "Let's imagine that you have a game in which you care for a character. But could you imagine one day getting into that game yourself?",
+  "poster": false
+ },
+ {
+  "id": 1274570,
+  "name": "DEVOUR",
+  "minutes": 168,
+  "last": "2021-10-29",
+  "genres": [
+   "Indie"
+  ],
+  "dev": "Straight Back Games",
+  "desc": "DEVOUR is a co-op horror survival game for 1-4 players. Stop possessed cultists before they drag you to hell. Run. Scream. Hide. Just don't get caught.",
+  "poster": false
+ },
+ {
+  "id": 1568600,
+  "name": "ASSAULT SECTOR",
+  "minutes": 168,
+  "last": "2023-04-18",
+  "genres": [
+   "Action",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Frag Pulse Ltd",
+  "desc": "Inspired by old school shooters we grew up with. Built around the PULSE wallhack, expect intense PvP. A throwback to a simpler time. No FOMO or microtransactions. This is our love letter to FPS players who feel ignored.",
+  "poster": false
+ },
+ {
+  "id": 223750,
+  "name": "DCS World Steam Edition",
+  "minutes": 163,
+  "last": "2021-07-18",
+  "genres": [
+   "Simulation",
+   "Free To Play"
+  ],
+  "dev": "Eagle Dynamics SA",
+  "desc": "Feel the excitement of flying the Su-25T &quot;Frogfoot&quot; attack jet and the TF-51D &quot;Mustang&quot; in the free-to-play Digital Combat Simulator World!",
+  "poster": false
+ },
+ {
+  "id": 270880,
+  "name": "American Truck Simulator",
+  "minutes": 157,
+  "last": "2025-12-10",
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "SCS Software",
+  "desc": "Experience legendary American trucks and deliver various cargoes across sunny California, sandy Nevada, and the Grand Canyon State of Arizona. American Truck Simulator takes you on a journey through the breathtaking…",
+  "poster": false
+ },
+ {
+  "id": 793460,
+  "name": "112 Operator",
+  "minutes": 153,
+  "last": "2024-07-28",
+  "genres": [
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Jutsu Games",
+  "desc": "Manage emergency services in any city in the world! Take calls and dispatch rescue forces. Handle difficult situations, now depending on the weather, and traffic. Help the citizens through cataclysms and natural…",
+  "poster": false
+ },
+ {
+  "id": 360430,
+  "name": "Mafia III: Definitive Edition",
+  "minutes": 150,
+  "last": "2026-08-20",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Hangar 13",
+  "desc": "After Lincoln Clay's surrogate family, the black mob, is betrayed and killed by the Italian Mafia, Lincoln builds a new family and blazes a path of revenge through the Mafioso responsible.",
+  "poster": false
+ },
+ {
+  "id": 1115690,
+  "name": "Yes, Your Grace",
+  "minutes": 140,
+  "last": "2025-06-30",
+  "genres": [
+   "Adventure",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Brave At Night",
+  "desc": "These are troubling times, Your Grace. The petitioners’ petty matters exceed our limited resources, to say nothing of the war. A careful balance must be struck. Your throne awaits.",
+  "poster": false
+ },
+ {
+  "id": 2707940,
+  "name": "FPV Kamikaze Drone",
+  "minutes": 138,
+  "last": "2025-06-16",
+  "genres": [
+   "Action",
+   "Massively Multiplayer",
+   "Simulation"
+  ],
+  "dev": "HFM Games",
+  "desc": "FPV Kamikaze Drone is a tactical game focused on FPV drones in modern warfare. Control drones in first-person in single-player and co-op, and in multiplayer play as a third-person soldier who finds and uses FPV drones…",
+  "poster": false
+ },
+ {
+  "id": 231430,
+  "name": "Company of Heroes 2",
+  "minutes": 136,
+  "last": "2025-11-26",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "Relic Entertainment",
+  "desc": "Experience the ultimate WWII RTS platform with COH2 and its standalone expansions. This package includes the base game, which you can then upgrade by purchasing The Western Front Armies, Ardennes Assault and/or The…",
+  "poster": false
+ },
+ {
+  "id": 719040,
+  "name": "Wasteland 3",
+  "minutes": 134,
+  "last": "2025-12-02",
+  "genres": [
+   "RPG",
+   "Strategy"
+  ],
+  "dev": "inXile Entertainment",
+  "desc": "Following the critically acclaimed 2014 Game of the Year winner Wasteland 2, the RPG series that pioneered the post-apocalyptic genre in video games returns with Wasteland 3.",
+  "poster": false
+ },
+ {
+  "id": 997070,
+  "name": "Marvel's Avengers - The Definitive Edition",
+  "minutes": 134,
+  "last": "2023-09-23",
+  "genres": [
+   "Action",
+   "Adventure",
+   "RPG"
+  ],
+  "dev": "Crystal Dynamics",
+  "desc": "Assemble your team of Earth’s Mightiest Heroes, embrace your powers, and live your Super Hero dreams.",
+  "poster": false
+ },
+ {
+  "id": 1151640,
+  "name": "Horizon Zero Dawn Complete Edition",
+  "minutes": 130,
+  "last": "2022-07-26",
+  "genres": [
+   "Action",
+   "Adventure",
+   "RPG"
+  ],
+  "dev": "Guerrilla",
+  "desc": "Experience Aloy’s legendary quest to unravel the mysteries of a future Earth ruled by Machines. Use devastating tactical attacks against your prey and explore a majestic open world in this award-winning action RPG!",
+  "poster": false
+ },
+ {
+  "id": 364360,
+  "name": "Total War: WARHAMMER",
+  "minutes": 128,
+  "last": "2025-10-03",
+  "genres": [
+   "Action",
+   "Strategy"
+  ],
+  "dev": "CREATIVE ASSEMBLY",
+  "desc": "The Old World is yours to command. Lead Legendary Lords in a combination of turn-based campaign and magically charged, strategic real-time battles, and decide the fate of your chosen race in a fight against Chaos.",
+  "poster": false
+ },
+ {
+  "id": 3241660,
+  "name": "R.E.P.O.",
+  "minutes": 128,
+  "last": "2025-08-02",
+  "genres": [
+   "Action",
+   "Early Access"
+  ],
+  "dev": "semiwork",
+  "desc": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
+  "poster": false
+ },
+ {
+  "id": 675260,
+  "name": "Batman: The Enemy Within - The Telltale Series",
+  "minutes": 124,
+  "last": "2025-08-18",
+  "genres": [
+   "Adventure"
+  ],
+  "dev": "Telltale",
+  "desc": "In this latest chapter from the award-winning studio behind Batman - The Telltale Series, both Bruce Wayne and Batman will be forced into precarious new roles. The Riddler has returned to terrorize Gotham City, but his…",
+  "poster": false
+ },
+ {
+  "id": 2828860,
+  "name": "The Forever Winter",
+  "minutes": 124,
+  "last": "2025-12-10",
+  "genres": [
+   "Action",
+   "Early Access"
+  ],
+  "dev": "Fun Dog Studios",
+  "desc": "The Forever Winter is a tactical shooter where you and your squad must loot the dead to survive beneath gargantuan war machines in a dystopian future of AI automata, cybernetically enhanced soldiers, and endless…",
+  "poster": false
+ },
+ {
+  "id": 1180380,
+  "name": "Stay Out",
+  "minutes": 123,
+  "last": "2025-12-28",
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer"
+  ],
+  "dev": "MOBITECH LLC",
+  "desc": "Stay Out - is a MMORPG with shooter elements, based on spirit of “stalking” - an urban exploration, searching and exploring mysterious, abandoned and forgotten by humanity pieces of our planet.",
+  "poster": false
+ },
+ {
+  "id": 233860,
+  "name": "Kenshi",
+  "minutes": 122,
+  "last": "2025-11-17",
+  "genres": [
+   "Action",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Lo-Fi Games",
+  "desc": "A free-roaming squad based RPG. Focusing on open-ended sandbox gameplay features rather than a linear story. Be a trader, a thief, a rebel, a warlord, an adventurer, a farmer, a slave, or just food for the cannibals.…",
+  "poster": false
+ },
+ {
+  "id": 1850160,
+  "name": "Poly Bridge 3",
+  "minutes": 122,
+  "last": "2025-08-17",
+  "genres": [
+   "Simulation"
+  ],
+  "dev": "Dry Cactus",
+  "desc": "The best just got better! Rediscover your engineering creativity in this genre-defining bridge engineering and puzzle solving masterpiece.",
+  "poster": false
+ },
+ {
+  "id": 2208920,
+  "name": "Assassin's Creed Valhalla",
+  "minutes": 122,
+  "last": "2023-12-16",
+  "genres": [
+   "Action",
+   "Adventure",
+   "RPG"
+  ],
+  "dev": "Ubisoft Montreal",
+  "desc": "Assassin’s Creed Valhalla is an action-adventure game in which you are a Viking warrior raised on tales of battle and glory. Explore a dynamic open world set in England’s Dark Ages. Raid your enemies and grow your…",
+  "poster": false
+ },
+ {
+  "id": 383270,
+  "name": "Hue",
+  "minutes": 121,
+  "last": "2023-05-26",
+  "genres": [
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Fiddlesticks Games",
+  "desc": "Hue is a vibrant, award-winning puzzle-adventure, where you alter the world by changing its background colour.",
+  "poster": false
+ },
+ {
+  "id": 990080,
+  "name": "Hogwarts Legacy",
+  "minutes": 121,
+  "last": "2023-12-11",
+  "genres": [
+   "Action",
+   "Adventure",
+   "RPG"
+  ],
+  "dev": "Avalanche Software",
+  "desc": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
+  "poster": false
+ },
+ {
+  "id": 2186680,
+  "name": "Warhammer 40,000: Rogue Trader",
+  "minutes": 118,
+  "last": "2025-12-23",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Owlcat Games",
+  "desc": "Made in a close partnership with Games Workshop, Warhammer 40,000: Rogue Trader is a story-rich classical RPG from Owlcat Games, developers of the critically acclaimed game, Pathfinder: Wrath of the Righteous.",
+  "poster": false
+ },
+ {
+  "id": 1293830,
+  "name": "Forza Horizon 4",
+  "minutes": 117,
+  "last": "2022-07-28",
+  "genres": [
+   "Racing"
+  ],
+  "dev": "Playground Games",
+  "desc": "Dynamic seasons change everything at the world’s greatest automotive festival. Go it alone or team up with others to explore beautiful and historic Britain in a shared open world.",
+  "poster": false
+ },
+ {
+  "id": 686810,
+  "name": "Hell Let Loose",
+  "minutes": 116,
+  "last": "2021-06-26",
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer"
+  ],
+  "dev": "Expression Games",
+  "desc": "Join the ever expanding experience of Hell Let Loose - a hardcore World War Two first person shooter with epic battles of 100 players with infantry, tanks, artillery, a dynamically shifting front line and a unique…",
+  "poster": false
+ },
+ {
+  "id": 323190,
+  "name": "Frostpunk",
+  "minutes": 115,
+  "last": "2025-07-24",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "11 bit studios",
+  "desc": "Frostpunk is the first society survival game. As the ruler of the last city on Earth, it is your duty to manage both its citizens and infrastructure. What decisions will you make to ensure your society's survival? What…",
+  "poster": false
+ },
+ {
+  "id": 304430,
+  "name": "INSIDE",
+  "minutes": 114,
+  "last": "2025-02-08",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Playdead",
+  "desc": "Hunted and alone, a boy finds himself drawn into the center of a dark project. INSIDE is a dark, narrative-driven platformer combining intense action with challenging puzzles. It has been critically acclaimed for its…",
+  "poster": false
+ },
+ {
+  "id": 1466640,
+  "name": "Road 96 🛣️",
+  "minutes": 114,
+  "last": "2025-08-18",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Digixart",
+  "desc": "Hitchhike your way to freedom in this crazy procedurally generated road trip. No one's road is the same!",
+  "poster": false
+ },
+ {
+  "id": 735280,
+  "name": "EMERGENCY 20",
+  "minutes": 110,
+  "last": "2025-02-09",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Sixteen Tons Entertainment",
+  "desc": "Coordinate your team of first responders in the anniversary edition of EMERGENCY! Featuring 10 remastered classic EMERGENCY missions and three full campaigns, EMERGENCY 20 is the complete package for both experienced…",
+  "poster": false
+ },
+ {
+  "id": 108600,
+  "name": "Project Zomboid",
+  "minutes": 104,
+  "last": "2023-11-01",
+  "genres": [
+   "Indie",
+   "RPG",
+   "Simulation"
+  ],
+  "dev": "The Indie Stone",
+  "desc": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute…",
+  "poster": false
+ },
+ {
+  "id": 48000,
+  "name": "LIMBO",
+  "minutes": 102,
+  "last": "2024-03-27",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Playdead",
+  "desc": "Uncertain of his sister's fate, a boy enters LIMBO",
+  "poster": false
+ },
+ {
+  "id": 2379910,
+  "name": "Dystopika",
+  "minutes": 101,
+  "last": "2025-07-30",
+  "genres": [
+   "Casual",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Voids Within",
+  "desc": "A city-building sandbox for futuristic cities. No goals, no management, just creativity and dark cozy vibes.",
+  "poster": false
+ },
+ {
+  "id": 2215430,
+  "name": "Ghost of Tsushima DIRECTOR'S CUT",
+  "minutes": 97,
+  "last": "2025-12-15",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Sucker Punch Productions",
+  "desc": "A storm is coming. Venture into the complete Ghost of Tsushima DIRECTOR’S CUT on PC; forge your own path through this open-world action adventure and uncover its hidden wonders. Brought to you by Sucker Punch…",
+  "poster": false
+ },
+ {
+  "id": 527430,
+  "name": "Warhammer 40,000: Inquisitor - Martyr",
+  "minutes": 96,
+  "last": "2025-10-20",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "NeocoreGames",
+  "desc": "Enter the Chaos-infested Caligari Sector and purge the unclean with the most powerful agents of the Imperium of Man! W40k: Inquisitor – Martyr is a grim Action-RPG featuring multiple classes of the Inquisition who will…",
+  "poster": false
+ },
+ {
+  "id": 424840,
+  "name": "Little Nightmares",
+  "minutes": 92,
+  "last": "2023-10-27",
+  "genres": [
+   "Adventure"
+  ],
+  "dev": "Tarsier Studios",
+  "desc": "Take on the role of Six, a lone child lost in a massive metal vessel known as the Maw, surrounded by dangerous, distorted versions of adults. You’ll need to do your best to escape in one piece or your fate will be worse…",
+  "poster": false
+ },
+ {
+  "id": 13140,
+  "name": "America's Army 3",
+  "minutes": 89,
+  "last": "2020-01-03",
+  "genres": [
+   "Action"
+  ],
+  "dev": "U.S. Army",
+  "desc": "Download AA3 Today and Become a Member of the elite America's Army Team! America's Army fans and new players alike can now experience America's Army 3, the official U.S. Army game.",
+  "poster": false
+ },
+ {
+  "id": 774361,
+  "name": "Blasphemous",
+  "minutes": 89,
+  "last": "2024-12-10",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "The Game Kitchen",
+  "desc": "Blasphemous is a brutal action-platformer with skilled hack’n slash combat set in the nightmare world of Cvstodia. Explore, upgrade your abilities, and perform savage executions on the hordes of enemies that stand…",
+  "poster": false
+ },
+ {
+  "id": 826630,
+  "name": "Iron Harvest",
+  "minutes": 89,
+  "last": "2025-12-15",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "KING Art",
+  "desc": "A classic real-time strategy game with an epic single player campaign, multiplayer &amp; coop, set in the alternate reality of 1920+",
+  "poster": false
+ },
+ {
+  "id": 1443200,
+  "name": "Class of '09",
+  "minutes": 86,
+  "last": "2026-04-02",
+  "genres": [
+   "Casual",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "SBN3",
+  "desc": "This is the anti-visual novel. Instead of playing as some guy magically able to score with beautiful anime girls, YOU play the anime girl and create mass chaos in the lives of your potential &quot;suitors&quot;. Earnest…",
+  "poster": false
+ },
+ {
+  "id": 397340,
+  "name": "SimplePlanes",
+  "minutes": 85,
+  "last": "2025-07-20",
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Jundroo, LLC",
+  "desc": "Build airplanes by snapping parts together, designing wing sections, and attaching engines. At any time, you can strap yourself into the cockpit and see how it flies with realistic physics. If you're not in the mood for…",
+  "poster": false
+ },
+ {
+  "id": 2368650,
+  "name": "GUNSHIP",
+  "minutes": 85,
+  "last": "2025-08-18",
+  "genres": [
+   "Simulation"
+  ],
+  "dev": "Takumi Abe",
+  "desc": "Really short game of Gunship. Experience the thrill of being part of a powerful military aircraft in Gunship. With advanced weapons and technology at your disposal, take down enemy targets.",
+  "poster": false
+ },
+ {
+  "id": 414340,
+  "name": "Hellblade: Senua's Sacrifice",
+  "minutes": 82,
+  "last": "2024-07-18",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Ninja Theory",
+  "desc": "From the makers of Heavenly Sword, Enslaved: Odyssey to the West, and DmC: Devil May Cry, comes a warrior’s brutal journey into myth and madness. Set in the Viking age, a broken Celtic warrior embarks on a haunting…",
+  "poster": false
+ },
+ {
+  "id": 813780,
+  "name": "Age of Empires II: Definitive Edition",
+  "minutes": 82,
+  "last": "2026-11-09",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "World's Edge",
+  "desc": "42 Civilizations, 229 Campaign Missions, Singleplayer, Co-Op, Multiplayer, In-Game Editor, Mods, Cross-play...It is good to be the king.",
+  "poster": false
+ },
+ {
+  "id": 881100,
+  "name": "Noita",
+  "minutes": 82,
+  "last": "2026-06-14",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Nolla Games",
+  "desc": "Noita is a magical action roguelite set in a world where every pixel is physically simulated. Fight, explore, melt, burn, freeze and evaporate your way through the procedurally generated world using spells you've…",
+  "poster": false
+ },
+ {
+  "id": 1241100,
+  "name": "POLYGON",
+  "minutes": 81,
+  "last": "2022-10-02",
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer"
+  ],
+  "dev": "Redaster Studio",
+  "desc": "POLYGON is a tactical multiplayer team 1st person shooter. Using various weapons, you will battle with up to 32 players on large-scale maps. Properly managing your arsenal and skills, you will lead your team to victory!",
+  "poster": false
+ },
+ {
+  "id": 1566160,
+  "name": "Operation: Harsh Doorstop Playtest",
+  "minutes": 81,
+  "last": "2023-02-15",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 1677740,
+  "name": "Stumble Guys",
+  "minutes": 81,
+  "last": "2022-06-15",
+  "genres": [
+   "Action",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Scopely",
+  "desc": "Ready for the chaos? Stumble Guys is a 32-player, fast-paced multiplayer party royale where players dash, jump, and fall across hilarious obstacle courses in a fun race to be the last one standing.",
+  "poster": false
+ },
+ {
+  "id": 1888930,
+  "name": "The Last of Us Part I",
+  "minutes": 76,
+  "last": "2025-11-29",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Naughty Dog LLC",
+  "desc": "Discover the award-winning game that inspired the critically acclaimed television show. Guide Joel and Ellie through a post-apocalyptic America, and encounter unforgettable allies and enemies in The Last of Us™.",
+  "poster": false
+ },
+ {
+  "id": 1066780,
+  "name": "Transport Fever 2",
+  "minutes": 69,
+  "last": "2025-08-23",
+  "genres": [
+   "Casual",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Urban Games",
+  "desc": "The classic transport simulation genre has a new gold standard with Transport Fever 2. Discover a whole new world by navigating transport routes through land, water and air. May progress and prosperity find their way!",
+  "poster": false
+ },
+ {
+  "id": 1451940,
+  "name": "NEEDY STREAMER OVERLOAD",
+  "minutes": 68,
+  "last": "2025-04-27",
+  "genres": [
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "WSS playground",
+  "desc": "NEEDY STREAMER OVERLOAD is a “multi-ending ADV” depicting daily life with “OMGkawaiiAngel”, a young girl with a rather extreme need for approval attempting to become the #1 “Internet Angel” (streamer).",
+  "poster": false
+ },
+ {
+  "id": 976310,
+  "name": "Mortal Kombat 11",
+  "minutes": 67,
+  "last": "2025-10-19",
+  "genres": [
+   "Action"
+  ],
+  "dev": "NetherRealm Studios",
+  "desc": "Mortal Kombat is back and better than ever in the next evolution of the iconic franchise.",
+  "poster": false
+ },
+ {
+  "id": 2608270,
+  "name": "Intravenous 2",
+  "minutes": 67,
+  "last": "2026-11-09",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Strategy"
+  ],
+  "dev": "Explosive Squat Games",
+  "desc": "Intravenous 2 is the ultimate blend of tactical gameplay and immersive storytelling. Will you embrace the shadows or confront your foes head-on? The choice is yours. Experience a new era of tactical stealth action. Save…",
+  "poster": false
+ },
+ {
+  "id": 220200,
+  "name": "Kerbal Space Program",
+  "minutes": 65,
+  "last": "2026-03-26",
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Squad",
+  "desc": "In Kerbal Space Program, take charge of the space program for the alien race known as the Kerbals. You have access to an array of parts to assemble fully-functional spacecraft that flies (or doesn’t) based on realistic…",
+  "poster": false
+ },
+ {
+  "id": 413150,
+  "name": "Stardew Valley",
+  "minutes": 65,
+  "last": "2024-08-15",
+  "genres": [
+   "Indie",
+   "RPG",
+   "Simulation"
+  ],
+  "dev": "ConcernedApe",
+  "desc": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields…",
+  "poster": false
+ },
+ {
+  "id": 675010,
+  "name": "MudRunner",
+  "minutes": 65,
+  "last": "2025-10-22",
+  "genres": [
+   "Simulation"
+  ],
+  "dev": "Saber Interactive",
+  "desc": "MudRunner is the ultimate off-road experience putting the players in the driver seat and dares them to take charge of incredible all-terrain vehicles, venturing across extreme Siberian landscapes with only a map and…",
+  "poster": false
+ },
+ {
+  "id": 1601580,
+  "name": "Frostpunk 2",
+  "minutes": 65,
+  "last": "2025-07-24",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "11 bit studios",
+  "desc": "Develop, expand, and advance your city in a society survival game set 30 years after an apocalyptic blizzard ravaged Earth. In Frostpunk 2, you face not only the perils of never-ending winter, but also the powerful…",
+  "poster": false
+ },
+ {
+  "id": 1525700,
+  "name": "Tavern Master",
+  "minutes": 60,
+  "last": "2025-11-28",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Untitled Studio",
+  "desc": "Tavern Master is all about managing your medieval tavern. You start with a very small room, couple of benches and tables and build your way up to a huge successful tavern with a kitchen, rooms for guests, group of loyal…",
+  "poster": false
+ },
+ {
+  "id": 1389160,
+  "name": "Dark Fracture: Prologue",
+  "minutes": 59,
+  "last": "2021-04-06",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Twisted II Studio",
+  "desc": "Dark Fracture is a psychological horror experience in which you explore an ever-changing world where reality and nightmares collide. Walk on the edge of madness in the shoes of a tormented soul as you descend into the…",
+  "poster": false
+ },
+ {
+  "id": 3716600,
+  "name": "Mage Arena",
+  "minutes": 59,
+  "last": "2025-07-30",
+  "genres": [
+   "Action",
+   "Early Access"
+  ],
+  "dev": "jrsjams",
+  "desc": "A co-op PvP experience about using your voice to cast spells in the Mage Arena to settle an ages-old feud between sorcerers and warlocks.",
+  "poster": false
+ },
+ {
+  "id": 48700,
+  "name": "Mount & Blade: Warband",
+  "minutes": 56,
+  "last": "2026-04-30",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "dev": "TaleWorlds Entertainment",
+  "desc": "In a land torn asunder by incessant warfare, it is time to assemble your own band of hardened warriors and enter the fray. Lead your men into battle, expand your realm, and claim the ultimate prize: the throne of…",
+  "poster": false
+ },
+ {
+  "id": 2198150,
+  "name": "Tiny Glade",
+  "minutes": 56,
+  "last": "2025-09-22",
+  "genres": [
+   "Casual",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Pounce Light",
+  "desc": "Tiny Glade is a small diorama builder where you doodle whimsical castles, cozy cottages &amp; romantic ruins. Explore gridless building chemistry as the game adorns your glades with procedural detail. No management,…",
+  "poster": false
+ },
+ {
+  "id": 3513350,
+  "name": "Wuthering Waves",
+  "minutes": 53,
+  "last": "2025-08-04",
+  "genres": [
+   "Action",
+   "Adventure",
+   "RPG"
+  ],
+  "dev": "KURO GAMES",
+  "desc": "Wuthering Waves is a story-rich open-world action RPG with a high degree of freedom. You wake from your slumber as Rover, joined by a vibrant cast of Resonators on a journey to reclaim your lost memories and change the…",
+  "poster": false
+ },
+ {
+  "id": 417860,
+  "name": "Emily is Away",
+  "minutes": 50,
+  "last": "2026-04-02",
+  "genres": [
+   "Adventure",
+   "Casual",
+   "Free To Play"
+  ],
+  "dev": "Kyle Seeley",
+  "desc": "Emily is Away is an interactive story. Create a screenname and choose your path through the branching narrative.",
+  "poster": false
+ },
+ {
+  "id": 494840,
+  "name": "UBOAT",
+  "minutes": 50,
+  "last": "2025-10-01",
+  "genres": [
+   "Action",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Deep Water Studio",
+  "desc": "UBOAT is a simulator of a submarine from WWII era. It is a survival sandbox with crew management mechanics while its primary theme is life of German sailors. The boat is their home, but it can become their grave at any…",
+  "poster": false
+ },
+ {
+  "id": 1286830,
+  "name": "STAR WARS: The Old Republic",
+  "minutes": 50,
+  "last": "2021-05-29",
+  "genres": [
+   "Massively Multiplayer",
+   "RPG",
+   "Free To Play"
+  ],
+  "dev": "Broadsword",
+  "desc": "STAR WARS™: The Old Republic™ is a free-to-play MMORPG that puts you at the center of your own story-driven saga. Play as a Jedi, Sith, Bounty Hunter, or one of many other iconic STAR WARS roles in the galaxy far, far…",
+  "poster": false
+ },
+ {
+  "id": 1695270,
+  "name": "The Hauntings Playtest",
+  "minutes": 48,
+  "last": "2021-09-01",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 255710,
+  "name": "Cities: Skylines",
+  "minutes": 47,
+  "last": "2024-11-29",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Colossal Order",
+  "desc": "Cities: Skylines is a modern take on the classic city simulation. The game introduces new game play elements to realize the thrill and hardships of creating and maintaining a real city whilst expanding on some…",
+  "poster": false
+ },
+ {
+  "id": 2021910,
+  "name": "FPS Chess",
+  "minutes": 47,
+  "last": "2023-02-01",
+  "genres": [
+   "Action",
+   "Casual",
+   "Strategy"
+  ],
+  "dev": "Meta Fork",
+  "desc": "Battle a friend in this fast paced 1v1 class-based first-person shooter. Chess takes a back-seat to FPS as you win duel after duel and capture the opponent's pieces until you've beaten their king and won the game.",
+  "poster": false
+ },
+ {
+  "id": 714010,
+  "name": "Aimlabs",
+  "minutes": 46,
+  "last": "2021-11-11",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "Statespace",
+  "desc": "Aimlabs is the aim trainer of choice for over 50 Million players, from beginners to esports pros. Our unique aim analysis optimizes your gameplay, targets your weaknesses &amp; builds key skills for any FPS game! Time…",
+  "poster": false
+ },
+ {
+  "id": 3224770,
+  "name": "Umamusume: Pretty Derby",
+  "minutes": 46,
+  "last": "2025-12-17",
+  "genres": [
+   "Simulation",
+   "Sports",
+   "Free To Play"
+  ],
+  "dev": "Cygames, Inc.",
+  "desc": "Umamusume: Pretty Derby, winner of Best Mobile Game at The Game Awards 2025, is ready to race! Scout featured trainees and supporters as you navigate the immersive sports life simulation through the game's in-depth…",
+  "poster": false
+ },
+ {
+  "id": 1447000,
+  "name": "MotoGP21",
+  "minutes": 45,
+  "last": "2025-12-08",
+  "genres": [
+   "Racing",
+   "Simulation",
+   "Sports"
+  ],
+  "dev": "Milestone S.r.l.",
+  "desc": "Take your place on the starting grid and get ready for the most realistic and immersive MotoGP™ videogame ever. Live the most authentic 2-wheels racing experience with the new MotoGP™21!",
+  "poster": false
+ },
+ {
+  "id": 1155970,
+  "name": "Roadwarden",
+  "minutes": 44,
+  "last": "2025-12-23",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Moral Anxiety Studio",
+  "desc": "Roadwarden is an illustrated text-based RPG that uses isometric pixel art and combines mechanics borrowed from RPGs, Visual Novels, adventure games and interactive fiction.",
+  "poster": false
+ },
+ {
+  "id": 8500,
+  "name": "EVE Online",
+  "minutes": 43,
+  "last": "2025-03-01",
+  "genres": [
+   "Action",
+   "Massively Multiplayer",
+   "RPG"
+  ],
+  "dev": "Fenris Creations",
+  "desc": "Over 20 years of legendary space battles! Explore a massive living universe of danger and opportunity in a challenging and highly rewarding space adventure. Fight, trade, build, and connect with a universe driven and…",
+  "poster": false
+ },
+ {
+  "id": 1147550,
+  "name": "Not For Broadcast",
+  "minutes": 43,
+  "last": "2021-12-28",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "NotGames",
+  "desc": "A new political Party has won a landslide in the General Election, and for some reason the editor at the news station you work at has done a runner. Now it’s up to you, the Janitor, to take over the editing booth in…",
+  "poster": false
+ },
+ {
+  "id": 1324780,
+  "name": "Easy Red 2",
+  "minutes": 42,
+  "last": "2025-11-12",
+  "genres": [
+   "Action",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Marco Amadei",
+  "desc": "Experience massive battles with infantry, tanks, artillery, and aircraft on large destructible open-world maps. Equip yourself, coordinate with your squad, and fight through World War II in singleplayer, co-op, or…",
+  "poster": false
+ },
+ {
+  "id": 464060,
+  "name": "RUINER",
+  "minutes": 41,
+  "last": "2025-12-30",
+  "genres": [
+   "Action",
+   "Indie"
+  ],
+  "dev": "Reikon Games",
+  "desc": "RUINER is a brutal action shooter set in the year 2091 in the cyber metropolis Rengkok. A wired psychopath lashes out against a corrupt system to uncover the truth and retrieve his kidnapped brother under the guidance…",
+  "poster": false
+ },
+ {
+  "id": 490110,
+  "name": "The Precinct",
+  "minutes": 41,
+  "last": "2025-08-04",
+  "genres": [
+   "Action",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Fallen Tree Games Ltd",
+  "desc": "Averno City, 1983. Gangs rule the streets and your father lies restless in his grave. Clean up the city, uncover the truth, and embark on thrilling vehicle chases through destructible environments in this neon-noir…",
+  "poster": false
+ },
+ {
+  "id": 1989270,
+  "name": "Slay the Princess — The Pristine Cut",
+  "minutes": 41,
+  "last": "2024-12-27",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Black Tabby Games",
+  "desc": "You're here to slay the princess. Don't believe her lies.",
+  "poster": false
+ },
+ {
+  "id": 1103210,
+  "name": "We Become What We Behold [Fan-Made Port]",
+  "minutes": 38,
+  "last": "2023-05-12",
+  "genres": [
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Mismatch Studio",
+  "desc": "a game about news cycles, vicious cycles, infinite cycles",
+  "poster": false
+ },
+ {
+  "id": 466560,
+  "name": "Northgard: Definitive Edition",
+  "minutes": 37,
+  "last": "2025-12-26",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Shiro Games",
+  "desc": "Northgard: Definitive Edition is a critically acclaimed real-time strategy game based on Norse mythology. Lead your clan, uncover the secrets of a mysterious newfound continent and defeat your enemies to conquer the…",
+  "poster": false
+ },
+ {
+  "id": 1207650,
+  "name": "Suzerain",
+  "minutes": 37,
+  "last": "2025-01-02",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Torpor Games",
+  "desc": "Assume the role of President Anton Rayne and guide the nation of Sordland. Amidst brewing international conflicts, need for reform, deep-seated corruption, and economic recession, you must make the decisions in this…",
+  "poster": false
+ },
+ {
+  "id": 1749630,
+  "name": "Chill Corner",
+  "minutes": 36,
+  "last": "2023-05-28",
+  "genres": [
+   "Casual",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Low-Hi Tech",
+  "desc": "This is just an idle game for chilling, relaxing or focusing.",
+  "poster": false
+ },
+ {
+  "id": 1118310,
+  "name": "RetroArch",
+  "minutes": 35,
+  "last": "2025-09-01",
+  "genres": [
+   "Free To Play"
+  ],
+  "dev": "Libretro",
+  "desc": "RetroArch is an open source and cross platform frontend/framework for emulators, game engines, video games, media players and other applications",
+  "poster": false
+ },
+ {
+  "id": 1304510,
+  "name": "SCP: Nine-Tailed Fox",
+  "minutes": 35,
+  "last": "2022-02-22",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Third Subdivision Studios",
+  "desc": "You are the leader of Foxtrot Unit 1, &quot;Nine-Tailed Fox&quot;, a highly trained force tasked with re-containing a multitude of terrifying anomalous entities that have broken loose inside a top-secret research…",
+  "poster": false
+ },
+ {
+  "id": 2239710,
+  "name": "Into the Dead: Our Darkest Days",
+  "minutes": 34,
+  "last": "2025-07-20",
+  "genres": [
+   "Action",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "PikPok",
+  "desc": "Texas, 1980. Walton City has fallen to a zombie outbreak. Lead a band of desperate survivors from refuge to refuge by scavenging, crafting, and fighting in a relentless struggle for survival. Plan wisely, stick…",
+  "poster": false
+ },
+ {
+  "id": 251060,
+  "name": "Wargame: Red Dragon",
+  "minutes": 33,
+  "last": "2025-01-01",
+  "genres": [
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Eugen Systems",
+  "desc": "The new reference in RTS at its best! The Wargame series returns to duty, larger, richer and more spectacular than ever before. In Wargame Red Dragon, you are engaged in a large-scale conflict where Western forces clash…",
+  "poster": false
+ },
+ {
+  "id": 287390,
+  "name": "METRO Last Light Redux",
+  "minutes": 33,
+  "last": "2024-05-31",
+  "genres": [
+   "Action"
+  ],
+  "dev": "4A Games",
+  "desc": "It is the year 2034. Beneath the ruins of post-apocalyptic Moscow, in the tunnels of the Metro, the remnants of mankind are besieged by deadly threats from outside – and within. Mutants stalk the catacombs beneath the…",
+  "poster": false
+ },
+ {
+  "id": 1110910,
+  "name": "Mortal Shell",
+  "minutes": 33,
+  "last": "2026-01-20",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "dev": "Cold Symmetry",
+  "desc": "Their Flesh is Your Armor. Mortal Shell is a deep action-RPG that tests your sanity and resilience in a shattered world. Survival demands superior awareness, precision, and instincts. Possess lost warriors, track down…",
+  "poster": false
+ },
+ {
+  "id": 1874880,
+  "name": "Arma Reforger",
+  "minutes": 33,
+  "last": "2022-07-23",
+  "genres": [
+   "Action",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Bohemia Interactive",
+  "desc": "Engage in massive combined arms battles, create and curate combat missions in real time, and shape your experience with endless community mods. Deploy into the Cold War and experience the most authentic and immersive…",
+  "poster": false
+ },
+ {
+  "id": 464920,
+  "name": "Surviving Mars",
+  "minutes": 32,
+  "last": "2024-08-13",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Haemimont Games",
+  "desc": "There will be challenges to overcome. Execute your strategy and improve your colony’s chances of survival while unlocking the mysteries of this alien world. Are you ready? Mars is waiting for you.",
+  "poster": false
+ },
+ {
+  "id": 613100,
+  "name": "House Flipper",
+  "minutes": 32,
+  "last": "2025-08-17",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "Empyrean",
+  "desc": "House Flipper is a unique chance to become a one-man renovation crew. Buy, repair and remodel devastated houses. Give them a second life and sell them at a profit!",
+  "poster": false
+ },
+ {
+  "id": 240720,
+  "name": "Getting Over It with Bennett Foddy",
+  "minutes": 31,
+  "last": "2026-03-25",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Bennett Foddy",
+  "desc": "A game I made for a certain kind of person. To hurt them.",
+  "poster": false
+ },
+ {
+  "id": 1169040,
+  "name": "Necesse",
+  "minutes": 31,
+  "last": "2026-11-08",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Fair Games ApS",
+  "desc": "Build, quest, and conquer across an infinite procedurally generated world. Play alone or with friends as you establish a settlement and explore deep dungeons, fight monsters and bosses, mine rare ores, craft magical…",
+  "poster": false
+ },
+ {
+  "id": 1058650,
+  "name": "Beyond The Wire",
+  "minutes": 30,
+  "last": "2021-05-21",
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer"
+  ],
+  "dev": "Redstone Interactive",
+  "desc": "Set in the muddy trenches of WW1, Beyond The Wire is a 50v50 multiplayer FPS that immerses players in the desperate &amp; brutal circumstances of the Great War. Featuring an arsenal of historic weapons, ten massive…",
+  "poster": false
+ },
+ {
+  "id": 1240440,
+  "name": "Halo Infinite",
+  "minutes": 30,
+  "last": "2021-11-20",
+  "genres": [
+   "Action",
+   "Free To Play"
+  ],
+  "dev": "343 Industries",
+  "desc": "From one of gaming's most iconic sagas, Halo is bigger than ever. Featuring an expansive open-world campaign and a dynamic free to play multiplayer experience.",
+  "poster": false
+ },
+ {
+  "id": 270150,
+  "name": "RUNNING WITH RIFLES",
+  "minutes": 29,
+  "last": "2026-03-16",
+  "genres": [
+   "Action",
+   "Indie"
+  ],
+  "dev": "Osumia Games",
+  "desc": "RUNNING WITH RIFLES is a top-down tactical shooter with open world RPG elements. In RWR, you join the ranks of an army as a common soldier, just like the thousands around you.",
+  "poster": false
+ },
+ {
+  "id": 475550,
+  "name": "Beholder",
+  "minutes": 29,
+  "last": "2025-05-11",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "Strategy"
+  ],
+  "dev": "Alawar Stargaze (Warm Lamp Games)",
+  "desc": "You’re a state-installed landlord in a totalitarian country. Place listening devices, steal and sneak into your tenants’ apartments. Use what you uncovered to report anyone capable of plotting against the state. You…",
+  "poster": false
+ },
+ {
+  "id": 627270,
+  "name": "Injustice 2",
+  "minutes": 29,
+  "last": "2025-10-18",
+  "genres": [
+   "Action"
+  ],
+  "dev": "NetherRealm Studios",
+  "desc": "Build and power up the ultimate version of your favourite DC legends in INJUSTICE 2. This is your Legend. Your Journey. Your Injustice.",
+  "poster": false
+ },
+ {
+  "id": 1468720,
+  "name": "Ultimate Epic Battle Simulator 2",
+  "minutes": 29,
+  "last": "2025-08-27",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "Brilliant Game Studios",
+  "desc": "Welcome to Ultimate Epic Battle Simulator 2, the most ridiculous and insane battle simulator in existence! Create eye watering battles with hundreds of thousands, even millions of characters on screen! Jump into…",
+  "poster": false
+ },
+ {
+  "id": 2772750,
+  "name": "Age of History 3",
+  "minutes": 28,
+  "last": "2026-11-08",
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Łukasz Jakowski",
+  "desc": "Grand strategy wargame where the destiny of Civilizations rests in your hands - will they stand united under your leadership or fall divided in conflict? Journey through the entire saga of human civilization, from its…",
+  "poster": false
+ },
+ {
+  "id": 1777640,
+  "name": "Black One Blood Brothers Playtest",
+  "minutes": 27,
+  "last": "2021-12-03",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 203140,
+  "name": "Hitman: Absolution",
+  "minutes": 26,
+  "last": "2025-11-28",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Io-Interactive A/S",
+  "desc": "The original assassin is back! Betrayed by the Agency and hunted by the police, Agent 47 finds himself pursuing redemption in a corrupt and twisted world.",
+  "poster": false
+ },
+ {
+  "id": 1609230,
+  "name": "Scarlet Hollow",
+  "minutes": 26,
+  "last": "2025-05-08",
+  "genres": [
+   "Adventure",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Black Tabby Games",
+  "desc": "Your aunt’s dead, your cousin hates you, and you’re stuck in the dead-end town of Scarlet Hollow. Choose your path through a branching narrative so dense that you'll see less than 1/5 of the game on a single…",
+  "poster": false
+ },
+ {
+  "id": 744900,
+  "name": "Dead Frontier 2",
+  "minutes": 25,
+  "last": "2021-06-18",
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer"
+  ],
+  "dev": "Creaky Corpse Ltd",
+  "desc": "Survival horror MMO. As one of the few survivors of the outbreak, you must scratch a living out of the decaying ruins of society. Scavenge for supplies, improve your skills, and trade with other players. All the while,…",
+  "poster": false
+ },
+ {
+  "id": 1035510,
+  "name": "Ultimate Zombie Defense",
+  "minutes": 25,
+  "last": "2024-02-13",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "Terror Dog Studio",
+  "desc": "Team up or face it alone in this top down zombie slaying defense adventure! Featuring up to 4 player online co-op, cleanse the infected wave by wave and upgrade your base with traps &amp; defenses to build the Ultimate…",
+  "poster": false
+ },
+ {
+  "id": 2344520,
+  "name": "Diablo IV",
+  "minutes": 25,
+  "last": "2025-01-25",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "Blizzard Entertainment, Inc.",
+  "desc": "Join the fight for Sanctuary in Diablo® IV, the ultimate action RPG adventure. Experience the critically acclaimed campaign and new seasonal content.",
+  "poster": false
+ },
+ {
+  "id": 550650,
+  "name": "Black Squad",
+  "minutes": 24,
+  "last": "2021-12-08",
+  "genres": [
+   "Action",
+   "Free To Play"
+  ],
+  "dev": "VALOFE",
+  "desc": "Black Squad is a free-to-play military first-person-shooter. Players can master their skills and show off their strategies with a wide range of game maps, modes, and weapons to choose from. Join thousands of FPS players…",
+  "poster": false
+ },
+ {
+  "id": 2533960,
+  "name": "SUMMERHOUSE",
+  "minutes": 23,
+  "last": "2024-08-18",
+  "genres": [
+   "Casual",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Friedemann",
+  "desc": "A tiny building game about beautiful lived-in houses. No rules or restrictions, just pure creativity.",
+  "poster": false
+ },
+ {
+  "id": 264710,
+  "name": "Subnautica",
+  "minutes": 22,
+  "last": "2026-09-15",
+  "genres": [
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Unknown Worlds Entertainment",
+  "desc": "Descend into the depths of an alien underwater world filled with wonder and peril. Craft equipment, pilot submarines and out-smart wildlife to explore lush coral reefs, volcanoes, cave systems, and more - all while…",
+  "poster": false
+ },
+ {
+  "id": 560130,
+  "name": "Pillars of Eternity II: Deadfire",
+  "minutes": 22,
+  "last": "2025-01-01",
+  "genres": [
+   "RPG"
+  ],
+  "dev": "Obsidian Entertainment",
+  "desc": "Patch 5.0 - Turn-based mode and The Ultimate challenge out now! Pursue a rogue god over land and sea in the sequel to the multi-award-winning RPG Pillars of Eternity. Captain your ship on a dangerous voyage of discovery…",
+  "poster": false
+ },
+ {
+  "id": 342310,
+  "name": "RIOT: Civil Unrest",
+  "minutes": 21,
+  "last": "2026-10-10",
+  "genres": [
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Leonard Menchiari",
+  "desc": "As civil crisis deepens and inequality tears the very fabric of society the discontentment of the masses manifests itself in violent public disturbances and civil disorder. Play as the police or the angry horde as RIOT…",
+  "poster": false
+ },
+ {
+  "id": 519140,
+  "name": "Minds Eyes",
+  "minutes": 21,
+  "last": "2021-08-02",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Free To Play"
+  ],
+  "dev": "Stanislaw Truchowski",
+  "desc": "You venture through your mind, trying desperately to wake up from your nightmares. Will you make it out?",
+  "poster": false
+ },
+ {
+  "id": 645630,
+  "name": "Car Mechanic Simulator 2018",
+  "minutes": 21,
+  "last": "2025-05-12",
+  "genres": [
+   "Racing",
+   "Simulation"
+  ],
+  "dev": "Red Dot Games",
+  "desc": "Build and expand your repair service empire in this incredibly detailed and highly realistic simulation game, where attention to car detail is astonishing. Find classic, unique cars in the new Barn Find module and…",
+  "poster": false
+ },
+ {
+  "id": 20920,
+  "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+  "minutes": 20,
+  "last": "2025-05-16",
+  "genres": [
+   "RPG"
+  ],
+  "dev": "CD PROJEKT RED",
+  "desc": "A time of untold chaos has come. Mighty forces clash behind the scenes in a struggle for power and influence. The Northern Kingdoms mobilize for war. But armies on the march are not enough to stop a bloody conspiracy...",
+  "poster": false
+ },
+ {
+  "id": 863550,
+  "name": "HITMAN 2",
+  "minutes": 20,
+  "last": "2025-08-25",
+  "genres": [
+   "Action"
+  ],
+  "dev": "IO Interactive A/S",
+  "desc": "Travel the globe and track your targets across exotic sandbox locations in HITMAN™ 2. From sun-drenched streets to dark and dangerous rainforests, nowhere is safe from the world’s most creative assassin, Agent 47 in the…",
+  "poster": false
+ },
+ {
+  "id": 1203220,
+  "name": "NARAKA: BLADEPOINT",
+  "minutes": 19,
+  "last": "2023-10-01",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Massively Multiplayer"
+  ],
+  "dev": "24 Entertainment",
+  "desc": "Dive into the legends of the Far East in NARAKA: BLADEPOINT; team up with friends in fast-paced melee fights for a Battle Royale experience unlike any other. Find your playstyle with a varied cast of heroes with unique…",
+  "poster": false
+ },
+ {
+  "id": 1227690,
+  "name": "Severed Steel",
+  "minutes": 19,
+  "last": "2026-11-10",
+  "genres": [
+   "Action",
+   "Indie"
+  ],
+  "dev": "Greylock Studio",
+  "desc": "An intense single-player FPS featuring a stylish movement system, completely destructible levels, and an acclaimed OST.",
+  "poster": false
+ },
+ {
+  "id": 1577120,
+  "name": "The Quarry",
+  "minutes": 19,
+  "last": "2023-09-05",
+  "genres": [
+   "Adventure"
+  ],
+  "dev": "Supermassive Games",
+  "desc": "When the sun goes down on the last night of summer camp, nine teenage counselors are plunged into an unpredictable night of horror. The only thing worse than the blood-drenched locals and creatures hunting them are the…",
+  "poster": false
+ },
+ {
+  "id": 2076040,
+  "name": "The Finals Playtest",
+  "minutes": 19,
+  "last": "2023-10-29",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 570,
+  "name": "Dota 2",
+  "minutes": 18,
+  "last": "2024-11-21",
+  "genres": [
+   "Action",
+   "Strategy",
+   "Free To Play"
+  ],
+  "dev": "Valve",
+  "desc": "Every day, millions of players worldwide enter battle as one of over a hundred Dota heroes. And no matter if it's their 10th hour of play or 1,000th, there's always something new to discover. With regular updates that…",
+  "poster": false
+ },
+ {
+  "id": 541660,
+  "name": "Disney Infinity 2.0: Gold Edition",
+  "minutes": 18,
+  "last": "2021-12-26",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Avalanche Software",
+  "desc": "Enjoy Disney Infinity with a Full Toy Box! Disney Infinity 2.0: Gold Edition invites you to enter the worlds of Disney Storytelling and Marvel Adventures with all Disney Infinity 2.0 Characters and Playsets Unlocked to…",
+  "poster": false
+ },
+ {
+  "id": 570940,
+  "name": "DARK SOULS: REMASTERED",
+  "minutes": 18,
+  "last": "2022-07-23",
+  "genres": [
+   "Action"
+  ],
+  "dev": "QLOC",
+  "desc": "Then, there was fire. Re-experience the critically acclaimed, genre-defining game that started it all. Beautifully remastered, return to Lordran in stunning high-definition detail running at 60fps.",
+  "poster": false
+ },
+ {
+  "id": 673880,
+  "name": "Warhammer 40,000: Mechanicus",
+  "minutes": 18,
+  "last": "2026-05-26",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "Bulwark Studios",
+  "desc": "MECHANICUS II ANNOUNCED! Take control of one of the most technologically advanced factions in the Imperium: the Adeptus Mechanicus. In this turn-based tactical game, your every decision will weigh heavily on the outcome…",
+  "poster": false
+ },
+ {
+  "id": 704850,
+  "name": "Thief Simulator",
+  "minutes": 18,
+  "last": "2023-10-15",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Noble Muffins",
+  "desc": "Become the best thief. Gather intel, steal things and sell them to buy hi-tech equipment. Do everything that a real thief does.",
+  "poster": false
+ },
+ {
+  "id": 761890,
+  "name": "Albion Online",
+  "minutes": 18,
+  "last": "2025-10-22",
+  "genres": [
+   "Massively Multiplayer",
+   "RPG",
+   "Free To Play"
+  ],
+  "dev": "Sandbox Interactive GmbH",
+  "desc": "Albion Online is a fantasy sandbox MMORPG featuring a player-driven economy, classless combat system, and intense PvP battles. Explore a vast open world full of danger and opportunity. Grow your wealth, forge alliances,…",
+  "poster": false
+ },
+ {
+  "id": 1671340,
+  "name": "Fears to Fathom - Home Alone",
+  "minutes": 17,
+  "last": "2023-11-04",
+  "genres": [
+   "Adventure",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Rayll",
+  "desc": "Fears to Fathom is an episodic psychological horror game where each episode unveils a short story narrated by the ones who survived.",
+  "poster": false
+ },
+ {
+  "id": 383180,
+  "name": "Dead Island: Riptide Definitive Edition",
+  "minutes": 16,
+  "last": "2024-05-25",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Techland",
+  "desc": "Welcome to the zombie apocalypse experience of a lifetime – more beautiful than ever. Caught in an epic zombie outbreak on the tropical island of Banoi, your only thought is: Survive!",
+  "poster": false
+ },
+ {
+  "id": 1812910,
+  "name": "Great Houses of Calderia",
+  "minutes": 16,
+  "last": "2026-07-12",
+  "genres": [
+   "Indie",
+   "RPG",
+   "Strategy"
+  ],
+  "dev": "Resistance Games",
+  "desc": "Great Houses of Calderia is a Feudal Grand Strategy game focusing on family dynamics &amp; stories. Use your family strengths to compete against rivals to rise in the ranks of Calderia - produce, trade, scheme, bribe,…",
+  "poster": false
+ },
+ {
+  "id": 3951220,
+  "name": "WILL: Follow the Light Playtest",
+  "minutes": 16,
+  "last": "2025-12-20",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 597180,
+  "name": "Old World",
+  "minutes": 15,
+  "last": "2025-09-30",
+  "genres": [
+   "RPG",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Mohawk Games",
+  "desc": "Old World is a revolutionary new historical strategy game where you lead your dynasty over generations of rule against rival kings and queens. Wage massive wars, manage your court, and build a dynasty — or watch your…",
+  "poster": false
+ },
+ {
+  "id": 1926680,
+  "name": "FUCK PUTIN",
+  "minutes": 15,
+  "last": "2022-12-28",
+  "genres": [
+   "Action",
+   "Casual",
+   "Indie"
+  ],
+  "dev": "Sunday's Games",
+  "desc": "In February 2022, Russia invaded Ukraine. This event shocked the whole world. Unjustified aggression must be condemned, and the president of Russia, Vladimir Putin - punished.",
+  "poster": false
+ },
+ {
+  "id": 1974090,
+  "name": "Slava Ukraini!",
+  "minutes": 15,
+  "last": "2023-05-15",
+  "genres": [
+   "Action",
+   "Free To Play",
+   "Simulation"
+  ],
+  "dev": "Thor Gaming",
+  "desc": "A completely free game of heroic defence against enemy aggression. Take part in the defence of Ukraine against Russian aggression. A tribute to the courage and valor of the Ukrainian armed forces.",
+  "poster": false
+ },
+ {
+  "id": 15620,
+  "name": "Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic)",
+  "minutes": 14,
+  "last": "2025-10-03",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "Relic Entertainment",
+  "desc": "All of Warhammer 40,000: Dawn of War II in one package. Play the award-winning real-time strategy game in all its glory, including three full campaigns, six multiplayer factions, and a full co-op Last Stand mode with…",
+  "poster": false
+ },
+ {
+  "id": 379430,
+  "name": "Kingdom Come: Deliverance",
+  "minutes": 14,
+  "last": "2025-12-14",
+  "genres": [
+   "Action",
+   "Adventure",
+   "RPG"
+  ],
+  "dev": "Warhorse Studios",
+  "desc": "Story-driven open-world RPG that immerses you in an epic adventure in the Holy Roman Empire. Avenge your parents' death as you battle invading forces, go on game-changing quests, and make influential choices. Explore…",
+  "poster": false
+ },
+ {
+  "id": 541670,
+  "name": "Disney Infinity 3.0: Gold Edition",
+  "minutes": 14,
+  "last": "2021-12-26",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "Avalanche Software",
+  "desc": "Enjoy Disney Infinity with a Full Toy Box! Disney Infinity 3.0: Gold Edition includes Star Wars with the existing collection of Marvel and Disney characters and worlds, and NOW with all Characters and Playsets Unlocked.…",
+  "poster": false
+ },
+ {
+  "id": 939400,
+  "name": "LoveChoice",
+  "minutes": 14,
+  "last": "2025-01-01",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Akaba Studio",
+  "desc": "&quot;What is love?&quot; We try to answer that with this game. The game encourages people to have a warm, soft, and understanding heart.",
+  "poster": false
+ },
+ {
+  "id": 377300,
+  "name": "Thunder Tier One",
+  "minutes": 13,
+  "last": "2026-03-12",
+  "genres": [
+   "Action",
+   "Simulation",
+   "Free To Play"
+  ],
+  "dev": "KRAFTON, Inc.",
+  "desc": "Thunder Tier One is a realistic top-down shooter where you join an elite special operations team tasked with stopping a dangerous terrorist organization wreaking havoc across the fictional Eastern European country of…",
+  "poster": false
+ },
+ {
+  "id": 1214280,
+  "name": "Walking Simulator",
+  "minutes": 13,
+  "last": "2023-05-16",
+  "genres": [
+   "Adventure",
+   "Free To Play",
+   "Indie"
+  ],
+  "dev": "Pugscape",
+  "desc": "The year is 2020, world war III destroyed the civilized world. You are the last post carrier, tasked to get parcels from point A to B in the most barren and desolate places on earth.",
+  "poster": false
+ },
+ {
+  "id": 1527950,
+  "name": "Wartales",
+  "minutes": 13,
+  "last": "2025-11-07",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Shiro Games",
+  "desc": "Wartales is an open world RPG in which you lead a group of mercenaries in their search for wealth across a massive medieval universe. Explore the world, recruit companions, collect bounties and unravel the secrets of…",
+  "poster": false
+ },
+ {
+  "id": 2429860,
+  "name": "Living With Sister: Monochrome Fantasy",
+  "minutes": 13,
+  "last": "2025-01-05",
+  "genres": [
+   "Indie"
+  ],
+  "dev": "Inusuku",
+  "desc": "When your father goes off on an adventure, it's up to you to keep the lights on and take care of your sister.",
+  "poster": false
+ },
+ {
+  "id": 589290,
+  "name": "Holdfast: Nations At War",
+  "minutes": 12,
+  "last": "2021-10-29",
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer"
+  ],
+  "dev": "Anvil Game Studios",
+  "desc": "Fight on multiple fronts in Holdfast: Nations At War - A multiplayer first and third-person shooter set during the great Napoleonic Era and WW1. Charge into battle with over 150 players per server!",
+  "poster": false
+ },
+ {
+  "id": 761620,
+  "name": "Beholder 2",
+  "minutes": 12,
+  "last": "2025-05-11",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Alawar Stargaze (Warm Lamp Games)",
+  "desc": "You are an intern at the central ministry of a totalitarian state with your whole career ahead of you. Work your way up the ladder by scheming against employees, spying on your boss, and completing paperwork. Or do you…",
+  "poster": false
+ },
+ {
+  "id": 823130,
+  "name": "Totally Accurate Battlegrounds",
+  "minutes": 12,
+  "last": "2021-05-28",
+  "genres": [
+   "Action",
+   "Indie",
+   "Free To Play"
+  ],
+  "dev": "Landfall",
+  "desc": "Grab your balloon crossbow and trusty inflatable hammer, because things are about to get wobbly! Be the last weirdo standing in the world-leading physics-based Battle Royale game.",
+  "poster": false
+ },
+ {
+  "id": 872670,
+  "name": "SCP: 5K",
+  "minutes": 12,
+  "last": "2022-07-24",
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer"
+  ],
+  "dev": "Affray Interactive",
+  "desc": "SCP: 5K is a co-op or singleplayer tactical horror FPS project that puts players in the midst of a conspiracy where the SCP Foundation has turned on humanity. Enjoy Early Access as we continue to work towards a…",
+  "poster": false
+ },
+ {
+  "id": 438100,
+  "name": "VRChat",
+  "minutes": 11,
+  "last": "2025-08-06",
+  "genres": [
+   "Adventure",
+   "Casual",
+   "Massively Multiplayer"
+  ],
+  "dev": "VRChat Inc.",
+  "desc": "Join our growing community as you explore, play, and help craft the future of social VR. Create worlds and custom avatars. Welcome to VRChat.",
+  "poster": false
+ },
+ {
+  "id": 736850,
+  "name": "We. The Revolution",
+  "minutes": 11,
+  "last": "2025-12-13",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "Polyslash",
+  "desc": "As a judge of the Revolutionary Tribunal, preside over complicated cases of ordinary citizens, dangerous criminals, and enemies of the revolution in revolutionary Paris. Make judgments, plot political intrigue, and try…",
+  "poster": false
+ },
+ {
+  "id": 892970,
+  "name": "Valheim",
+  "minutes": 11,
+  "last": "2024-12-26",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Iron Gate AB",
+  "desc": "A collaborative exploration and survival game for 1-10 players, set in a procedurally generated afterlife inspired by Viking culture. Battle, build, and conquer your way to a saga worthy of Odin’s patronage!",
+  "poster": false
+ },
+ {
+  "id": 1222680,
+  "name": "Need for Speed Heat",
+  "minutes": 11,
+  "last": "2022-10-02",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Racing"
+  ],
+  "dev": "Ghost Games",
+  "desc": "Hustle by day and risk it all at night in Need for Speed™ Heat Deluxe Edition, a white-knuckle street racer, where the lines of the law fade as the sun starts to set.",
+  "poster": false
+ },
+ {
+  "id": 305620,
+  "name": "The Long Dark",
+  "minutes": 10,
+  "last": "2026-11-05",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Hinterland Studio Inc.",
+  "desc": "THE LONG DARK is a thoughtful, exploration-survival experience that challenges solo players to think for themselves as they explore an expansive frozen wilderness in the aftermath of a geomagnetic disaster. There are no…",
+  "poster": false
+ },
+ {
+  "id": 371970,
+  "name": "Barony",
+  "minutes": 10,
+  "last": "2026-07-04",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Turning Wheel LLC",
+  "desc": "Barony is the premier first-person roguelike with cooperative play! Adventure alone, or gather a party with iconic and unusual RPG classes to face off against the brutal dungeons. Test your resourcefulness, wits, and…",
+  "poster": false
+ },
+ {
+  "id": 530700,
+  "name": "Argo",
+  "minutes": 10,
+  "last": "2021-12-08",
+  "genres": [
+   "Action",
+   "Free To Play"
+  ],
+  "dev": "Bohemia Interactive",
+  "desc": "Jump straight into combat in this official standalone FREE total conversion of Arma 3. Argo is a hardcore tactical first-person shooter, in which you fight across unrestricted terrain, and where a single bullet is all…",
+  "poster": false
+ },
+ {
+  "id": 779340,
+  "name": "Total War: THREE KINGDOMS",
+  "minutes": 10,
+  "last": "2026-04-23",
+  "genres": [
+   "Action",
+   "Strategy"
+  ],
+  "dev": "CREATIVE ASSEMBLY",
+  "desc": "Unite Ancient China under your rule through a thrilling blend of turn-based empire building and real-time battles. Use the Guanxi System and diplomacy to forge alliances, and build powerful armies with hundreds of…",
+  "poster": false
+ },
+ {
+  "id": 1828100,
+  "name": "Hacker Simulator: Free Trial",
+  "minutes": 10,
+  "last": "2022-02-17",
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Save All Studio",
+  "desc": "Become a hacker and build your online reputation to the top by discovering a simplified and enjoyable version of real-life hacking methods. Complete contracts, buy new programs, upgrade your computer, crack wifi…",
+  "poster": false
+ },
+ {
+  "id": 3902430,
+  "name": "War of Dots",
+  "minutes": 10,
+  "last": "2026-06-17",
+  "genres": [
+   "Casual",
+   "Indie",
+   "Strategy"
+  ],
+  "dev": "TeaAndPython",
+  "desc": "Easy to learn, hard to master. A simple &amp; free RTS game.",
+  "poster": false
+ },
+ {
+  "id": 1203650,
+  "name": "Blood Metal",
+  "minutes": 9,
+  "last": "2022-03-22",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "Bluedrake42",
+  "desc": "Blood Metal is a brutal, experimental, single-player project featuring a full body-destruction model. This was one of the first games I ever created with my Youtube community. Please enjoy it completely for free on…",
+  "poster": false
+ },
+ {
+  "id": 1515950,
+  "name": "Capcom Arcade Stadium",
+  "minutes": 9,
+  "last": "2022-07-16",
+  "genres": [
+   "Action",
+   "Free To Play"
+  ],
+  "dev": "CAPCOM Co., Ltd.",
+  "desc": "Relive the Capcom classics! Get 1943 -The Battle of Midway- and game logo wallpapers free with your download!",
+  "poster": false
+ },
+ {
+  "id": 6860,
+  "name": "Hitman: Blood Money",
+  "minutes": 8,
+  "last": "2026-06-14",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Io-Interactive A/S",
+  "desc": "Money Talks. Silence Pays. Prepare to Make a Killing. When assassins from Agent 47's contract agency, The ICA, are eliminated in a series of hits, it seems a larger, more powerful agency has entered the fray. Sensing he…",
+  "poster": false
+ },
+ {
+  "id": 219990,
+  "name": "Grim Dawn",
+  "minutes": 8,
+  "last": "2025-01-02",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Crate Entertainment",
+  "desc": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting…",
+  "poster": false
+ },
+ {
+  "id": 942970,
+  "name": "Unheard - Voices of Crime",
+  "minutes": 8,
+  "last": "2025-12-26",
+  "genres": [
+   "Indie",
+   "RPG",
+   "Simulation"
+  ],
+  "dev": "NEXT Studios",
+  "desc": "What if you could hear every word spoken at the scene of a crime? “Acoustic Detectives” wanted for testing our new device! Return aurally to crime scenes and use the voices you hear to identify potential suspects and…",
+  "poster": false
+ },
+ {
+  "id": 1230410,
+  "name": "Chaos",
+  "minutes": 8,
+  "last": "2021-08-23",
+  "genres": [
+   "Action",
+   "Casual",
+   "Free To Play"
+  ],
+  "dev": "Frinky",
+  "desc": "Chaos is an online FPS game. Why should you play it? Destruction, lots of it, plus some explosions, oh yeah, guns! Who doesn't like guns and explosions?",
+  "poster": false
+ },
+ {
+  "id": 219150,
+  "name": "Hotline Miami",
+  "minutes": 7,
+  "last": "2026-06-28",
+  "genres": [
+   "Action",
+   "Indie"
+  ],
+  "dev": "Dennaton Games",
+  "desc": "Hotline Miami is a high-octane action game overflowing with raw brutality, hard-boiled gunplay and skull crushing close combat.",
+  "poster": false
+ },
+ {
+  "id": 391720,
+  "name": "Layers of Fear (2016)",
+  "minutes": 7,
+  "last": "2026-09-15",
+  "genres": [
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Bloober Team SA",
+  "desc": "A first-person psychological horror with a strong emphasis on atmosphere and storytelling. Explore an ever-shifting Victorian mansion as a painter seeking to complete his masterpiece, even at the cost of his own sanity.",
+  "poster": false
+ },
+ {
+  "id": 1903340,
+  "name": "Clair Obscur: Expedition 33",
+  "minutes": 7,
+  "last": "2025-12-25",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "dev": "Sandfall Interactive",
+  "desc": "Lead the members of Expedition 33 on their quest to destroy the Paintress so that she can never paint death again. Explore a world of wonders inspired by Belle Époque France and battle unique enemies in this turn-based…",
+  "poster": false
+ },
+ {
+  "id": 2709440,
+  "name": "Delta Force Alpha Test",
+  "minutes": 7,
+  "last": "2024-08-14",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 238960,
+  "name": "Path of Exile",
+  "minutes": 6,
+  "last": "2025-10-14",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Grinding Gear Games",
+  "desc": "You are an Exile, struggling to survive on the dark continent of Wraeclast, as you fight to earn power that will allow you to exact your revenge against those who wronged you. Path of Exile is an online Action RPG set…",
+  "poster": false
+ },
+ {
+  "id": 324570,
+  "name": "Halo: Spartan Strike",
+  "minutes": 6,
+  "last": "2025-11-26",
+  "genres": [
+   "Action"
+  ],
+  "dev": "343 Industries",
+  "desc": "Halo: Spartan Strike makes you a Spartan supersoldier battling evil forces. Delve into 30 challenging missions through cities and jungles using a devastating arsenal of weapons, abilities and vehicles including the…",
+  "poster": false
+ },
+ {
+  "id": 552500,
+  "name": "Warhammer: Vermintide 2",
+  "minutes": 6,
+  "last": "2025-10-21",
+  "genres": [
+   "Action",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "Fatshark",
+  "desc": "The critically acclaimed Vermintide 2 is a visually stunning and groundbreaking melee action game pushing the boundaries of the first person co-op genre. Join the fight now!",
+  "poster": false
+ },
+ {
+  "id": 1292910,
+  "name": "Accident: The Pilot",
+  "minutes": 6,
+  "last": "2022-01-25",
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Duality Games",
+  "desc": "Become a journalist who researches old car accident cases. Help victims and perform first aid, obtain evidence and reconstruct the events to discover what really happened.",
+  "poster": false
+ },
+ {
+  "id": 21090,
+  "name": "F.E.A.R.",
+  "minutes": 5,
+  "last": "2025-10-19",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Monolith Productions, Inc.",
+  "desc": "Experience the original F.E.A.R. along with F.E.A.R. Extraction Point and F.E.A.R. Perseus Mandate.",
+  "poster": false
+ },
+ {
+  "id": 1441550,
+  "name": "Regular Human Workshop",
+  "minutes": 5,
+  "last": "2026-10-11",
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Dead Joker",
+  "desc": "Regular Human Workshop is a 2D physics simulation sandbox. There are no predefined goals or objectives. Simply throw objects into the world and interact with them in various ways.",
+  "poster": false
+ },
+ {
+  "id": 1727650,
+  "name": "死寂（Deathly Stillness）",
+  "minutes": 5,
+  "last": "2021-09-27",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "dev": "谌嘉诚",
+  "desc": "This is a boring zombie game with no plot, not an officially released game, please don't have high expectations.",
+  "poster": false
+ },
+ {
+  "id": 32370,
+  "name": "STAR WARS Knights of the Old Republic",
+  "minutes": 4,
+  "last": "2021-10-31",
+  "genres": [
+   "Adventure",
+   "RPG"
+  ],
+  "dev": "BioWare",
+  "desc": "It is four thousand years before the Galactic Empire and hundreds of Jedi Knights have fallen in battle against the ruthless Sith. You are the last hope of the Jedi Order. Can you master the awesome power of the Force…",
+  "poster": false
+ },
+ {
+  "id": 391540,
+  "name": "Undertale",
+  "minutes": 4,
+  "last": "2025-03-19",
+  "genres": [
+   "Indie",
+   "RPG"
+  ],
+  "dev": "tobyfox",
+  "desc": "UNDERTALE! The RPG game where you don't have to destroy anyone.",
+  "poster": false
+ },
+ {
+  "id": 277430,
+  "name": "Halo: Spartan Assault",
+  "minutes": 3,
+  "last": "2025-11-26",
+  "genres": [
+   "Action"
+  ],
+  "dev": "Vanguard Games",
+  "desc": "Halo: Spartan Assault brings the excitement of Halo combat to Steam for the very first time. Battle your way through 30 action-packed missions against the Covenant as you explore the origin of the Spartan Ops program…",
+  "poster": false
+ },
+ {
+  "id": 578080,
+  "name": "PUBG: BATTLEGROUNDS",
+  "minutes": 3,
+  "last": "2022-02-04",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Massively Multiplayer"
+  ],
+  "dev": "PUBG Corporation",
+  "desc": "PUBG: BATTLEGROUNDS, the high-stakes winner-take-all shooter that started the Battle Royale craze, is free-to-play! Drop into diverse maps, loot unique weapons and supplies, and survive in an ever-shrinking zone where…",
+  "poster": false
+ },
+ {
+  "id": 1146600,
+  "name": "For the People",
+  "minutes": 3,
+  "last": "2025-12-05",
+  "genres": [
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Brezg Studio",
+  "desc": "For the People is a mix of a political management sim and a visual novel, putting players in the shoes of an idealistic young state official tasked with shaping the future of a communist factory town. Will the party…",
+  "poster": false
+ },
+ {
+  "id": 1148350,
+  "name": "The Powder Toy",
+  "minutes": 3,
+  "last": "2025-10-05",
+  "genres": [
+   "Simulation"
+  ],
+  "dev": "The Powder Toy Team",
+  "desc": "The Powder Toy is a classic physics sandbox game, which simulates air pressure and velocity, heat, gravity and a countless number of interactions between different substances",
+  "poster": false
+ },
+ {
+  "id": 3154560,
+  "name": "Apogea Playtest",
+  "minutes": 3,
+  "last": "2026-01-20",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 4269000,
+  "name": "The Life and Suffering of Prince Jerian Playtest",
+  "minutes": 3,
+  "last": "2026-03-12",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 947940,
+  "name": "SCP: Ground Zero",
+  "minutes": 2,
+  "last": "2022-02-22",
+  "genres": [
+   "Action",
+   "Free To Play",
+   "Indie"
+  ],
+  "dev": "Nikk F.",
+  "desc": "Infiltrate a secret facility to recover an anomalous object.",
+  "poster": false
+ },
+ {
+  "id": 3901490,
+  "name": "Decadent Heir Playtest",
+  "minutes": 2,
+  "last": "2026-08-10",
+  "genres": [],
+  "dev": null,
+  "desc": "",
+  "poster": false
+ },
+ {
+  "id": 20570,
+  "name": "Warhammer 40,000: Dawn of War II Chaos Rising",
+  "minutes": 1,
+  "last": "2025-10-03",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "Relic Entertainment",
+  "desc": "In Dawn of War II: Chaos Rising you will take command of the Blood Ravens and defend the sector against the Chaos Space Marines of the Black Legion. Purge the Chaos filth and hold the chapter together as traitorous…",
+  "poster": false
+ },
+ {
+  "id": 56400,
+  "name": "Warhammer 40,000: Dawn of War II: Retribution",
+  "minutes": 1,
+  "last": "2025-10-03",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "Relic Entertainment",
+  "desc": "Command any of the six unique factions in the next standalone expansion of the critically acclaimed Dawn of War real-time strategy franchise. Choose to build a massive army or lead a small squad of elite heroes into…",
+  "poster": false
+ },
+ {
+  "id": 747350,
+  "name": "Hellblade: Senua's Sacrifice VR Edition",
+  "minutes": 1,
+  "last": "2024-01-05",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "dev": "Ninja Theory",
+  "desc": "The VR Edition of the critically acclaimed BAFTA award-winning Hellblade: Senua's Sacrifice. From the makers of Heavenly Sword, Enslaved: Odyssey to the West, and DmC: Devil May Cry, comes a warrior’s brutal journey…",
+  "poster": false
+ },
+ {
+  "id": 847240,
+  "name": "Zombie Commander",
+  "minutes": 1,
+  "last": "2024-01-03",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "Pok&Co",
+  "desc": "Zombie Commander is a strategy game about bringing the extinction of humanity by a zombies invasion, and lead the apocalpyse !",
+  "poster": false
+ },
+ {
+  "id": 1356140,
+  "name": "112 Operator - Call Editor",
+  "minutes": 1,
+  "last": "2023-12-13",
+  "genres": [],
+  "dev": null,
+  "desc": "The Call Editor is a tool used for creating calls for 112 Operator.",
+  "poster": false
+ },
+ {
+  "id": 1466860,
+  "name": "Age of Empires IV: Anniversary Edition",
+  "minutes": 1,
+  "last": "2025-08-22",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "World's Edge",
+  "desc": "Celebrating its first year of delighting millions of global players, the award-winning and best-selling strategy franchise continues with Age of Empires IV: Anniversary Edition, putting you at the center of even more…",
+  "poster": false
+ },
+ {
+  "id": 1591520,
+  "name": "Clownfield 2042",
+  "minutes": 1,
+  "last": "2022-01-03",
+  "genres": [
+   "Action"
+  ],
+  "dev": "RIVERSIDE SPORTS",
+  "desc": "Clownfield 2042 is an FPS where you take the role of a no-clown, equipped with arsenal to fight anyone ahead and win the front. After the 2022 crypto-crash caused by NFT's, the majority of nations collapsed and a union…",
+  "poster": false
+ }
+]

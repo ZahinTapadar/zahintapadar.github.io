@@ -5,6 +5,15 @@
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Theme before first paint (mirrors src/theme/theme.ts): saved choice, else the system's light/dark -->
+    <script>
+      (function () {
+        var d = document.documentElement, t;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'lovebites' && t !== 'event-horizon') t = matchMedia('(prefers-color-scheme: light)').matches ? 'lovebites' : 'event-horizon';
+        d.dataset.theme = t;
+      })();
+    </script>
     <meta name="description" content="Zahin Tapadar — Full Stack Developer. Computer Science student focused on algorithms, systems programming, and building tools with strong mathematical foundations." />
     <title>Zahin Tapadar © 2026</title>
 
@@ -16,9 +25,6 @@
     <noscript>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" />
     </noscript>
-
-    <!-- Preconnect to Spline CDN -->
-    <link rel="preconnect" href="https://prod.spline.design" />
   </head>
   <body>
     <div id="root"></div>

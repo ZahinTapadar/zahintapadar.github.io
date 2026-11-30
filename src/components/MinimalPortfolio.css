@@ -1,14 +1,7 @@
-/* Normal mode. One accent (the contribution green) on grays; colour means
-   "you can click this" or "this is a directory", nothing else. */
+/* Normal mode. One accent on neutrals; colour means "you can click this" or
+   "this is a directory", nothing else. Every colour is a token from
+   theme/themes.css, so the page follows <html data-theme>. */
 .minimal-portfolio {
-  --bg: #000000;
-  --fg: #e6e6e6;
-  --fg-2: #abb2bf;
-  --dim: #7f848e;           /* 5.3:1 on black: secondary text that still passes AA */
-  --line: #444444;
-  --accent: #98c379;
-  --accent-rgb: 152, 195, 121;
-
   background-color: var(--bg);
   color: var(--fg);
   font-family: 'JetBrains Mono', 'IBM Plex Mono', 'Courier New', Courier, monospace;
@@ -20,8 +13,8 @@
 }
 
 .minimal-portfolio ::selection {
-  background: rgba(var(--accent-rgb), 0.3);
-  color: #ffffff;
+  background: var(--sel-bg);
+  color: var(--sel-fg);
 }
 
 .minimal-portfolio :focus-visible {
@@ -52,7 +45,7 @@
 .minimal-portfolio h2,
 .minimal-portfolio h3 {
   font-weight: normal;
-  color: #ffffff;
+  color: var(--heading);
   margin-top: 2rem;
   margin-bottom: 1rem;
 }
@@ -75,9 +68,10 @@
 /* Header and identity */
 .minimal-header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 1rem;
+  gap: 0.25rem 1rem;
   margin-bottom: 3rem;
   border-bottom: 1px dashed var(--line);
   padding-bottom: 1rem;
@@ -105,7 +99,7 @@
 .minimal-avatar {
   width: 88px;
   height: 88px;
-  border-radius: 4px;
+  border-radius: var(--avatar-radius);
   object-fit: cover;
   flex-shrink: 0;
 }
@@ -193,7 +187,7 @@
   width: 100%;
   max-width: 400px;
   object-fit: contain;
-  mix-blend-mode: screen;
+  mix-blend-mode: var(--divider-blend);
 }
 
 /* Artwork is a pause between sections, never a background: centred,
@@ -212,7 +206,16 @@
   width: 100%;
   max-height: 420px;
   object-fit: cover;
-  border-radius: 4px;
+  object-position: var(--art-pos, center);
+  border-radius: var(--radius-img);
+  -webkit-mask-image: var(--art-mask);
+  mask-image: var(--art-mask);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+.minimal-artwork.is-wide img {
+  object-position: var(--art-pos-wide, center);
 }
 
 .minimal-project-title {
@@ -249,8 +252,8 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: var(--eof-bg) center / cover no-repeat;
-  opacity: 0.6;
+  background: var(--eof-bg) var(--eof-pos, center) / cover no-repeat;
+  opacity: var(--eof-opacity);
   -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 45%);
   mask-image: linear-gradient(to bottom, transparent 0%, #000 45%);
   pointer-events: none;
@@ -295,6 +298,27 @@
   opacity: 1;
 }
 
+/* text version of PLAY, for themes without the pixel-font art */
+.minimal-play-btn.is-text {
+  opacity: 1;
+  padding: 0;
+}
+
+.minimal-play-label {
+  display: inline-block;
+  padding: 0.55rem 1.6rem;
+  border: 1px solid color-mix(in srgb, var(--accent-fill) 55%, transparent);
+  border-radius: var(--radius-chip);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-fill) 26%, var(--surface)), color-mix(in srgb, var(--accent-fill) 8%, var(--surface)));
+  color: var(--accent);
+  font: inherit;
+  font-size: 1.1em;
+}
+
+.minimal-play-btn.is-text:hover .minimal-play-label {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-fill) 36%, var(--surface)), color-mix(in srgb, var(--accent-fill) 14%, var(--surface)));
+}
+
 .minimal-play-btn img {
   display: block;
   width: 60px;
@@ -318,22 +342,21 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0, 0, 0, 0.85);
+  background-color: var(--overlay);
   display: flex;
   justify-content: center;
   align-items: center;
   z-index: 1000;
-  backdrop-filter: blur(4px);
 }
 
 .minimal-play-modal {
-  background-color: #111;
-  border: 1px solid #444;
-  border-radius: 8px;
+  background-color: var(--surface);
+  border: 1px solid var(--modal-border);
+  border-radius: calc(var(--card-radius) * 2);
   width: 90%;
   max-width: 600px;
   padding: 1.5rem;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  box-shadow: var(--modal-shadow);
 }
 
 .minimal-play-header {
@@ -341,7 +364,7 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 1.5rem;
-  border-bottom: 1px dashed #444;
+  border-bottom: 1px dashed var(--line);
   padding-bottom: 0.5rem;
 }
 
@@ -381,13 +404,13 @@
 
 .minimal-play-options button {
   background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.16), rgba(var(--accent-rgb), 0.04));
-  border: 1px solid var(--accent);
+  border: 1px solid var(--accent-fill);
   color: var(--accent);
   padding: 0.75rem 1.5rem;
   cursor: pointer;
   font-family: inherit;
   font-size: 1.1em;
-  border-radius: 4px;
+  border-radius: var(--radius-chip);
   transition: background 0.2s;
 }
 
@@ -398,8 +421,8 @@
 .minimal-game-canvas {
   width: 100%;
   aspect-ratio: 4 / 3;
-  border: 1px solid #333;
-  border-radius: 4px;
+  border: 1px solid var(--edge-4);
+  border-radius: var(--radius-img);
   touch-action: none;
   cursor: pointer;
   display: block;
@@ -463,7 +486,9 @@
   width: 11px;
   height: 11px;
   border-radius: 2px;
-  background: #161b22;
+  background: var(--cell-0);
+  -webkit-mask: var(--cell-0-mask);
+  mask: var(--cell-0-mask);
 }
 
 .minimal-contrib-week .minimal-contrib-cell:not(.empty) {
@@ -474,10 +499,17 @@
 }
 
 .minimal-contrib-cell.empty { background: transparent; }
+.minimal-contrib-cell.level-1,
+.minimal-contrib-cell.level-2,
+.minimal-contrib-cell.level-3,
+.minimal-contrib-cell.level-4 {
+  -webkit-mask: var(--cell-mask);
+  mask: var(--cell-mask);
+}
 .minimal-contrib-cell.level-1 { background: rgba(var(--accent-rgb), 0.3); }
 .minimal-contrib-cell.level-2 { background: rgba(var(--accent-rgb), 0.55); }
 .minimal-contrib-cell.level-3 { background: rgba(var(--accent-rgb), 0.8); }
-.minimal-contrib-cell.level-4 { background: var(--accent); }
+.minimal-contrib-cell.level-4 { background: var(--cell-4); }
 
 @keyframes contrib-pop {
   to {
@@ -509,10 +541,11 @@
 
 /* Terminal panels: every normal-mode section is a boxed shell session */
 .term-panel {
-  border: 1px dashed var(--line);
-  border-radius: 4px;
+  border: 1px var(--card-border-style) var(--card-border);
+  border-radius: var(--card-radius);
   padding: 1rem 1.25rem;
-  background: linear-gradient(180deg, #0b0d10 0%, #000 100%);
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
 }
 
 .term-prompt {
@@ -547,7 +580,7 @@
 }
 
 .term-text-lead {
-  color: #ffffff;
+  color: var(--heading);
 }
 
 .term-dim,
@@ -595,11 +628,11 @@
 
 .term-chip {
   display: inline-block;
-  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
-  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 16%, transparent), color-mix(in srgb, var(--accent) 4%, transparent));
+  border: 1px solid color-mix(in srgb, var(--accent-fill) 45%, transparent);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-fill) 16%, transparent), color-mix(in srgb, var(--accent-fill) 4%, transparent));
   color: var(--accent) !important;
   padding: 0 0.5rem;
-  border-radius: 3px;
+  border-radius: var(--radius-chip);
   font-size: 0.92em;
   line-height: 1.6;
   opacity: 0;
@@ -616,12 +649,12 @@
 
 .term-chip-plain {
   border-color: var(--line);
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--chip-plain-bg);
   color: var(--fg-2) !important;
 }
 
 .term-chip-plain:hover {
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--chip-plain-hover);
 }
 
 .term-chip-img {
@@ -632,7 +665,7 @@
 }
 
 .term-chip:hover {
-  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 28%, transparent), color-mix(in srgb, var(--accent) 10%, transparent));
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-fill) 28%, transparent), color-mix(in srgb, var(--accent-fill) 10%, transparent));
   transition-delay: 0s;
 }
 
@@ -655,7 +688,7 @@
 .term-log-desc {
   color: var(--fg-2);
   padding-left: 1rem;
-  border-left: 1px solid #333;
+  border-left: 1px solid var(--edge-4);
   margin: 0.35rem 0 0.25rem 0.4rem;
 }
 
@@ -831,7 +864,7 @@ html:has(.minimal-portfolio) {
 }
 
 .side-nav-branch {
-  color: #4b5059;
+  color: var(--tree);
 }
 
 /* Reading-progress rail along the nav's right edge */
@@ -842,14 +875,14 @@ html:has(.minimal-portfolio) {
   bottom: 0.3rem;
   width: 2px;
   border-radius: 1px;
-  background: #1c1f24;
+  background: var(--edge-3);
   overflow: hidden;
 }
 
 .side-nav-rail span {
   display: block;
   height: 100%;
-  background: var(--accent);
+  background: var(--accent-fill);
   opacity: 0.7;
   transform-origin: top;
   transition: transform 0.1s linear;

@@ -1,17 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
 import './MinimalPortfolio.css';
-import pfpImg from '../assets/pfp-cyberpunk.png';
-import firstImg from '../assets/first.jpg';
-import lastImg from '../assets/last.jpg';
-import iconComputer from '../assets/exp.jpg';
-import iconFolder from '../assets/project.jpg';
-import iconStar from '../assets/icon_star.jpg';
-import iconblog from '../assets/blog.png';
-import endlineImg from '../assets/endline.png';
-import techstackImg from '../assets/techstack.jpeg';
-import playImg from '../assets/play.png';
-import gothicImg from '../assets/edge.jpeg';
-import lilyImg from '../assets/bgblr2.jpg';
 import ContributionGraph from './ContributionGraph';
 import TechTree from './TechTree';
 import TerminalPanel, { TermPrompt } from './TerminalPanel';
@@ -19,10 +7,8 @@ import SideNav, { type NavItem } from './SideNav';
 import StackOverflow from './games/StackOverflow';
 import GarbageCollector from './games/GarbageCollector';
 import { posts } from '../blog/posts';
-
-interface MinimalPortfolioProps {
-    onToggleMode: () => void;
-}
+import { useArt, type ThemeArt } from '../theme/art';
+import ThemeToggle from '../theme/ThemeToggle';
 
 interface Work { id: number; slug?: string; title: string; year: string; detail?: string; link: string; post?: string }
 
@@ -87,6 +73,8 @@ const navItems: NavItem[] = [
     },
     { id: 'activity', label: 'activity' },
     { id: 'writing', label: 'blog/' },
+    { id: 'books', label: 'books/' },
+    { id: 'games', label: 'games/' },
     { id: 'experience', label: 'experience' },
     { id: 'stack', label: 'stack/' },
     { id: 'contact', label: 'contact' },
@@ -94,19 +82,24 @@ const navItems: NavItem[] = [
 
 const Divider: React.FC = () => (
     <div className="minimal-divider" aria-hidden="true">
-        <img src={endlineImg} alt="" />
+        <img src={useArt().divider} alt="" />
     </div>
 );
 
-const Artwork: React.FC<{ src: string; wide?: boolean }> = ({ src, wide }) => (
-    <figure className={`minimal-artwork${wide ? ' is-wide' : ''}`} aria-hidden="true">
-        <img src={src} alt="" loading="lazy" />
-    </figure>
-);
+// Which picture sits in a slot depends on the theme; a theme can leave a slot empty
+const Artwork: React.FC<{ slot: 'first' | 'aside' | 'last'; wide?: boolean }> = ({ slot, wide }) => {
+    const src = useArt()[slot];
+    if (!src) return null;
+    return (
+        <figure className={`minimal-artwork${wide ? ' is-wide' : ''}`} aria-hidden="true">
+            <img src={src} alt="" loading="lazy" />
+        </figure>
+    );
+};
 
-const SectionHead: React.FC<{ icon: string; title: string }> = ({ icon, title }) => (
+const SectionHead: React.FC<{ icon: keyof ThemeArt['icons']; title: string }> = ({ icon, title }) => (
     <div className="minimal-section-head">
-        <img src={icon} alt="" className="minimal-heading-icon" />
+        <img src={useArt().icons[icon]} alt="" className="minimal-heading-icon" />
         <h2>{title}</h2>
     </div>
 );
@@ -140,7 +133,7 @@ const About: React.FC = () => (
 
 const Projects: React.FC = () => (
     <section id="projects" className="minimal-section">
-        <SectionHead icon={iconFolder} title="projects" />
+        <SectionHead icon="projects" title="projects" />
         <TerminalPanel cmd="ls ~/projects">
             {featured.map(work => (
                 <div key={work.id} id={`project-${work.slug}`} className="term-feature">
@@ -167,7 +160,7 @@ const Projects: React.FC = () => (
 
 const Writing: React.FC = () => (
     <section id="writing" className="minimal-section">
-        <SectionHead icon={iconblog} title="writing" />
+        <SectionHead icon="writing" title="writing" />
         <TerminalPanel cmd="ls -t ~/blog">
             {posts.map(post => (
                 <div key={post.slug} className="term-ls-row">
@@ -182,9 +175,39 @@ const Writing: React.FC = () => (
     </section>
 );
 
+const Books: React.FC = () => (
+    <section id="books" className="minimal-section">
+        <SectionHead icon="writing" title="books" />
+        <TerminalPanel cmd="ls ~/books">
+            <div className="term-ls-row">
+                <span className="term-meta">2026</span>
+                <span>
+                    <a href="/books/">books/</a>
+                    <span className="minimal-role"> everything i've read, and what's next on the shelf</span>
+                </span>
+            </div>
+        </TerminalPanel>
+    </section>
+);
+
+const Games: React.FC = () => (
+    <section id="games" className="minimal-section">
+        <SectionHead icon="projects" title="games" />
+        <TerminalPanel cmd="steam --played">
+            <div className="term-ls-row">
+                <span className="term-meta">steam</span>
+                <span>
+                    <a href="/games/">games/</a>
+                    <span className="minimal-role"> every game i've played, by hours</span>
+                </span>
+            </div>
+        </TerminalPanel>
+    </section>
+);
+
 const Experience: React.FC = () => (
     <section id="experience" className="minimal-section">
-        <SectionHead icon={iconComputer} title="experience" />
+        <SectionHead icon="experience" title="experience" />
         <TerminalPanel cmd="git log career">
             {expItems.map(item => (
                 <div key={item.company} className="term-log-row">
@@ -202,7 +225,7 @@ const Experience: React.FC = () => (
 
 const Stack: React.FC = () => (
     <section id="stack" className="minimal-section">
-        <SectionHead icon={techstackImg} title="tech stack" />
+        <SectionHead icon="stack" title="tech stack" />
         <TechTree groups={techGroups} />
     </section>
 );
@@ -221,7 +244,8 @@ const Contact: React.FC = () => (
     </section>
 );
 
-const MinimalPortfolio: React.FC<MinimalPortfolioProps> = ({ onToggleMode }) => {
+const MinimalPortfolio: React.FC = () => {
+    const art = useArt();
     const [time, setTime] = useState(new Date().toLocaleTimeString());
     const [isPlayModalOpen, setIsPlayModalOpen] = useState(false);
     const [selectedGame, setSelectedGame] = useState<'none' | 'stack' | 'gc'>('none');
@@ -254,16 +278,17 @@ const MinimalPortfolio: React.FC<MinimalPortfolioProps> = ({ onToggleMode }) => 
             <div className="minimal-container">
                 <header className="minimal-header">
                     <span>EST. 2019</span>
+                    <ThemeToggle />
                     <span>{time} | GMT+5:30</span>
                 </header>
 
                 <div className="minimal-identity">
                     <div className="minimal-identity-main">
-                        <img src={pfpImg} alt="" className="minimal-avatar" />
+                        <img src={art.avatar} alt="" className="minimal-avatar" />
                         <div>
                             <div className="minimal-name-row">
                                 <h1>Zahin</h1>
-                                <img src={iconStar} alt="" className="minimal-heading-icon minimal-name-icon" />
+                                <img src={art.name} alt="" className="minimal-heading-icon minimal-name-icon" />
                             </div>
                             <div className="minimal-handle">PenguinKat</div>
                             <div className="minimal-role-line">cs student · systems, graphics &amp; low-level</div>
@@ -271,34 +296,37 @@ const MinimalPortfolio: React.FC<MinimalPortfolioProps> = ({ onToggleMode }) => 
                     </div>
                     <nav className="minimal-nav" aria-label="site">
                         <a href="/blog/">[blog]</a>
-                        <button onClick={onToggleMode} title="switch to the full visual portfolio">[rich_mode]</button>
+                        <a href="/books/">[books]</a>
+                        <a href="/games/">[games]</a>
                     </nav>
                 </div>
 
-                {/* Panels carry the page; three artworks are the only pauses */}
+                {/* Panels carry the page; the artworks are the only pauses */}
                 <About />
-                <Artwork src={firstImg} wide />
+                <Artwork slot="first" wide />
                 <Projects />
                 <Divider />
                 <ContributionGraph />
                 <Divider />
                 <Writing />
-                <Artwork src={lilyImg} />
+                <Books />
+                <Games />
+                <Artwork slot="aside" />
                 <Experience />
                 <Divider />
                 <Stack />
                 <Divider />
                 <Contact />
 
-                <Artwork src={lastImg} wide />
+                <Artwork slot="last" wide />
             </div>
 
             {/* Full-width ending: the artwork fades in from black right after the last picture */}
-            <div className="minimal-eof" style={{ '--eof-bg': `url(${gothicImg})` } as React.CSSProperties}>
+            <div className="minimal-eof" style={{ '--eof-bg': `url(${art.eof})` } as React.CSSProperties}>
                 <div className="minimal-eof-inner">
                     <p className="minimal-eof-mark">EOF</p>
-                    <button ref={playRef} className="minimal-play-btn" onClick={() => setIsPlayModalOpen(true)} aria-label="Play a game">
-                        <img src={playImg} alt="" />
+                    <button ref={playRef} className={`minimal-play-btn${art.play ? '' : ' is-text'}`} onClick={() => setIsPlayModalOpen(true)} aria-label="Play a game">
+                        {art.play ? <img src={art.play} alt="" /> : <span className="minimal-play-label">[ play ]</span>}
                     </button>
                 </div>
             </div>

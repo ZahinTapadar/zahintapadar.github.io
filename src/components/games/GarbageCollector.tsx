@@ -127,7 +127,7 @@ const GarbageCollector: React.FC = () => {
             popups = popups.filter(p => p.t > 0);
             hurt = Math.max(0, hurt - dt);
 
-            ctx.fillStyle = hurt > 0 ? '#1a0b0d' : COLORS.bg;
+            ctx.fillStyle = hurt > 0 ? COLORS.hurt : COLORS.bg;
             ctx.fillRect(0, 0, W, H);
 
             ctx.font = `12px ${FONT}`;
@@ -142,7 +142,7 @@ const GarbageCollector: React.FC = () => {
 
             ctx.fillStyle = hurt > 0 ? COLORS.red : COLORS.blue;
             ctx.fillRect(gcX - GC_W / 2, GC_Y, GC_W, GC_H);
-            ctx.fillStyle = '#000';
+            ctx.fillStyle = COLORS.ink;
             ctx.font = `11px ${FONT}`;
             ctx.fillText('[ gc ]', gcX, GC_Y + 11);
 
