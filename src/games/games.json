@@ -1,5 +1,19 @@
 [
  {
+  "id": 107410,
+  "name": "Arma 3",
+  "minutes": 49885,
+  "last": "2026-08-30",
+  "genres": [
+   "Action",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Bohemia Interactive",
+  "desc": "Experience true combat gameplay in a massive military sandbox. Deploy with a wide variety of single- and multiplayer content, a massive arsenal of modern weapons and vehicles, and limitless opportunities for content…",
+  "poster": true
+ },
+ {
   "id": 1938090,
   "name": "Call of Duty",
   "minutes": 19179,
@@ -184,6 +198,20 @@
   "poster": true
  },
  {
+  "id": 400750,
+  "name": "Call to Arms - Gates of Hell: Ostfront",
+  "minutes": 2111,
+  "last": "2026-11-29",
+  "genres": [
+   "Action",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Barbedwire Studios",
+  "desc": "Call to Arms - Gates of Hell is a realistic RTS/ RTT game that offers endless replay value. Command all types of troops in historical singleplayer, dynamic campaign, PvP and PvE battles. Are you ready for some serious…",
+  "poster": true
+ },
+ {
   "id": 1449690,
   "name": "The Walking Dead: The Telltale Definitive Series",
   "minutes": 1823,
@@ -238,6 +266,20 @@
   "poster": true
  },
  {
+  "id": 636480,
+  "name": "Ravenfield",
+  "minutes": 1658,
+  "last": "2026-11-28",
+  "genres": [
+   "Action",
+   "Indie",
+   "Early Access"
+  ],
+  "dev": "SteelRaven7",
+  "desc": "Fight upon the Ravenfield together with your Eagle allies! Take down those pesky Ravens using helicopters, tanks, guns, and active ragdoll physics!",
+  "poster": true
+ },
+ {
   "id": 275850,
   "name": "No Man's Sky",
   "minutes": 1618,
@@ -275,7 +317,7 @@
   ],
   "dev": "Avalanche Studios",
   "desc": "With over 1000 km² of complete freedom from sky to seabed, Rico Rodriguez returns to unleash chaos in the most creative and explosive ways imaginable.",
-  "poster": true
+  "poster": false
  },
  {
   "id": 268500,
@@ -287,7 +329,7 @@
   ],
   "dev": "Firaxis Games",
   "desc": "XCOM 2 is the sequel to XCOM: Enemy Unknown, the 2012 award-winning strategy game of the year. Earth has changed and is now under alien rule. Facing impossible odds you must rebuild XCOM, and ignite a global resistance…",
-  "poster": true
+  "poster": false
  },
  {
   "id": 1145360,
@@ -301,7 +343,7 @@
   ],
   "dev": "Supergiant Games",
   "desc": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre.",
-  "poster": true
+  "poster": false
  },
  {
   "id": 498240,
@@ -436,6 +478,18 @@
   "poster": false
  },
  {
+  "id": 292030,
+  "name": "The Witcher 3: Wild Hunt — Remastered",
+  "minutes": 940,
+  "last": "2026-11-29",
+  "genres": [
+   "RPG"
+  ],
+  "dev": "CD PROJEKT RED",
+  "desc": "The Witcher 3: Wild Hunt — Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in…",
+  "poster": false
+ },
+ {
   "id": 1174180,
   "name": "Red Dead Redemption 2",
   "minutes": 922,
@@ -508,6 +562,19 @@
   ],
   "dev": "Facepunch Studios",
   "desc": "Garry's Mod is a physics sandbox. There aren't any predefined aims or goals. We give you the tools and leave you to play.",
+  "poster": false
+ },
+ {
+  "id": 1659040,
+  "name": "HITMAN World of Assassination",
+  "minutes": 820,
+  "last": "2026-11-29",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "dev": "IO Interactive A/S",
+  "desc": "Enter the world of the ultimate assassin. HITMAN World of Assassination delivers the definitive stealth action experience, putting you in the shoes of Agent 47, a master assassin. Explore immersive locations, uncover…",
   "poster": false
  },
  {
@@ -870,6 +937,19 @@
   "poster": false
  },
  {
+  "id": 346010,
+  "name": "Besiege",
+  "minutes": 433,
+  "last": "2026-09-14",
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Spiderling Studios",
+  "desc": "Besiege is a physics building game about constructing medieval machines to annihilate armies, obliterate castles and overcome challenging obstacles. Conquer the campaign or skirmish with friends in Multiplayer!",
+  "poster": false
+ },
+ {
   "id": 337000,
   "name": "Deus Ex: Mankind Divided",
   "minutes": 424,
@@ -1065,6 +1145,20 @@
   "poster": false
  },
  {
+  "id": 435150,
+  "name": "Divinity: Original Sin 2 - Definitive Edition",
+  "minutes": 347,
+  "last": "2026-11-07",
+  "genres": [
+   "Adventure",
+   "RPG",
+   "Strategy"
+  ],
+  "dev": "Larian Studios",
+  "desc": "The critically acclaimed RPG that raised the bar, from the creators of Baldur's Gate 3. Gather your party. Master deep, tactical combat. Venture as a party of up to four - but know that only one of you will have the…",
+  "poster": false
+ },
+ {
   "id": 359550,
   "name": "Tom Clancy's Rainbow Six Siege",
   "minutes": 345,
@@ -1100,6 +1194,20 @@
   ],
   "dev": "Traveller's Tales",
   "desc": "Kick Some Brick in I through VI! Play through all six Star Wars movies in one videogame! Adding new characters, new levels, new features and for the first time ever, the chance to build and battle your way through a fun…",
+  "poster": false
+ },
+ {
+  "id": 284160,
+  "name": "BeamNG.drive",
+  "minutes": 293,
+  "last": "2026-11-26",
+  "genres": [
+   "Racing",
+   "Simulation",
+   "Early Access"
+  ],
+  "dev": "BeamNG",
+  "desc": "A dynamic soft-body physics vehicle simulator capable of doing just about anything.",
   "poster": false
  },
  {
@@ -1222,6 +1330,18 @@
   "poster": false
  },
  {
+  "id": 489830,
+  "name": "The Elder Scrolls V: Skyrim Special Edition",
+  "minutes": 264,
+  "last": "2025-10-14",
+  "genres": [
+   "RPG"
+  ],
+  "dev": "Bethesda Game Studios",
+  "desc": "Winner of more than 200 Game of the Year Awards, The Elder Scrolls V: Skyrim Special Edition brings the epic fantasy to life in stunning detail. The Special Edition includes the critically acclaimed game and add-ons…",
+  "poster": false
+ },
+ {
   "id": 294100,
   "name": "RimWorld",
   "minutes": 262,
@@ -1286,6 +1406,20 @@
   ],
   "dev": "Dani",
   "desc": "Crab Game is a First-Person Multiplayer game where you play through several different minigames based on children's games, until only one player stands victorious.",
+  "poster": false
+ },
+ {
+  "id": 703080,
+  "name": "Planet Zoo",
+  "minutes": 227,
+  "last": "2025-10-03",
+  "genres": [
+   "Casual",
+   "Simulation",
+   "Strategy"
+  ],
+  "dev": "Frontier Developments",
+  "desc": "Build a world for wildlife in Planet Zoo. From the developers of Planet Coaster and Zoo Tycoon comes the ultimate zoo sim. Construct detailed habitats, manage your zoo, and meet authentic living animals who think, feel…",
   "poster": false
  },
  {
@@ -1380,6 +1514,20 @@
   ],
   "dev": "NetEase Games",
   "desc": "Welcome to the world of Creative Destruction where everything is fully destructible! Creative Destruction is a new FPS/TPS sandbox survival game that features the utmost fun of building and firing.",
+  "poster": false
+ },
+ {
+  "id": 2873080,
+  "name": "The NOexistenceN of you AND me",
+  "minutes": 194,
+  "last": "2026-11-26",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "dev": "0x0Real Studio",
+  "desc": "Use &quot;game&quot; as a medium to showcase the world of &quot;you/girl&quot;. Explore the truth of &quot;you/girl/world&quot; through the form of a &quot;visual novel&quot;.",
   "poster": false
  },
  {
@@ -1991,6 +2139,18 @@
   ],
   "dev": "Ninja Theory",
   "desc": "From the makers of Heavenly Sword, Enslaved: Odyssey to the West, and DmC: Devil May Cry, comes a warrior’s brutal journey into myth and madness. Set in the Viking age, a broken Celtic warrior embarks on a haunting…",
+  "poster": false
+ },
+ {
+  "id": 813780,
+  "name": "Age of Empires II: Definitive Edition",
+  "minutes": 82,
+  "last": "2026-11-09",
+  "genres": [
+   "Strategy"
+  ],
+  "dev": "World's Edge",
+  "desc": "42 Civilizations, 229 Campaign Missions, Singleplayer, Co-Op, Multiplayer, In-Game Editor, Mods, Cross-play...It is good to be the king.",
   "poster": false
  },
  {
@@ -3386,6 +3546,20 @@
   ],
   "dev": "Ghost Games",
   "desc": "Hustle by day and risk it all at night in Need for Speed™ Heat Deluxe Edition, a white-knuckle street racer, where the lines of the law fade as the sun starts to set.",
+  "poster": false
+ },
+ {
+  "id": 305620,
+  "name": "The Long Dark",
+  "minutes": 10,
+  "last": "2026-11-05",
+  "genres": [
+   "Adventure",
+   "Indie",
+   "Simulation"
+  ],
+  "dev": "Hinterland Studio Inc.",
+  "desc": "THE LONG DARK is a thoughtful, exploration-survival experience that challenges solo players to think for themselves as they explore an expansive frozen wilderness in the aftermath of a geomagnetic disaster. There are no…",
   "poster": false
  },
  {

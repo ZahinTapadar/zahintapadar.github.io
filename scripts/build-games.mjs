@@ -4,7 +4,7 @@
 // details.json: { appid: { name, type, header_image, short_description, developers, genres, ok } }
 //               from Steam's store appdetails API
 // The site build only reads the two outputs, which are committed, so it never needs the inputs.
-import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs'
+import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, readdirSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { tmpdir } from 'node:os'
 import { join, resolve, dirname } from 'node:path'
@@ -54,7 +54,14 @@ let posters = 0
 for (const [i, g] of kept.entries()) {
   const out = join(OUT_DIR, `${g.id}.webp`)
   let poster = i < POSTERS
-  if (!existsSync(out)) {
+  // an existing file is reusable only if its shape matches the wanted variant (tall = portrait);
+  // a game can move between the wall and the mosaic between runs
+  let have = null // null: no file, else 'tall' | 'wide'
+  if (existsSync(out)) {
+    const [w, h] = execFileSync('magick', ['identify', '-format', '%w %h', out]).toString().split(' ').map(Number)
+    have = h > w ? 'tall' : 'wide'
+  }
+  if (have !== (poster ? 'tall' : 'wide')) {
     let ok = false
     if (poster) {
       ok = await download(`https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${g.id}/library_600x900.jpg`, tmp)
@@ -67,12 +74,8 @@ for (const [i, g] of kept.entries()) {
       ok = await download(g.d.header_image ?? `https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${g.id}/header.jpg`, tmp)
       await sleep(120)
       if (!ok) throw new Error(`no art for ${g.id} ${g.d.name}`)
-      convert(tmp, out, poster ? 300 : 230)
+      convert(tmp, out, 230)
     }
-  } else if (poster) {
-    // re-runs: tall art is portrait, header art is landscape
-    const [w, h] = execFileSync('magick', ['identify', '-format', '%w %h', out]).toString().split(' ').map(Number)
-    poster = h > w
   }
   if (poster) posters++
   const desc = (g.d.short_description ?? '').replace(/\s+/g, ' ').trim()
@@ -88,6 +91,9 @@ for (const [i, g] of kept.entries()) {
   })
 }
 rmSync(tmp, { force: true })
+// drop art for games no longer on the page
+const keep = new Set(games.map((g) => `${g.id}.webp`))
+for (const f of readdirSync(OUT_DIR)) if (!keep.has(f)) rmSync(join(OUT_DIR, f))
 
 writeFileSync(join(ROOT, 'src/games/games.json'), JSON.stringify(games, null, 1) + '\n')
 const hours = Math.round(games.reduce((s, g) => s + g.minutes, 0) / 60)
