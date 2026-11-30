@@ -2,8 +2,8 @@ import './themes.css';
 import { useSyncExternalStore } from 'react';
 
 // Theme = `data-theme` on <html>. Tokens live in themes.css; art per theme in art.ts.
-// index.html and blog/index.html carry a tiny inline copy of `initial()` so the
-// attribute is set before first paint; keep the three in step.
+// index.html, blog/, books/ and games/ index.html carry a tiny inline copy of `initial()` so the
+// attribute is set before first paint; keep them in step.
 export type ThemeId = 'lovebites' | 'event-horizon';
 
 export const THEMES: readonly ThemeId[] = ['lovebites', 'event-horizon'];

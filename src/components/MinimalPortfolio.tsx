@@ -181,7 +181,7 @@ const Writing: React.FC = () => (
 
 const Books: React.FC = () => (
     <section id="books" className="minimal-section">
-        <SectionHead icon={iconblog} title="books" />
+        <SectionHead icon="writing" title="books" />
         <TerminalPanel cmd="ls ~/books">
             <div className="term-ls-row">
                 <span className="term-meta">2026</span>
@@ -196,7 +196,7 @@ const Books: React.FC = () => (
 
 const Games: React.FC = () => (
     <section id="games" className="minimal-section">
-        <SectionHead icon={iconFolder} title="games" />
+        <SectionHead icon="projects" title="games" />
         <TerminalPanel cmd="steam --played">
             <div className="term-ls-row">
                 <span className="term-meta">steam</span>

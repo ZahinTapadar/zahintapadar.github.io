@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import '../components/MinimalPortfolio.css';
 import './Games.css';
+import ThemeToggle from '../theme/ThemeToggle';
 import { TermPrompt } from '../components/TerminalPanel';
 import data from './games.json';
 
@@ -143,6 +144,7 @@ const Games: React.FC = () => {
             <div className="minimal-container">
                 <header className="minimal-header">
                     <a href="/" className="games-home">zahin</a>
+                    <ThemeToggle />
                     <span className="term-dim">~/games</span>
                 </header>
                 <TermPrompt cmd="steam --played" path="~/games" />

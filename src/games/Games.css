@@ -192,7 +192,7 @@
   height: 96px;
   background: var(--g-tile);
 }
-.dock-art img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; }
+.dock-art img { display: block; max-width: 100%; max-height: 96px; width: auto; height: auto; }
 .dock-art.is-wide img { width: 100%; }
 
 .games h3.dock-title {

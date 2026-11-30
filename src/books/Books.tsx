@@ -1,6 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import '../components/MinimalPortfolio.css';
 import './Books.css';
+import ThemeToggle from '../theme/ThemeToggle';
+import { useTheme } from '../theme/theme';
 import { TermPrompt } from '../components/TerminalPanel';
 import data from './books.json';
 
@@ -11,7 +13,7 @@ interface Book {
     status: 'finished' | 'to-read';
     started: string | null; finished: string | null; rating: number | null;
     planned: string | null; excerpt: string | null;
-    cover: string | null; color: string; ink: string;
+    cover: string | null; color: string;
 }
 // Already in shelf order: finished oldest first, then the roadmap's month-by-month plan
 const books = data as Book[];
@@ -21,6 +23,23 @@ const next = books.filter((b) => b.status !== 'finished');
 const MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 const day = (d: string) => { const [y, m, dd] = d.split('-').map(Number); return `${dd} ${MON[m - 1]} ${y}`; };
 const month = (ym: string) => { const [y, m] = ym.split('-').map(Number); return `${MON[m - 1]} ${y}`; };
+
+// Spine text: black or white, whichever reads better on the spine as painted. A dim (roadmap)
+// spine is its cover colour faded into the page by --next-veil, so it depends on the theme.
+const rgb = (hex: string) => {
+    const h = hex.trim().replace('#', '');
+    const f = h.length === 3 ? h.replace(/./g, '$&$&') : h;
+    return [0, 2, 4].map((i) => parseInt(f.slice(i, i + 2), 16) || 0);
+};
+const lum = ([r, g, b]: number[]) => {
+    const [R, G, B] = [r, g, b].map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; });
+    return 0.2126 * R + 0.7152 * G + 0.0722 * B;
+};
+// white beats black when (1.05)/(L+.05) > (L+.05)/.05, i.e. L below ~0.179
+const inkFor = (color: string, veil = 0, bg = '#000') => {
+    const [a, b] = [rgb(color), rgb(bg)];
+    return lum(a.map((v, i) => v * (1 - veil) + b[i] * veil)) > 0.179 ? '#000' : '#fff';
+};
 
 // A stable pseudo-random 0..1 per book, so spines differ in size but never reshuffle
 const rand = (s: string, salt: number) => {
@@ -78,6 +97,10 @@ interface ShelfProps {
 }
 
 const Shelf: React.FC<ShelfProps> = ({ items, name, path, initial, dim }) => {
+    useTheme(); // re-reads the tokens below when the theme flips
+    const tokens = getComputedStyle(document.documentElement);
+    const veil = dim ? parseFloat(tokens.getPropertyValue('--next-veil')) || 0.42 : 0;
+    const page = tokens.getPropertyValue('--bg');
     const [active, setActive] = useState(initial);
     const row = useRef<HTMLDivElement>(null);
     const scroller = useRef<HTMLDivElement>(null);
@@ -120,7 +143,7 @@ const Shelf: React.FC<ShelfProps> = ({ items, name, path, initial, dim }) => {
                                         <button
                                             type="button"
                                             className={`spine${isActive ? ' is-active' : ''}${lean ? ' is-lean' : ''}${apart ? ' is-apart' : ''}`}
-                                            style={{ '--w': w, '--h': h, '--c': b.color, '--ink': b.ink } as React.CSSProperties}
+                                            style={{ '--w': w, '--h': h, '--c': b.color, '--ink': inkFor(b.color, veil, page) } as React.CSSProperties}
                                             aria-label={label(b, i)}
                                             aria-pressed={isActive}
                                             tabIndex={isActive ? 0 : -1}
@@ -154,6 +177,7 @@ const Books: React.FC = () => {
             <div className="minimal-container">
                 <header className="minimal-header">
                     <a href="/" className="books-home">zahin</a>
+                    <ThemeToggle />
                     <span className="term-dim">~/books</span>
                 </header>
                 <TermPrompt cmd="ls ~/books" />
