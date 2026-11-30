@@ -2,7 +2,7 @@ import React, { useEffect, useId, useLayoutEffect, useRef, useState } from 'reac
 import '../components/MinimalPortfolio.css';
 import './Books.css';
 import ThemeToggle from '../theme/ThemeToggle';
-import { useTheme } from '../theme/theme';
+import { THEMES, type ThemeId } from '../theme/theme';
 import { TermPrompt } from '../components/TerminalPanel';
 import data from './books.json';
 
@@ -26,6 +26,13 @@ const month = (ym: string) => { const [y, m] = ym.split('-').map(Number); return
 
 // Spine text: black or white, whichever reads better on the spine as painted. A dim (roadmap)
 // spine is its cover colour faded into the page by --next-veil, so it depends on the theme.
+// The page is pre-rendered without knowing the theme, so every theme's ink goes into the markup
+// (--ink-<theme>) and Books.css picks one by <html data-theme>. These are each theme's --bg and
+// --next-veil from themes.css; keep them in step.
+const PAGE: Record<ThemeId, { bg: string; veil: number }> = {
+    'event-horizon': { bg: '#05060a', veil: 0.5 },
+    lovebites: { bg: '#fdf2f4', veil: 0.55 },
+};
 const rgb = (hex: string) => {
     const h = hex.trim().replace('#', '');
     const f = h.length === 3 ? h.replace(/./g, '$&$&') : h;
@@ -39,6 +46,14 @@ const lum = ([r, g, b]: number[]) => {
 const inkFor = (color: string, veil = 0, bg = '#000') => {
     const [a, b] = [rgb(color), rgb(bg)];
     return lum(a.map((v, i) => v * (1 - veil) + b[i] * veil)) > 0.179 ? '#000' : '#fff';
+};
+
+// Fetch a cover ahead of the click that opens it, once per book
+const warmed = new Set<string>();
+const warm = (src: string | null) => {
+    if (!src || warmed.has(src)) return;
+    warmed.add(src);
+    new Image().src = src;
 };
 
 // A stable pseudo-random 0..1 per book, so spines differ in size but never reshuffle
@@ -257,10 +272,6 @@ interface ShelfProps {
 }
 
 const Shelf: React.FC<ShelfProps> = ({ items, name, initial, open, setOpen, dim }) => {
-    useTheme(); // re-reads the tokens below when the theme flips
-    const tokens = getComputedStyle(document.documentElement);
-    const veil = dim ? parseFloat(tokens.getPropertyValue('--next-veil')) || 0.42 : 0;
-    const page = tokens.getPropertyValue('--bg');
     const [active, setActive] = useState(initial); // the roving tab stop
     const row = useRef<HTMLDivElement>(null);
     const refocus = useRef<string | null>(null); // the spine and the open cover are different elements: hand focus across
@@ -311,6 +322,7 @@ const Shelf: React.FC<ShelfProps> = ({ items, name, initial, open, setOpen, dim 
                     const last = i === items.length - 1;
                     const lean = !dim && last && i > 0;
                     const isOpen = open === b.slug;
+                    const inks = Object.fromEntries(THEMES.map((t) => [`--ink-${t}`, inkFor(b.color, dim ? PAGE[t].veil : 0, PAGE[t].bg)]));
                     const w = Math.round(34 + Math.min(b.title.length, 28) * 1.0 + rand(b.slug, 1) * 10);
                     const h = Math.round(250 + rand(b.slug, 2) * 56);
                     return (
@@ -324,11 +336,12 @@ const Shelf: React.FC<ShelfProps> = ({ items, name, initial, open, setOpen, dim 
                                     type="button"
                                     className={`spine${lean ? ' is-lean' : ''}`}
                                     data-nav={b.slug}
-                                    style={{ '--w': w, '--h': h, '--c': b.color, '--ink': inkFor(b.color, veil, page) } as React.CSSProperties}
+                                    style={{ '--w': w, '--h': h, '--c': b.color, ...inks } as React.CSSProperties}
                                     aria-label={label(b, i)}
                                     aria-expanded="false"
                                     tabIndex={i === active ? 0 : -1}
-                                    onFocus={() => setActive(i)}
+                                    onFocus={() => { setActive(i); warm(b.cover); }}
+                                    onPointerEnter={() => warm(b.cover)}
                                     onClick={() => toggle(b.slug)}
                                 >
                                     <span className="spine-title">{b.title}</span>

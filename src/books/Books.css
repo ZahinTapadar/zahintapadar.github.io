@@ -86,8 +86,9 @@
 }
 .slot.has-year { margin-left: 18px; }
 
-/* a spine */
+/* a spine; its ink is set per theme by Books.tsx (--ink-<theme>) */
 .spine {
+  --ink: var(--ink-event-horizon);
   position: relative;
   flex: none;
   display: flex;
@@ -113,6 +114,7 @@
     linear-gradient(90deg, var(--b-hi), transparent 24%, transparent 68%, var(--b-lo));
   box-shadow: inset 1px 0 0 var(--b-hi), inset -1px 0 0 var(--b-lo);
 }
+html[data-theme='lovebites'] .spine { --ink: var(--ink-lovebites); }
 
 .is-dim .spine {
   background-color: color-mix(in srgb, var(--c) calc((1 - var(--b-veil)) * 100%), var(--bg));

@@ -179,7 +179,7 @@ const Games: React.FC = () => {
                         tileClass={(g, i) => `poster t-${tier(i)}${g.poster ? '' : ' is-wide'}`}
                         render={(g, i) => (
                             <>
-                                <img src={art(g)} alt="" width={g.poster ? 300 : 230} height={g.poster ? 450 : 108} loading={i < 11 ? 'eager' : 'lazy'} decoding="async" />
+                                <img src={art(g)} alt="" width={g.poster ? 300 : 230} height={g.poster ? 450 : 108} loading={i < 11 ? 'eager' : 'lazy'} fetchPriority={i < 3 ? 'high' : undefined} decoding="async" />
                                 <span className="poster-cap" aria-hidden="true">
                                     <span>{String(i + 1).padStart(2, '0')}</span>
                                     <span>{hours(g.minutes)}</span>
