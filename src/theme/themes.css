@@ -1,0 +1,214 @@
+/* Themes. One token block per theme on <html data-theme="...">; components only
+   ever read the tokens (never a hex), so adding a theme means adding a block here
+   and an entry in art.ts. Switching is in theme.ts / ThemeToggle.tsx.
+
+   Rich mode keeps its own --color-* variables and ignores all of this. */
+
+/* ── event horizon (placeholder: the original black and green) ── */
+html:not([data-theme]),
+html[data-theme='event-horizon'] {
+  color-scheme: dark;
+
+  /* text */
+  --bg: #000000;
+  --fg: #e6e6e6;
+  --fg-2: #abb2bf;
+  --dim: #7f848e;             /* 5.3:1 on black */
+  --heading: #ffffff;
+  --prose: #d4d4d4;           /* long-form body text */
+  --lede: #9da5b4;
+
+  /* the one accent: links, active nav, "you can click this" */
+  --accent: #98c379;
+  --accent-fill: #98c379;     /* fills and borders; may be lighter than the text accent */
+  --accent-rgb: 152, 195, 121;
+  --sel-bg: rgba(152, 195, 121, 0.3);
+  --sel-fg: #ffffff;
+
+  /* panels (terminal sessions / cards) */
+  --line: #444444;
+  --card-bg: linear-gradient(180deg, #0b0d10 0%, #000000 100%);
+  --card-border: #444444;
+  --card-border-style: dashed;
+  --card-radius: 4px;
+  --card-shadow: none;
+  --radius-img: 4px;
+  --avatar-radius: 4px;
+  --radius-chip: 3px;
+
+  /* insets: code, inputs, table heads */
+  --inset: #0b0d10;
+  --inset-2: #14161a;
+  --edge: #23262d;
+  --edge-2: #2a2d33;
+  --edge-3: #1c1f24;
+  --edge-4: #333333;
+  --tree: #4b5059;
+
+  /* syntax and emphasis in posts */
+  --code-fg: #abb2bf;
+  --code-accent: #61afef;
+  --code-inline: #e06c75;
+  --em: #e5c07b;
+  --purple: #c678dd;
+  --warn: #e8a87c;
+
+  --chip-plain-bg: rgba(255, 255, 255, 0.03);
+  --chip-plain-hover: rgba(255, 255, 255, 0.06);
+
+  /* surfaces over art */
+  --scrim-rgb: 0, 0, 0;
+  --overlay: rgba(0, 0, 0, 0.85);
+  --surface: #111111;           /* solid card colour */
+  --modal-border: #444444;
+  --modal-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --media-bg: #000000;        /* iframes, video and covers are dark in every theme */
+  --media-fg: #ffffff;
+  --hero-art-opacity: 1;
+  --eof-opacity: 0.6;
+  --divider-blend: screen;    /* the divider art is white on black */
+
+  /* motifs */
+  --bullet: '›';
+  --bullet-size: 1em;
+  --art-pos-wide: center;     /* crop focus for the wide pause artwork */
+  --eof-pos: center;
+  --grain: 0.03;              /* the global noise overlay from index.css */
+  --cell-0: #161b22;
+  --cell-mask: none;
+  --cell-0-mask: none;
+
+  /* canvas games (read in games/shared.ts) */
+  --g-bg: #0a0a0a;
+  --g-grid: #161b22;
+  --g-dim: #5c6370;
+  --g-text: #dddddd;
+  --g-red: #e06c75;
+  --g-green: #98c379;
+  --g-yellow: #e5c07b;
+  --g-blue: #61afef;
+  --g-purple: #c678dd;
+  --g-cyan: #56b6c2;
+  --g-ink: #000000;           /* text on coloured blocks */
+  --g-hurt: #1a0b0d;
+  --g-scrim: rgba(0, 0, 0, 0.7);
+}
+
+/* ── lovebites: the light pink-on-white rice (palette: lovebites-macos nvim colorscheme) ──
+   Text colours are the rice's own, darkened where the palette fails WCAG AA:
+   dim, rose and the syntax hues all read >= 4.5:1 on the page and on white cards. */
+html[data-theme='lovebites'] {
+  color-scheme: light;
+
+  --bg: #fdf2f4;              /* the pink wall, lightened to a page */
+  --fg: #5a3d44;
+  --fg-2: #7d6168;
+  --dim: #83656d;
+  --heading: #4a2f36;
+  --prose: #5a3d44;
+  --lede: #7d6168;
+
+  --accent: #c42f49;          /* rose, 5:1 on the page */
+  --accent-fill: #ff5a6f;     /* the rice's pink: fills, borders, hearts */
+  --accent-rgb: 255, 90, 111;
+  --sel-bg: #ffd3d9;
+  --sel-fg: #5a3d44;
+
+  --line: #e3d2d6;
+  --card-bg: linear-gradient(180deg, #ffffff 0%, #fffafb 100%);
+  --card-border: #f0c3cb;
+  --card-border-style: solid;
+  --card-radius: 10px;
+  --card-shadow: 3px 3px 0 #f6d0d6;  /* flat offset, like the desktop widget; no blur */
+  --radius-img: 10px;
+  --avatar-radius: 50%;
+  --radius-chip: 999px;
+
+  --inset: #f9ecef;
+  --inset-2: #fbe6ea;
+  --edge: #ecd3d8;
+  --edge-2: #efdce0;
+  --edge-3: #f0d9de;
+  --edge-4: #ecd3d8;
+  --tree: #c9a9b0;
+
+  --code-fg: #6a4c53;
+  --code-accent: #ff5a6f;
+  --code-inline: #b02a44;
+  --em: #9c590b;
+  --purple: #a03f86;
+  --warn: #a8630f;
+
+  --chip-plain-bg: #ffffff;
+  --chip-plain-hover: #fff0f2;
+
+  --scrim-rgb: 253, 242, 244;
+  --overlay: rgba(90, 61, 68, 0.55);
+  --surface: #ffffff;
+  --modal-border: #f0c3cb;
+  --modal-shadow: 4px 4px 0 #f6d0d6;
+  --media-bg: #000000;
+  --media-fg: #ffffff;
+  --hero-art-opacity: 0.24;   /* dark covers become pale washes under dark text */
+  --eof-opacity: 1;
+  --divider-blend: normal;
+
+  --bullet: '\2665\FE0E';
+  --bullet-size: 0.75em;
+  --art-pos-wide: 72% 50%;
+  --eof-pos: center 85%;
+  --grain: 0;
+  --cell-0: #f6dfe3;
+  --cell-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21.2S3.4 15.9 1.9 10.3C1 6.9 3.1 3.8 6.5 3.8c2.2 0 3.8 1.2 5.5 3.3 1.7-2.1 3.3-3.3 5.5-3.3 3.4 0 5.5 3.1 4.6 6.5C20.6 15.9 12 21.2 12 21.2z'/%3E%3C/svg%3E") center / contain no-repeat;
+  --cell-0-mask: radial-gradient(circle, #000 28%, transparent 32%);
+
+  --g-bg: #ffffff;
+  --g-grid: #f6dfe3;
+  --g-dim: #83656d;
+  --g-text: #5a3d44;
+  --g-red: #d23a52;
+  --g-green: #2c7a53;
+  --g-yellow: #8f6d0a;
+  --g-blue: #3f5fb0;
+  --g-purple: #a03f86;
+  --g-cyan: #237a7e;
+  --g-ink: #ffffff;
+  --g-hurt: #ffe3e7;
+  --g-scrim: rgba(253, 242, 244, 0.82);
+}
+
+html[data-mode='rich'] {
+  color-scheme: light;
+}
+
+/* the normal-mode page owns the whole canvas, including overscroll */
+html:not([data-mode='rich']) body {
+  background-color: var(--bg);
+}
+
+html:not([data-mode='rich']) body::after {
+  opacity: var(--grain);
+}
+
+/* ── theme toggle: [ lovebites ] ── */
+.theme-toggle {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--fg-2);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.theme-toggle:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.theme-toggle:focus-visible {
+  outline: 1px dashed var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}

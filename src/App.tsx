@@ -23,6 +23,11 @@ function App() {
     });
   };
 
+  // Rich mode keeps its own palette; the theme tokens only paint the normal mode
+  useEffect(() => {
+    document.documentElement.dataset.mode = isMinimalMode ? 'minimal' : 'rich';
+  }, [isMinimalMode]);
+
   // Simple intersection observer for scroll animations
   useEffect(() => {
     if (isMinimalMode) return; // Disable observer in minimal mode

@@ -8,6 +8,7 @@ import { usePostStats } from './usePostStats';
 import { StatsMeta, LikeButton } from './PostStats';
 import Comments from './Comments';
 import SideNav, { type NavItem } from '../components/SideNav';
+import ThemeToggle from '../theme/ThemeToggle';
 
 const formatDate = (d: string) =>
     d ? new Date(d + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }).toLowerCase() : '';
@@ -143,6 +144,7 @@ function useMath(ref: React.RefObject<HTMLElement | null>, enabled: boolean) {
 const Header: React.FC<{ path: string }> = ({ path }) => (
     <header className="minimal-header">
         <a href="/" className="blog-home">zahin</a>
+        <ThemeToggle />
         <span className="term-dim">{path}</span>
     </header>
 );

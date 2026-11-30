@@ -2,21 +2,19 @@ export const W = 480;
 export const H = 360;
 export const FONT = "'JetBrains Mono', 'IBM Plex Mono', monospace";
 
-export const COLORS = {
-    bg: '#0a0a0a',
-    grid: '#161b22',
-    dim: '#5c6370',
-    text: '#dddddd',
-    red: '#e06c75',
-    green: '#98c379',
-    yellow: '#e5c07b',
-    blue: '#61afef',
-    purple: '#c678dd',
-    cyan: '#56b6c2'
-};
+// Canvas colours come from the theme tokens (--g-*), read when a game starts.
+// The object is mutated in place so every import sees the current theme.
+const KEYS = ['bg', 'grid', 'dim', 'text', 'red', 'green', 'yellow', 'blue', 'purple', 'cyan', 'ink', 'hurt', 'scrim'] as const;
+export const COLORS = Object.fromEntries(KEYS.map((k) => [k, ''])) as Record<(typeof KEYS)[number], string>;
+
+function loadColors() {
+    const style = getComputedStyle(document.documentElement);
+    for (const k of KEYS) COLORS[k] = style.getPropertyValue(`--g-${k}`).trim();
+}
 
 // Size the backing store for the device pixel ratio, keep drawing in W x H units
 export function setupCanvas(canvas: HTMLCanvasElement): CanvasRenderingContext2D {
+    loadColors();
     const dpr = window.devicePixelRatio || 1;
     canvas.width = W * dpr;
     canvas.height = H * dpr;
@@ -42,7 +40,7 @@ export function saveBest(key: string, score: number) {
 }
 
 export function drawOverlay(ctx: CanvasRenderingContext2D, title: string, lines: string[], color: string) {
-    ctx.fillStyle = 'rgba(0, 0, 0, 0.7)';
+    ctx.fillStyle = COLORS.scrim;
     ctx.fillRect(0, 0, W, H);
     ctx.textAlign = 'center';
     ctx.fillStyle = color;
