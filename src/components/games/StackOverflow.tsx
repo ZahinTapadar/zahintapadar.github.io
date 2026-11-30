@@ -7,7 +7,6 @@ import { W, H, FONT, COLORS, setupCanvas, loadBest, saveBest, drawOverlay } from
 const BLOCK_H = 22;
 const BASE_W = 200;
 const BEST_KEY = 'game:stack_overflow:best';
-const PALETTE = [COLORS.blue, COLORS.purple, COLORS.cyan, COLORS.green, COLORS.yellow, COLORS.red];
 
 interface Block { x: number; w: number; }
 interface Chunk { x: number; y: number; w: number; vy: number; color: string; }
@@ -29,7 +28,8 @@ const StackOverflow: React.FC = () => {
         let best = loadBest(BEST_KEY);
 
         const depth = () => stack.length - 1;
-        const colorOf = (i: number) => PALETTE[i % PALETTE.length];
+        const palette = [COLORS.blue, COLORS.purple, COLORS.cyan, COLORS.green, COLORS.yellow, COLORS.red];
+        const colorOf = (i: number) => palette[i % palette.length];
         const speed = () => Math.min(110 + depth() * 7, 420);
         const screenY = (i: number) => H - 30 - (i + 1) * BLOCK_H + camera;
 
@@ -92,7 +92,7 @@ const StackOverflow: React.FC = () => {
             ctx.fillRect(x, y, w, BLOCK_H - 2);
             ctx.globalAlpha = 1;
             if (w > 70 && label) {
-                ctx.fillStyle = '#000';
+                ctx.fillStyle = COLORS.ink;
                 ctx.font = `11px ${FONT}`;
                 ctx.fillText(label, x + 6, y + 14);
             }
