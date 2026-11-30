@@ -92,7 +92,7 @@ interface ShelfProps {
     name: string;
     path: string;
     initial: number;
-    // the next-up shelf is dimmer and carries year markers along its length
+    // the next-up shelf is dimmer and carries a year marker at the first book of each year
     dim?: boolean;
 }
 
@@ -103,15 +103,8 @@ const Shelf: React.FC<ShelfProps> = ({ items, name, path, initial, dim }) => {
     const page = tokens.getPropertyValue('--bg');
     const [active, setActive] = useState(initial);
     const row = useRef<HTMLDivElement>(null);
-    const scroller = useRef<HTMLDivElement>(null);
 
-    // Start with the initially open spine in view (the newest book sits at the far end of the lit shelf)
-    useEffect(() => {
-        const el = row.current?.querySelectorAll<HTMLElement>('.spine')[initial], sc = scroller.current;
-        if (el && sc) sc.scrollLeft = Math.max(0, el.offsetLeft + el.offsetWidth + 40 - sc.clientWidth);
-    }, [initial]);
-
-    // Roving tabindex: one tab stop per shelf, arrows walk the spines
+    // Roving tabindex: one tab stop per shelf, arrows walk the spines in reading order (across rows)
     const onKeyDown = (e: React.KeyboardEvent) => {
         const spines = [...(row.current?.querySelectorAll<HTMLElement>('.spine') ?? [])];
         const cur = spines.indexOf(e.target as HTMLElement);
@@ -125,42 +118,39 @@ const Shelf: React.FC<ShelfProps> = ({ items, name, path, initial, dim }) => {
     return (
         <>
             <div className={`case${dim ? ' is-dim' : ''}`}>
-                <div className="case-scroll" ref={scroller}>
-                    <div className="case-inner">
-                        <div className="spines" ref={row} role="group" aria-label={name} onKeyDown={onKeyDown}>
-                            {items.map((b, i) => {
-                                // year markers on the roadmap shelf
-                                const year = yearOf(b);
-                                const marker = dim && year !== yearOf(items[i - 1]);
-                                const apart = !dim && i > 0 && b.series !== items[i - 1].series; // series sit together, groups apart
-                                const lean = !dim && i === items.length - 1 && i > 0;
-                                const isActive = i === active;
-                                const w = Math.round(34 + Math.min(b.title.length, 28) * 1.0 + rand(b.slug, 1) * 10);
-                                const h = Math.round(250 + rand(b.slug, 2) * 56);
-                                return (
-                                    <React.Fragment key={b.slug}>
-                                        {marker && <span className="year" aria-hidden="true"><b>{year}</b></span>}
-                                        <button
-                                            type="button"
-                                            className={`spine${isActive ? ' is-active' : ''}${lean ? ' is-lean' : ''}${apart ? ' is-apart' : ''}`}
-                                            style={{ '--w': w, '--h': h, '--c': b.color, '--ink': inkFor(b.color, veil, page) } as React.CSSProperties}
-                                            aria-label={label(b, i)}
-                                            aria-pressed={isActive}
-                                            tabIndex={isActive ? 0 : -1}
-                                            onMouseEnter={() => setActive(i)}
-                                            onFocus={() => setActive(i)}
-                                            onClick={() => setActive(i)}
-                                        >
-                                            <span className="spine-title">{b.title}</span>
-                                            {b.seriesOrder != null && <span className="spine-n" aria-hidden="true">{b.seriesOrder}</span>}
-                                        </button>
-                                    </React.Fragment>
-                                );
-                            })}
-                            {!dim && <span className="bookend" aria-hidden="true" />}
-                        </div>
-                        <div className="board" aria-hidden="true" />
-                    </div>
+                {/* spines wrap onto as many planks as the width needs; the planks are drawn by CSS */}
+                <div className="spines" ref={row} role="group" aria-label={name} onKeyDown={onKeyDown}>
+                    {items.map((b, i) => {
+                        const year = yearOf(b);
+                        const marker = dim && year !== yearOf(items[i - 1]);
+                        const apart = !dim && i > 0 && b.series !== items[i - 1].series; // series sit together, groups apart
+                        const last = i === items.length - 1;
+                        const lean = !dim && last && i > 0;
+                        const isActive = i === active;
+                        const w = Math.round(34 + Math.min(b.title.length, 28) * 1.0 + rand(b.slug, 1) * 10);
+                        const h = Math.round(250 + rand(b.slug, 2) * 56);
+                        return (
+                            // a slot is as tall as a plank row, so the marker, the spine and the lit shelf's bookend stay on one row
+                            <span key={b.slug} className={`slot${marker ? ' has-year' : ''}`}>
+                                {marker && <span className="year" aria-hidden="true"><b>{year}</b></span>}
+                                <button
+                                    type="button"
+                                    className={`spine${isActive ? ' is-active' : ''}${lean ? ' is-lean' : ''}${apart ? ' is-apart' : ''}`}
+                                    style={{ '--w': w, '--h': h, '--c': b.color, '--ink': inkFor(b.color, veil, page) } as React.CSSProperties}
+                                    aria-label={label(b, i)}
+                                    aria-pressed={isActive}
+                                    tabIndex={isActive ? 0 : -1}
+                                    onMouseEnter={() => setActive(i)}
+                                    onFocus={() => setActive(i)}
+                                    onClick={() => setActive(i)}
+                                >
+                                    <span className="spine-title">{b.title}</span>
+                                    {b.seriesOrder != null && <span className="spine-n" aria-hidden="true">{b.seriesOrder}</span>}
+                                </button>
+                                {!dim && last && <span className="bookend" aria-hidden="true" />}
+                            </span>
+                        );
+                    })}
                 </div>
             </div>
             <Inspector book={items[active]} index={active} path={path} />
@@ -193,7 +183,7 @@ const Books: React.FC = () => {
 
                 <section aria-labelledby="shelf-next">
                     <h2 id="shelf-next" className="shelf-title">
-                        next up <span>{next.length} · {month(span[0].planned!)} to {month(span[span.length - 1].planned!)} · scroll →</span>
+                        next up <span>{next.length} · {month(span[0].planned!)} to {month(span[span.length - 1].planned!)}</span>
                     </h2>
                     <Shelf items={next} name="books to read, in planned order" path="~/books/next" initial={0} dim />
                     <p className="books-note">order follows my reading roadmap{unscheduled > 0 && `; the last ${unscheduled} have no month yet`}.</p>

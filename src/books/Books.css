@@ -57,42 +57,33 @@
   background: linear-gradient(180deg, var(--b-case-top), var(--b-case-bot));
 }
 
-.case-scroll {
-  overflow-x: auto;
-  overflow-y: hidden;
-  scrollbar-width: thin;
-  scrollbar-color: var(--line) transparent;
-}
-
-.case-inner {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  width: max-content;
-  min-width: 100%;
-}
-
+/* Spines wrap, so a long shelf becomes several planks stacked top to bottom, like a bookcase.
+   Every row is the same height (--row) and the planks are painted by repeating one row-plus-plank
+   tile down the case, so no markup is needed per row. */
 .spines {
+  --row: calc(306px * var(--k) + 46px); /* tallest spine + headroom: a pulled-out spine rises 14px, year labels sit above */
+  --plank: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: var(--plank) 2px;
+  padding: 0 22px var(--plank);
+  background-size: 100% calc(var(--row) + var(--plank));
+  background-image: linear-gradient(180deg,
+    transparent 0 calc(var(--row) - 14px),
+    var(--b-lo) var(--row), /* the dark where spines meet the board */
+    var(--b-board-edge) var(--row) calc(var(--row) + 2px),
+    var(--b-board) calc(var(--row) + 2px));
+}
+
+.slot {
+  position: relative;
+  flex: none;
   display: flex;
   align-items: flex-end;
-  gap: 2px;
-  padding: 46px 22px 0; /* headroom: a pulled-out spine rises 14px, the year labels sit above */
+  height: var(--row);
 }
-
-.board {
-  position: relative;
-  height: 16px;
-  background: linear-gradient(180deg, var(--b-board-edge) 0 2px, var(--b-board) 2px);
-}
-/* the dark where spines meet the board */
-.board::before {
-  content: '';
-  position: absolute;
-  inset: auto 0 100% 0;
-  height: 14px;
-  background: linear-gradient(0deg, var(--b-lo), transparent);
-  pointer-events: none;
-}
+.slot.has-year { margin-left: 18px; }
 
 /* a spine */
 .spine {
@@ -160,20 +151,18 @@
 /* holds the lit shelf's last book */
 .bookend {
   flex: none;
-  align-self: flex-end;
   width: 8px;
   height: 120px;
   margin-left: 4px;
   background: linear-gradient(90deg, var(--b-board-edge), var(--b-board));
 }
 
-/* roadmap year markers */
+/* roadmap year marker: a dashed line left of the year's first book, labelled above it */
 .year {
-  position: relative;
-  flex: none;
-  align-self: stretch;
-  width: 0;
-  margin: 0 10px 0 8px;
+  position: absolute;
+  top: 46px;
+  bottom: 0;
+  left: -9px;
   border-left: 1px dashed var(--line);
 }
 .year b {
