@@ -131,10 +131,9 @@
 
 .spine-n { font-size: 0.65rem; font-variant-numeric: tabular-nums; }
 
-.spine:hover,
-.spine.is-open { transform: translateY(-14px); }
+.spine:hover { transform: translateY(-14px); }
 
-.spine.is-apart { margin-left: 12px; }
+.slot.is-apart { margin-left: 12px; }
 
 /* the last book on the lit shelf leans on the row */
 .spine.is-lean {
@@ -142,8 +141,7 @@
   transform-origin: 100% 100%;
   transform: rotate(-8deg);
 }
-.spine.is-lean:hover,
-.spine.is-lean.is-open { transform: rotate(-8deg) translateY(-10px); }
+.spine.is-lean:hover { transform: rotate(-8deg) translateY(-10px); }
 
 @media (prefers-reduced-motion: no-preference) {
   .spine { transition: transform 0.18s ease-out; }
@@ -176,54 +174,51 @@
   white-space: nowrap;
 }
 
-/* the open book: stands beside its spine, cover first, then a compact card (placed by place() in Books.tsx) */
-.book-pop {
+/* the open book: stands in the row where its spine was, cover face-out, then a compact card.
+   It is an ordinary flex item, so the books after it flow right and wrap; nothing is overlaid. */
+.open-book {
   --cw: 160px; /* cover width */
-  position: absolute;
-  z-index: 3;
   display: flex;
-  align-items: flex-start;
-  width: calc(var(--cw) + 232px);
-  max-width: 100%;
+  align-items: flex-end;
+  overflow: hidden; /* clips the width animation; the padding leaves room for the card's offset shadow */
+  padding: 0 4px 4px 0;
+  margin-bottom: -4px;
   color: var(--fg);
+  cursor: pointer;
 }
-.book-pop[data-side='left'] { flex-direction: row-reverse; }
 
-.pop-cover {
+.open-cover {
   position: relative;
   flex: none;
   width: var(--cw);
   aspect-ratio: 2 / 3;
+  padding: 0;
   border: 1px solid var(--card-border);
   background: var(--c);
+  cursor: pointer;
 }
-.pop-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.open-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
 /* the hinge: the edge that was the spine */
-.pop-cover::after {
+.open-cover::after {
   content: '';
   position: absolute;
   inset: 0 auto 0 0;
   width: 10px;
   background: linear-gradient(90deg, var(--b-lo), transparent);
 }
-.book-pop[data-side='left'] .pop-cover::after { inset: 0 0 0 auto; transform: scaleX(-1); }
 
-.pop-card {
-  flex: 1;
-  min-width: 0;
-  min-height: calc(var(--cw) * 1.5 + 2px);
+.open-panel {
+  flex: none;
+  width: 240px;
   box-sizing: border-box;
+  min-height: calc(var(--cw) * 1.5 + 2px); /* as tall as the cover */
+  overflow: hidden;
   padding: 0.8rem 0.9rem;
   border: 1px var(--card-border-style) var(--card-border);
   border-left: 0;
   border-radius: 0 var(--card-radius) var(--card-radius) 0;
-  background: var(--card-bg), var(--surface); /* --surface under the glass, so spines behind never show through */
+  background: var(--card-bg), var(--surface);
   box-shadow: var(--card-shadow);
-}
-.book-pop[data-side='left'] .pop-card {
-  border-left: 1px var(--card-border-style) var(--card-border);
-  border-right: 0;
-  border-radius: var(--card-radius) 0 0 var(--card-radius);
 }
 
 .pop-when { margin: 0; color: var(--dim); font-size: 0.75rem; }
@@ -259,21 +254,21 @@
   font-size: 0.8rem;
   font-style: italic;
   display: -webkit-box;
-  -webkit-line-clamp: 5;
+  -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .book-pop { animation: pop-in 0.15s ease-out; }
-  @keyframes pop-in { from { opacity: 0; transform: translateX(-6px); } }
-  .book-pop[data-side='left'] { animation-name: pop-in-l; }
-  @keyframes pop-in-l { from { opacity: 0; transform: translateX(6px); } }
+  .open-book { animation: face-out 0.2s ease-out; }
+  @keyframes face-out { from { opacity: 0; max-width: 48px; } }
 }
 
 @media (max-width: 600px) {
   .books { --k: 0.8; }
   .spines { padding-inline: 14px; }
-  .book-pop { --cw: 104px; width: calc(var(--cw) + 168px); }
-  .pop-card { padding: 0.6rem 0.7rem; }
+  /* the open book takes a row of its own; the panel fills what the cover leaves */
+  .slot.is-open { flex: 1 0 100%; }
+  .open-book { --cw: 124px; flex: 1; min-width: 0; }
+  .open-panel { flex: 1; width: auto; min-width: 0; padding: 0.6rem 0.7rem; }
 }
