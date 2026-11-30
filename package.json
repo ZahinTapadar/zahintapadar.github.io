@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "books": "node scripts/build-books.mjs",
+    "games": "node scripts/build-games.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

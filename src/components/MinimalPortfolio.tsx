@@ -78,6 +78,7 @@ const navItems: NavItem[] = [
     { id: 'activity', label: 'activity' },
     { id: 'writing', label: 'blog/' },
     { id: 'books', label: 'books/' },
+    { id: 'games', label: 'games/' },
     { id: 'experience', label: 'experience' },
     { id: 'stack', label: 'stack/' },
     { id: 'contact', label: 'contact' },
@@ -193,6 +194,21 @@ const Books: React.FC = () => (
     </section>
 );
 
+const Games: React.FC = () => (
+    <section id="games" className="minimal-section">
+        <SectionHead icon={iconFolder} title="games" />
+        <TerminalPanel cmd="steam --played">
+            <div className="term-ls-row">
+                <span className="term-meta">steam</span>
+                <span>
+                    <a href="/games/">games/</a>
+                    <span className="minimal-role"> every game i've played, by hours</span>
+                </span>
+            </div>
+        </TerminalPanel>
+    </section>
+);
+
 const Experience: React.FC = () => (
     <section id="experience" className="minimal-section">
         <SectionHead icon="experience" title="experience" />
@@ -285,6 +301,7 @@ const MinimalPortfolio: React.FC<MinimalPortfolioProps> = ({ onToggleMode }) => 
                     <nav className="minimal-nav" aria-label="site">
                         <a href="/blog/">[blog]</a>
                         <a href="/books/">[books]</a>
+                        <a href="/games/">[games]</a>
                         <button onClick={onToggleMode} title="switch to the full visual portfolio">[rich_mode]</button>
                     </nav>
                 </div>
@@ -297,7 +314,8 @@ const MinimalPortfolio: React.FC<MinimalPortfolioProps> = ({ onToggleMode }) => 
                 <ContributionGraph />
                 <Divider />
                 <Writing />
-<Books />
+                <Books />
+                <Games />
                 <Artwork slot="aside" />
                 <Experience />
                 <Divider />

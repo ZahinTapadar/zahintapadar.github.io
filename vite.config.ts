@@ -69,6 +69,7 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         blog: resolve(__dirname, 'blog/index.html'),
         books: resolve(__dirname, 'books/index.html'),
+        games: resolve(__dirname, 'games/index.html'),
       },
     },
   },
