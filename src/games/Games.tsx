@@ -151,7 +151,6 @@ const Games: React.FC = () => {
                 <h1 className="games-title">games</h1>
                 <p className="games-lede">
                     {Math.round(totalMin / 60).toLocaleString('en-US')} hours over {games.length} games, about {Math.round(totalMin / 60 / 24)} days.
-                    the top {WALL} are the wall, the other {rest.length} the mosaic, tile size by hours. hover or tab to read one.
                 </p>
 
                 <figure className="strip" aria-label={`games by the month they were last played, ${months[0].key.slice(0, 4)} to ${months[months.length - 1].key.slice(0, 4)}`}>
